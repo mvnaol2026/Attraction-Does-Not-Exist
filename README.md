@@ -1,5 +1,10 @@
-[![DOI](https://shields.io/badge/DOI-10.5281%2Fzenodo.24461768-blue.svg)](https://doi.org/10.5281/zenodo.24461768)    
-*Archived in **Zenodo** (CERN) / Архивная версия зарегистрирована в **Zenodo** (CERN)*    
+[![DOI](https://shields.io/badge/DOI-10.5281%2Fzenodo.24461768-blue.svg)](https://doi.org/10.5281/zenodo.24461768)     
+*Archived in **Zenodo** (CERN) via Concept DOI (always resolves to the latest citable release) / Архивная версия зарегистрирована в **Zenodo** (CERN) по единому Concept DOI (всегда ведёт на последний релиз)*
+
+* **Active Development (GitHub, `main`):** Continuously updated working repository with the latest edits and scripts.
+* **Citable Archive (Zenodo):** Static milestone releases for academic citation and AI audits.
+* **Актуальная разработка (GitHub, `main`):** Постоянно обновляемый рабочий репозиторий со свежими правками и скриптами.
+* **Архив для цитирования (Zenodo):** Зафиксированные эталонные релизы для ссылок в статьях и ИИ-аудитов.
 
 # Aol Physics (Attraction Does Not Exist) / Аольная физика (Притяжения не существует)
 
@@ -34,7 +39,7 @@ Because standard physics relies heavily on abstract mathematical formalisms (suc
 * 🍏 **Gravity:** Replacing gravitational attraction with systemic environmental pressure.
 
 *This repository contains the full text of the book, structured in clean Markdown (.md) for automated parsing, computational research, and human readers.*    
-*The text is available both as a single comprehensive volume (`Aol_Physics_Full_Book_EN.md`) and split into 13 separate chapters for modular analysis.*
+*The text is available both as a single comprehensive volume (`Aol_Physics_Full_Book_EN.md`) and split into 45 separate chapters for modular analysis.*
 
 ---
 
