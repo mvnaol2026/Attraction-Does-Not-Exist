@@ -8652,7 +8652,7 @@ Our physicists kept attraction as the primary baseline interaction. And to expla
 
 ---
 
-## The Ruins of the Old World
+### The Ruins of the Old World
 
 In the year 2000, I began reflecting on the mechanism of attraction. No matter how I analyzed the options, I could not come up with anything. But I managed to understand the most crucial point: attraction is an impossible physical interaction.
 
@@ -8674,7 +8674,7 @@ An absent, frozen world. A total catastrophe!
 
 I realized that some underlying mechanism had to keep pushing material bodies forward after the visible external force vanished. That was the exact moment everything fell into place, because I filled the Universe with a continuous medium—the aol space.
 
-## The Salvation of Isolation from Clichés
+### The Salvation of Isolation from Clichés
 
 In 2000, my knowledge of conventional academic physics was weak, but this turned out to be a salvation rather than a disadvantage. I was minimally poisoned by academic templates, and they easily shattered the moment I recognized their paradoxical nature.
 
@@ -8688,7 +8688,7 @@ However, I had grown so accustomed to the raw power and all-encompassing signifi
 
 Nonetheless, I wrote the chapter on the aether. At the end of it, I firmly stated that my hypothesis would strictly retain the term "aol space" rather than aether, because the classical aether is far too weak to engineer and govern the material universe.
 
-## The Origin of Terms: Lunol and Aol
+### The Origin of Terms: Lunol and Aol
 
 Let me explain the two new terms introduced into physics for the first time: "lunol" and "aol."
 
@@ -8711,7 +8711,7 @@ I needed to construct a new, functional word, and I built it using the initials 
 
 It resulted in a beautiful, scientifically sound, and memorable term to which I successfully mapped a matching physical meaning: "the primal foundation of all." For me personally, my family (AOL) is indeed the foundation of everything. Everything aligned perfectly.
 
-## My Core Team
+### My Core Team
 
 Who aided me in constructing the hypothesis?
 
@@ -8719,7 +8719,7 @@ My wife and daughter provided complete domestic support without interfering. Thi
 
 On the other hand, my one-year-old granddaughter did not run away during our stroller walks. She listened attentively and vocalized her absolute approval: "A-a-a." She was my real team, my colleague, and my co-author. Consequently, she is the sole legitimate successor to everything related to this hypothesis.
 
-## The Drama of the Lost Notebooks
+### The Drama of the Lost Notebooks
 
 After recording the full text of the hypothesis in three greenish school notebooks, I placed them into the bottom drawer of a cabinet and completely disconnected from physics for three long years. I was mentally exhausted; I had not paused my internal reasoning for three months straight, without a single day of rest.
 
@@ -8727,7 +8727,7 @@ Two or three years later, I acquired my first computer. Typing with a single fin
 
 And then, I committed an act that I still deeply regret: I threw away the three original notebooks, thinking they were no longer needed. To this day, I feel a profound sense of loss regarding that action. Those notebooks captured the raw mechanics of discovery, mapping the various evolutionary paths—both the incorrect trials and the definitive geometric solutions. They held the actual dynamics of comprehension, the very nerve of cognition. It would be fascinating to read through those early erroneous variants today.
 
-## Reaching the Public and the AI Relay
+### Reaching the Public and the AI Relay
 
 In 2021, urged forward by my friends on Facebook, I published my book in two print runs of 500 copies each. Through FB, I distributed them among friends and subscribers. Almost all copies are gone. The very few remaining books will not be sold—they are destined to become rare historical artifacts in the near future.
 
