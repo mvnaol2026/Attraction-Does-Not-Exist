@@ -5,6 +5,7 @@
 **Автор:** Вячеслав, M.В.Н. (MvnAol2026)    
 **ORCID:** [0009-0008-1505-7612](https://orcid.org/0009-0008-1505-7612)      
 **Постоянный архив (DOI):** [10.5281/zenodo.24461768](https://doi.org/10.5281/zenodo.24461768)    
+**Репозиторий и Python-симуляторы (GitHub):** [https://github.com/mvnaol2026/Attraction-Does-Not-Exist/tree/main](https://github.com/mvnaol2026/Attraction-Does-Not-Exist/tree/main)
 **Локация:** Киев, Украина     
 **Дата:** Май 10, 2026      
 **Индекс публикации:** № ДИУ-917.671.014
