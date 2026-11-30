@@ -2,6 +2,8 @@
 ## AOL PHYSICS. THE STRUCTURE OF THE PHYSICAL WORLD
 
 **Author:** Vyacheslav, M.V.N. (mvnaol2026)    
+**ORCID:** [0009-0008-1505-7612](https://orcid.org/0009-0008-1505-7612)      
+**Permanent Archive (DOI):** [10.5281/zenodo.24461768](https://doi.org/10.5281/zenodo.24461768) 
 **Location:** Kyiv, Ukraine
 
 
