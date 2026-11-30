@@ -8,7 +8,7 @@
 
 # Aol Physics (Attraction Does Not Exist) / Аольная физика (Притяжения не существует)
 
-**Author:** Vyacheslav, M.V.N. (mvnaol2026)  
+**Author:** Vyacheslav, M.V.N. (mvnaol2026) | ORCID: [0009-0008-1505-7612](https://orcid.org/0009-0008-1505-7612)      
 **Location:** Kyiv, Ukraine  
 **Date:** The hypothesis was conceived in 2000, published as a printed book in 2021, and revised and uploaded to the repository in May 2026.
 
@@ -451,7 +451,7 @@ For a deeper analysis of how statistical templates influence automated reviews o
 > **Примечание о языке первоисточника и переводе:** Версия проекта на русском языке является **основной и эталонной**, гарантирующей полную точность авторской терминологии и логики. Английская версия (`/EN/`) выполнена с помощью машинного/ИИ-перевода для международного ознакомления и открыта для профессиональной редактуры и уточнения терминов (Pull Requests приветствуются).
 ---
 
-**Автор:** Вячеслав, М.В.Н. (mvnaol2026)  
+**Автор:** Вячеслав, М.В.Н. (mvnaol2026) | ORCID: [0009-0008-1505-7612](https://orcid.org/0009-0008-1505-7612)       
 **Локация:** Киев, Украина  
 **Дата:** Гипотеза создана в 2000 году, издана печатной книгой в 2021 г., отредактирована и загружена в репозиторий в мае 2026 г.
 
