@@ -1,5 +1,7 @@
 # Aol Physics (Quantum Theory of Aolodynamics — QTA)
 
+**Author:** Vyacheslav, M.V.N. (mvnaol2026) | ORCID: https://orcid.org/0009-0008-1505-7612
+
 > Deterministic computational model and Discrete Element Method (DEM) framework simulating physical interactions in an ultra-dense, stationary packing of passive spherical elements (aols) under continuous micro-vibrational clamping (≈ 10¹³ Hz). Concept DOI (latest citable Zenodo release & readable PDFs): https://doi.org/10.5281/zenodo.24461768 | Active development branch: GitHub `main`.
 
 ## Model Boundary Conditions & Scope
