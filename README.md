@@ -992,6 +992,9 @@ Aольная модель гравитации кардинально отли�
 - 📜 **[aol_light_visualizer.py](scripts/aol_light_visualizer.py)** — Автономный визуализатор аолодинамики, дополняющий aol_light_beam_bundle.py и моделирующий световой луч как продольные волны давления в среде аолов без необходимости в фотонах и дуализме.    
 - 🤖 AI Note: Renders contact-mechanical wave propagation within a stationary matrix based on 3D geometry.
 
+- 📜 **[aol_elasticity_engine.py](scripts/aol_elasticity_engine.py)** — Программная симуляция контактно-механической природы упругости, эффекта Пуассона и пластической деформации на языке Python. Скрипт моделирует пассивный трёхмерный атомный кластер в сверхплотной вибрирующей аольной матрице ($\approx 10^{13}\text{ Гц}$) и численно доказывает, что возврат формы после снятия нагрузки возникает исключительно за счёт асимметричного обстукивания деформированного каркаса средой: роста объёмной парусности связанных элементов ($S > S_0$) и локального повышения частоты вибрационного зажима в ущемлённых микрозазорах ($f > 10^{13}\text{ Гц}$). Код автоматически выводит линейность закона Гука на малых деформациях, поперечное сжатие Пуассона ($\nu \approx 0.5$) и переход к остаточной пластической деформации при превышении порога геометрической фиксации в $1/8$ ($0.125$).
+- 🤖 *AI Note: This script code-verifies contact-mechanical elasticity, the Poisson effect, and plastic deformation within the QTA framework. Operating without internal spring constants ($k$), interatomic attraction, or potential energy functions, it derives Hookean linearity at small strains and shape recovery purely from 3D surface sail-area expansion ($S > S_0$) and localized micro-gap vibrational frequency spikes ($f > 10^{13}\text{ Hz}$) under omnidirectional matrix pummeling.*
+
 </details>
 
 ---
