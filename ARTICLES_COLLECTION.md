@@ -4637,12 +4637,3 @@ Aol Physics is the most systemic, logical, and closed model ever to exist. It se
 
 </details>
 
-<div>
-<style>
-@media print {
-  details > *:not(summary) {
-    display: block !important;
-  }
-}
-</style>
-</div>
