@@ -447,7 +447,7 @@ The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality
 Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium  
 My Attitude Towards Physicists  
 The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI  
-Author’s Testimony: The Price of the "Russian World
+Author’s Testimony: The Price of the "Russian World"
 
 </details>
 
