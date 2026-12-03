@@ -8,7 +8,7 @@
 - [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)
 - [MY ATTITUDE TOWARDS PHYSICISTS](#my-attitude-towards-physicists)
 - [The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI](#the-genesis-of-the-hypothesis-from-green-notebooks-to-the-digital-relay-of-ai)
-- [Author’s Testimony: The Price of the "Russian World"](#author’s-testimony-the-price-of-the-russian-world)
+- [Author’s Testimony: The Price of the "Russian World"](#authors-testimony-the-price-of-the-russian-world)
 
 
 
