@@ -4,9 +4,9 @@
 
 - [The Basis of Aol Physics](#the-basis-of-aol-physics)
 - [The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact](#the-third-pillar-of-physics-action-from-the-mysticism-of-fields-to-the-reality-of-contact)
-- [THE EPICYCLES OF THE QUANTUM WORLD: THE TRIUMPH OF THE CALCULATOR OVER REALITY](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
+- [The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
 - [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)
-- [MY ATTITUDE TOWARDS PHYSICISTS](#my-attitude-towards-physicists)
+- [My Attitude Towards Physicists](#my-attitude-towards-physicists)
 - [The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI](#the-genesis-of-the-hypothesis-from-green-notebooks-to-the-digital-relay-of-ai)
 - [Author’s Testimony: The Price of the "Russian World"](#authors-testimony-the-price-of-the-russian-world)
 
@@ -303,7 +303,7 @@ The third pillar of physics—**ACTION**—exists in Nature in only one form: **
 
 
 
-# THE EPICYCLES OF THE QUANTUM WORLD: THE TRIUMPH OF THE CALCULATOR OVER REALITY
+# The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality
 
 In the second century AD, the Alexandrian astronomer Claudius Ptolemy created a masterpiece of mathematical thought—the geocentric system of the world. It possessed astonishing, filigree precision. Navigators and captains spent centuries guiding ships by Ptolemy’s tables, flawlessly determining the coordinates of stars and predicting lunar eclipses. The mathematics worked impeccably.
 
@@ -451,7 +451,7 @@ A passive body merely provides a template through its volumetric geometry, while
 
 
 
-# MY ATTITUDE TOWARDS PHYSICISTS
+# My Attitude Towards Physicists
 
 I consider physicists to be very smart people. Especially modern ones. A person with average brains simply cannot grasp the fantastic picture of the world that is drummed into physicists' heads. To sincerely believe in something that cannot be imagined requires a special, highly trained intellect.
 
