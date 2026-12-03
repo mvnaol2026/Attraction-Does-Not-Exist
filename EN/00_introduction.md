@@ -68,7 +68,15 @@ The text was completed in Kyiv on May 10, 2026.
 - [Chapter 41. Anatomy of Impossible Mechanisms](/EN/41_anatomy_of_impossible_mechanisms.md)
 - [Chapter 42. The Superiority of Aol Physics Over Official Science and Other Alternative Models](/EN/42_superiority_of_aol_physics.md)
 - [Afterword](/EN/43_afterword.md)
-- **[ADDITIONAL MATERIALS](/EN/44_additional_materials.md)**
+- **[ADDITIONAL MATERIALS](/EN/44_additional_materials.md)**    
+The Basis of Aol Physics
+The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact
+The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality
+Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium
+My Attitude Towards Physicists
+The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI
+Author’s Testimony: The Price of the "Russian World
+
 
 
 
