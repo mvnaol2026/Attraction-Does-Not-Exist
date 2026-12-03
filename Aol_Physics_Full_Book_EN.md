@@ -8590,7 +8590,7 @@ The third pillar of physics—**ACTION**—exists in Nature in only one form: **
 
 
 
-# THE EPICYCLES OF THE QUANTUM WORLD: THE TRIUMPH OF THE CALCULATOR OVER REALITY
+# The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality
 
 In the second century AD, the Alexandrian astronomer Claudius Ptolemy created a masterpiece of mathematical thought—the geocentric system of the world. It possessed astonishing, filigree precision. Navigators and captains spent centuries guiding ships by Ptolemy’s tables, flawlessly determining the coordinates of stars and predicting lunar eclipses. The mathematics worked impeccably.
 
