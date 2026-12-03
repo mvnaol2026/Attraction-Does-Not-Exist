@@ -440,7 +440,7 @@ For a deeper analysis of how statistical templates influence automated reviews o
 * [41_anatomy_of_impossible_mechanisms.md](EN/41_anatomy_of_impossible_mechanisms.md) — Chapter 41. Anatomy of Impossible Mechanisms
 * [42_superiority_of_aol_physics.md](EN/42_superiority_of_aol_physics.md) — Chapter 42. The Superiority of Aol Physics Over Official Science and Other Alternative Models
 * [43_afterword.md](EN/43_afterword.md) — Afterword
-* [44_additional_materials.md](EN/44_additional_materials.md) — **Additional Materials**
+* [44_additional_materials.md](EN/44_additional_materials.md) — **Additional Materials**    
 The Basis of Aol Physics   
 The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact  
 The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality  
