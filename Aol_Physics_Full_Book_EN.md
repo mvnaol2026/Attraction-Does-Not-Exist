@@ -75,6 +75,12 @@ The text was completed in Kyiv on May 10, 2026.
 - [Chapter 42. The Superiority of Aol Physics Over Official Science and Other Alternative Models](#chapter-42-the-superiority-of-aol-physics-over-official-science-and-other-alternative-models)
 - [Afterword](#afterword)
 - **[ADDITIONAL MATERIALS](#additional-materials)**
+- [The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact](#the-third-pillar-of-physics-action-from-the-mysticism-of-fields-to-the-reality-of-contact)
+- [THE EPICYCLES OF THE QUANTUM WORLD: THE TRIUMPH OF THE CALCULATOR OVER REALITY](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
+- [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)
+- [MY ATTITUDE TOWARDS PHYSICISTS](#my-attitude-towards-physicists)
+- [The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI](#the-genesis-of-the-hypothesis-from-green-notebooks-to-the-digital-relay-of-ai)
+- [Author’s Testimony: The Price of the "Russian World"](#authors-testimony-the-price-of-the-russian-world)
 
 ---
 
@@ -8488,6 +8494,12 @@ In short, there are fundamental questions remaining within every single topic. T
 
 # ADDITIONAL MATERIALS
 
+- [The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact](#the-third-pillar-of-physics-action-from-the-mysticism-of-fields-to-the-reality-of-contact)
+- [THE EPICYCLES OF THE QUANTUM WORLD: THE TRIUMPH OF THE CALCULATOR OVER REALITY](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
+- [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)
+- [MY ATTITUDE TOWARDS PHYSICISTS](#my-attitude-towards-physicists)
+- [The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI](#the-genesis-of-the-hypothesis-from-green-notebooks-to-the-digital-relay-of-ai)
+- [Author’s Testimony: The Price of the "Russian World"](#authors-testimony-the-price-of-the-russian-world)
 
 
 ## The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact
