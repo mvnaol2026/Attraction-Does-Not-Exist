@@ -7343,7 +7343,7 @@ Official science provides zero mechanism for this contact push within an empty v
 
 **•	The Quantum Leaps of a Luminous Flame:**  
 An even greater absurdity commences when science attempts to explain why a campfire emits light. We are told that electrons inside the born atoms execute "quantum leaps" from high orbitals to low ones. At every single such mathematical hop, the electron emits a massless ghost — a photon. And this photon, lacking a rest mass, an acceleration phase, and an engine, instantaneously — from the zeroeth second — acquires a velocity of 300,000 kilometers per second and hurtles through an empty vacuum to warm your face.
-Official combustion represents a legalized thermodynamic chaos. Physics has recorded that heat and light are liberated upon the combination of atoms, yet instead of a mechanistic description of the process, it has jammed the space of the Universe with "electron clouds of probability" and "numerical potentials" that explode and heat entirely on their own, devoid of an elastic contact carrier.
+Official combustion represents a legalized thermodynamic chaos. Physics has recorded that heat and light are liberated upon the combination of atoms, yet instead of a mechanistic description of the process, it has jammed the space of the Universe with "electron clouds of probability" and "numerical potentials" that explode and heat entirely on their own, devoid of an contact carrier.
 
 ### Aol Physics on Combustion
 
