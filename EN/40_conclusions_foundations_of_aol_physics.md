@@ -183,6 +183,6 @@ Absolutely everything else is a consequence of these three primary discoveries o
 *   **Unity of Scales**: The world is indivisible. There is no separation into a quantum microworld and a relativistic macroworld. Everything obeys the same mechanical laws.
 *   **Final Conclusion**: All types of dynamics declared by official science are fundamentally nothing but AOLODYNAMICS.
 
-**P.S.** This axiomatic framework of Aol Physics is monumental and not subject to revision. However, the entire superstructure — from the geometry of specific microstructures to macroscopic consequences and simulation algorithms — is an open architecture. It demands massive theoretical development, refinement, and verification. This is a colossal field of work for decades to come, and I invite thinking logicians, physicists, and programmers, as well as AI, to jointly construct this new physical picture of the world.
+**P.S.** However, the entire superstructure — from the geometry of specific microstructures to macroscopic consequences and simulation algorithms — is an open architecture. It demands massive theoretical development, refinement, and verification. This is a colossal field of work for decades to come, and I invite thinking logicians, physicists, and programmers, as well as AI, to jointly construct this new physical picture of the world.
 
 [← Previous Chapter](39_big_bang_theory.md) | [Table of Contents](../README.md#-english-version--en---the-book-attraction-does-not-exist-in-45-files) | [Next Chapter →](41_anatomy_of_impossible_mechanisms.md)
