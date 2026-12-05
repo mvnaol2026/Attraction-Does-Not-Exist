@@ -164,6 +164,6 @@ In the end, we witness one and the same mechanism everywhere: contact, pressure,
 
 The might of electrical processes is explained not by the enigmatic properties of rare invisible particles barely crawling inside a void, but by the properties of a dense, continuous medium surrounding and permeating all substance, and capable of transmitting colossal mechanical interactions. Inside electricity and magnetism, we witness the power of the Mover of the Universe.
 
-**P.S.** The themes of electrical current and magnetism have been touched upon merely slightly. I apprehend harming the theory via incorrect assumptions. **The work upon electromagnetism is at the very beginning of beginnings.**
+**P.S.** The topics of electric current and magnetism are touched upon only briefly in this book—I deliberately avoid jumping to conclusions so as not to lead the theory astray with erroneous assumptions. Without a clear understanding of atomic structures, any description of electromagnetic processes — the motion of aols — will inevitably remain approximate. Systematic work on the nature of electromagnetism is currently at its very beginning. Moreover, it is impossible without the involvement of AI capabilities, as the human mind is incapable of speculatively calculating three-dimensional atomic structures.
 
 [← Previous Chapter](27_relativity_theory.md) | [Table of Contents](../README.md#-english-version--en---the-book-attraction-does-not-exist-in-45-files) | [Next Chapter →](29_electromagnetic_waves.md)
