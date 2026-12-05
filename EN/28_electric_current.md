@@ -29,7 +29,7 @@ Official science states that the power resides not within these "points," but wi
 The mechanism of making is completely absent, and it is fundamentally impossible to even fabricate one. Fields represent an absolute enigma; their creation cannot be explained, and therefore, it is left unexplained. The mechanism of their action is concurrently an enigma. In the end, everything devolves into mathematics, as always: "Shut up and calculate!" 
 The following axiom is just: the infinitesimal is fundamentally incapable of creating the powerful.
 
-In everything, commensurability is invariably required. Might creates might. The infinitesimal creates the infinitesimal. In real life, it never transpires otherwise. Yet within the framework of physicists — it "does." Inside their domain, matter emerges out of nothing constantly; particles are born continuously. Furthermore, they even manufactured the Universe out of a point. Gods.
+In everything, commensurability is invariably required. Might creates might. The infinitesimal creates the infinitesimal. In real life, it never transpires otherwise. 
 
 **A Walk Inside the Conductor**
 
