@@ -5095,7 +5095,6 @@ This absurdity was officially legitimized at the 1927 Solvay Conference, proclai
 
 The moment a scientist turns on a detector and looks at the instrument, a miracle called the "collapse of the wave function" occurs. A vast spatial probability cloud instantaneously, at faster-than-light speed, collapses into a single, rigid material point—a corpuscle. The moment the detector is turned off, the electron, in the exact same mystical manner, "un-collapses" back, dissolving once again into a spectral wave.
 
-
 Ponder this mechanism that we are invited to accept on faith, and pose three concrete engineering questions to official science:
 
 **•	What is the cloud composed of, and into what material substance does the particle smear?**    
@@ -5383,7 +5382,6 @@ Its quantity in the Universe always remains absolutely invariant. Matter operate
 
 **2.	Matter by itself is absolutely passive.**    
 This is a crucial postulate of QAT. There is no internal "energy" within matter as an autonomous entity. It contains no innate enigmatic charges or mysterious fields. In and of itself, it is an inert, driven mass.Matter is capable only of moving. Not on its own, but under the influence of other matter—in the form of bodies or the aol space.
-
 
 **The True Nature of "Fields," "Charges," and "Energy"**
 
@@ -6265,7 +6263,7 @@ Official science states that the power resides not within these "points," but wi
 The mechanism of making is completely absent, and it is fundamentally impossible to even fabricate one. Fields represent an absolute enigma; their creation cannot be explained, and therefore, it is left unexplained. The mechanism of their action is concurrently an enigma. In the end, everything devolves into mathematics, as always: "Shut up and calculate!" 
 The following axiom is just: the infinitesimal is fundamentally incapable of creating the powerful.
 
-In everything, commensurability is invariably required. Might creates might. The infinitesimal creates the infinitesimal. In real life, it never transpires otherwise. Yet within the framework of physicists — it "does." Inside their domain, matter emerges out of nothing constantly; particles are born continuously. Furthermore, they even manufactured the Universe out of a point. Gods.
+In everything, commensurability is invariably required. Might creates might. The infinitesimal creates the infinitesimal. In real life, it never transpires otherwise. 
 
 **A Walk Inside the Conductor**
 
