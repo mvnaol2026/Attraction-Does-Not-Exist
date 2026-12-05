@@ -66,10 +66,10 @@ This is an exceptionally vital proposition, because it is precisely what removes
 
 **6. The Universe Is Mechanistic and Unified**
 
-Science itself acknowledges that within the world of solid bodies, liquids, and gases, everything is mechanistic. There, it does not dispute that exclusively contact pressure operates. Yet for some reason, the moment the discourse shifts to the micro-world, it declares that everything there is different. It claims that other laws, another type of nature, and other principles operate there — principles that are impossible and paradoxical. This represents one of the greatest errors.
-
-It was an error to divide the world.  
-The micro-world and the macro-world do not exist as different worlds. There is a unified world of matter. It does not divide by dimensions. It is man who divides it due to the limitations of human vision. Nature, conversely, is not divided. The world is unified. Its laws are unified. And this represents one of the most vital consequences of the hypothesis concerning the aol space — it aggregates physics into a single whole.
+In the world of solids, liquids, and gases, science does not deny mechanics. Here, it is forced to agree: all motion is transmitted through physical contact (though even here, quantum physics attempts to replace direct contact with the interaction of fields).    
+Yet as soon as the conversation turns to the microworld, mainstream science abruptly changes the rules of the game. It declares that deep within matter, mechanics supposedly ceases to work, giving way to entirely different, paradoxical laws that are impossible in our familiar reality.    
+The artificial division of a single nature into two incompatible worlds is one of the major conceptual errors. The microworld and the macroworld do not exist as separate realities. There is only one unified world of matter that is not divided by scale. It is humans who divide it due to the limitations of our vision and instruments, while nature itself is indivisible.    
+The world is one, and its laws are unified at every level. Herein lies one of the main consequences of the aol space hypothesis: it restores the lost integrity to physics.
 
 **7. The Primary Mover of the Universe**
 
