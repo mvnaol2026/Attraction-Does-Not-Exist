@@ -7466,7 +7466,7 @@ The nozzle of a rocket possesses the geometry of an hourglass (it first narrows,
 
 1.	In the converging section, the chaotic, subsonic stream of gases compresses, its density drops, and its velocity grows, reaching the speed of sound at the narrowest point (the critical throat section).  
 2.	In the diverging section (the bell/skirt), the thermal expansion of the gas into a region of lower pressure transpires. Here, the chaotic thermal energy of the molecules definitively converts into the directed kinetic energy of the jet, and the velocity of the exhaust becomes supersonic.  
-3.	The resolution of forces upon the nozzle walls: The molecules of the expanding gas strike the angled, tensioned walls of the bell. The force of this impact resolves into vectors: the lateral components mutually cancel out, whereas the axial component is directed strictly forward. Thus, the angled pressure of the expanding gases upon the internal walls of the nozzle bell generates an additional thrust force (which in a vacuum accounts for up to half of the engine's total thrust).
+3.	The resolution of forces upon the nozzle walls: The molecules of the expanding gas strike the angled walls of the nozzle. The force of this impact resolves into vectors: the lateral components mutually cancel out, whereas the axial component is directed strictly forward. Thus, the angled pressure of the expanding gases upon the internal walls of the nozzle bell generates an additional thrust force (which in a vacuum accounts for up to half of the engine's total thrust).
 
 
 ### The Aol Version of Explaining the Processes of a Rocket's Reactive Motion
