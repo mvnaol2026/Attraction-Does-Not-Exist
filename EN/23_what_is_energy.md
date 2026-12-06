@@ -155,7 +155,7 @@ Let us dissect this "chief energy" of the macro-world and expose two fundamental
 
 **•	Paradox One: The Body Remained Identical. From Whence Came the Force?**
 
-Visualize two absolutely identical steel spheres manufactured at the same factory from the exact same batch of metal. One sphere rests motionless upon a table, while the second flies parallel to it at a velocity of 100 kilometers per hour.
+Visualize two absolutely identical steel spheres manufactured at the same factory from the exact same batch of metal. One sphere rests motionless upon a table, while the second flies at a velocity of 100 kilometers per hour.
 
 Let us conduct a deep chemical and physical analysis of them at the microscopic level. We shall observe that these spheres are absolutely identical. Within the flying sphere, the number of electrons, protons, or neutrons has not altered. Its iron atoms have not become heavier, they have not modified their charge, and they have not rearranged into a different crystal lattice. The mass of the flying sphere, according to the laws of classical mechanics, has remained precisely the same as that of the resting one. From the standpoint of the internal structure of matter, we are confronted by two indistinguishable twins. 
 
