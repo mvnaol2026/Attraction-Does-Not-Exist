@@ -8545,11 +8545,11 @@ The essence of this "new" principle boiled down to two appealing hypotheses:
 1. **The Concept of "Fields" (Faraday — Maxwell — Einstein):** Body A does not act on Body B directly; instead, it allegedly creates a "field" around itself that propagates from point to point at the speed of light and acts upon Body B at close range.
 2. **The Concept of "Carrier Exchange" (Quantum Field Theory):** Particles do not pull each other directly; they exchange virtual carrier quanta (photons, gluons, gravitons), like two ice skaters tossing a ball back and forth.
 
-At first glance, this sounds respectable. Yet one need only ask a single, simple engineering question—**"Does a rigid mechanical contact of surfaces occur during this process?"**—and the entire edifice of mainstream science collapses like a house of cards.
+At first glance, this sounds respectable. Yet one need only ask a single, simple engineering question—**"Does a rigid mechanical contact of surfaces occur during this process?"** — and the entire edifice of mainstream science collapses like a house of cards.
 
 **Why contactless "short-range action" is the exact same logical dead end, merely shrunk to the micro-scale:**
 * **The "Continuous Field" Trap:** What is a "field" materially? Which specific rigid carriers compose it? If it consists of particles, how do those particles transfer momentum to each other without touching? And if the field is immaterial (merely a set of numbers and vectors assigned to points in empty space), then transmitting action "from point to point" across a void is **the exact same action-at-a-distance**, merely sliced into billions of microscopic steps. A distance of $10^{-15}$ meters across a void is just as impassable for momentum transfer as a distance of $10^{15}$ meters.
-* **The "Particle Exchange" Trap:** Suppose two electrons toss photons at each other. To throw a ball and experience recoil, a hand must *brace* against the ball (make contact!), and to catch it, the ball must *strike* the palm. Yet in mainstream physics, particles and photons are considered "massless" and "point-like" (having zero volume and no solid boundary), making physical collision impossible—they must pass right through each other like ghosts. Moreover, tossing balls can only explain repulsion, never attraction!
+* **The "Particle Exchange" Trap:** Suppose two electrons toss photons at each other. To throw a ball and experience recoil, a hand must *brace* against the ball (make contact!), and to catch it, the ball must *strike* the palm. Yet in mainstream physics, particles and photons are considered "massless" and "point-like" (having zero volume and no solid boundary), making physical collision impossible — they must pass right through each other like ghosts. Moreover, tossing balls can only explain repulsion, never attraction!
 
 Thus, the **contactless "short-range action"** accepted in modern science is pure verbal camouflage. Scientists merely replaced the word "miracle" with the words "field" and "quantum," leaving the exact same contactless void at the foundation.
 
@@ -8560,9 +8560,9 @@ Thus, the **contactless "short-range action"** accepted in modern science is pur
 Once we discard the mysticism of action-at-a-distance and the verbal gymnastics of contactless local action, there remains **only one physically possible mechanism for material interaction—direct mechanical CONTACT**.
 
 Within the Quantum Theory of Aolodynamics (QTA), the concept of Action is restored to the solid ground of reality:
-1. **Absolute Congestion Instead of Void:** The entire Universe is filled without remainder by an ultra-dense packing of passive spherical primary elements—**aols**. There are no empty gaps between them across which action would need to "jump."
+1. **Absolute Congestion Instead of Void:** The entire Universe is filled without remainder by an ultra-dense packing of passive spherical primary elements — **aols**. There are no empty gaps between them across which action would need to "jump."
 2. **Geometry of Impenetrability:** Every aol possesses a rigid surface and finite volume. Two material elements cannot occupy the same coordinates in Cartesian space. Therefore, when one element is displaced by medium pressure, it **directly braces** against its neighbor and squeezes it forward.
-3. **The Impact Relay:** Every motion in the world—from atomic oscillation to planetary flight or a wave of light—is transmitted exclusively along a chain of tightly compressed contacts (following Newton's cradle kinematics). No contact, no pressure. No pressure, no motion.
+3. **The Impact Relay:** Every motion in the world—from atomic oscillation to planetary flight or a wave of light — is transmitted exclusively along a chain of tightly compressed contacts (following Newton's cradle kinematics). No contact, no pressure. No pressure, no motion.
 
 Here the unbreakable **Triad of Aol Physics** closes its loop:
 
@@ -8585,7 +8585,9 @@ $$\textbf{Matter (carriers)} \longrightarrow \textbf{Contact (action)} \longrigh
 
 Mainstream physics spent centuries trying to escape naive "action-at-a-distance," only to stop halfway, trapped in the logical dead end of **contactless "short-range action."** Any attempt to explain material interaction across a void—whether over a light-year or across the diameter of an atom—is doomed to fail, because emptiness can neither push nor hold.
 
-The third pillar of physics—**ACTION**—exists in Nature in only one form: **direct mechanical CONTACT** of densely packed matter. Only by recognizing contact as the sole means of transmitting motion does physics cease to be a religion of abstract formulas and become once again an honest science of the real world.
+The third pillar of physics — **ACTION** — exists in Nature in only one form: **direct mechanical CONTACT** of densely packed matter. Only by recognizing contact as the sole means of transmitting motion does physics cease to be a religion of abstract formulas and become once again an honest science of the real world.
+
+Thus, the world around us is a continuous interaction of matter with matter through prevailing contact pressure, which relentlessly generates motion and drives all observable changes.
 
 
 
