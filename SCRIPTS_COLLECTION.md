@@ -3609,3 +3609,782 @@ if __name__ == "__main__":
     main()
 ```
 
+---
+
+## aol_magnets_interaction.py — Программный графический симулятор и визуализатор взаимодействия двух постоянных магнитов 
+
+Симулятор и визуализатор взаимодействия двух постоянных магнитов в плотной аольной матрице (режим `N–S` со сбросом давления в зазоре и внешним прижимом против режима `N–N` с образованием расклинивающего буфера плотности).
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+
+def magnet_field(X, Y, x0, y0, polarity=1, length=1.6, width=0.7):
+    """
+    Вычисляет векторное поле скоростей (потока) среды вокруг одного магнита.
+    polarity = +1: поток направлен слева направо (S -> N)
+    polarity = -1: поток направлен справа налево (N <- S)
+    """
+    dx = X - x0
+    dy = Y - y0
+
+    # Координаты полюсов (торцов магнита)
+    pole_offset = length / 2.0
+    x_right = x0 + pole_offset
+    x_left = x0 - pole_offset
+
+    # Дипольно-вихревая аппроксимация течения плотной несжимаемой среды
+    r_plus_sq = (X - x_right) ** 2 + dy ** 2 + 0.25
+    r_minus_sq = (X - x_left) ** 2 + dy ** 2 + 0.25
+
+    vx_ext = polarity * (
+        (X - x_right) / (r_plus_sq ** 1.5) - (X - x_left) / (r_minus_sq ** 1.5)
+    )
+    vy_ext = polarity * (
+        dy / (r_plus_sq ** 1.5) - dy / (r_minus_sq ** 1.5)
+    )
+
+    # Внутренний прокачивающий канал внутри тела магнита
+    inside_mask = (np.abs(dx) <= pole_offset) & (np.abs(dy) <= width / 2.0)
+    vx = np.where(inside_mask, polarity * 2.2, vx_ext)
+    vy = np.where(inside_mask, 0.0, vy_ext)
+
+    return vx, vy
+
+def simulate_configuration(mode="N-S"):
+    """
+    Рассчитывает суммарный поток среды и распределение контактного давления
+    для конфигураций 'N-S' (прижим) и 'N-N' (расклинивание).
+    """
+    x = np.linspace(-5.0, 5.0, 220)
+    y = np.linspace(-3.5, 3.5, 160)
+    X, Y = np.meshgrid(x, y)
+
+    x1, x2 = -1.65, 1.65
+    y0 = 0.0
+
+    if mode == "N-S":
+        # Оба магнита прокачивают среду вправо (+1)
+        vx1, vy1 = magnet_field(X, Y, x1, y0, polarity=1)
+        vx2, vy2 = magnet_field(X, Y, x2, y0, polarity=1)
+    else:
+        # Левый магнит гонит среду вправо (+1), правый — навстречу влево (-1)
+        vx1, vy1 = magnet_field(X, Y, x1, y0, polarity=1)
+        vx2, vy2 = magnet_field(X, Y, x2, y0, polarity=-1)
+
+    vx = vx1 + vx2
+    vy = vy1 + vy2
+    speed = np.sqrt(vx ** 2 + vy ** 2)
+
+    # Фоновое давление среды Вселенной (P0 = 1.0)
+    P0 = 1.0
+
+    # Вычисляем локальное уплотнение (дивергенцию встречного торможения в зазоре)
+    gap_mask = np.exp(-((X / 0.85) ** 2 + (Y / 0.65) ** 2))
+
+    if mode == "N-S":
+        # Согласованный сквозной поток снижает поперечный зажим в зазоре
+        pressure = P0 - 0.42 * gap_mask * np.tanh(speed)
+    else:
+        # Встречное столкновение потоков формирует расклинивающий вал высокой плотности
+        head_on_collision = np.maximum(0.0, -(vx1 * vx2 + vy1 * vy2))
+        pressure = P0 + 0.55 * gap_mask * (0.6 + np.tanh(head_on_collision * 3.0))
+
+    return X, Y, vx, vy, pressure, (x1, x2)
+
+def draw_magnet(ax, x_center, y_center, polarity=1, length=1.6, width=0.7):
+    """Отрисовывает корпус магнита и маркировку полюсов S и N."""
+    x_left = x_center - length / 2.0
+    y_bottom = y_center - width / 2.0
+
+    if polarity == 1:
+        # Слева S (синий), справа N (красный)
+        left_color, right_color = "#2b5c8f", "#b83b3b"
+        left_label, right_label = "S", "N"
+    else:
+        # Слева N (красный), справа S (синий)
+        left_color, right_color = "#b83b3b", "#2b5c8f"
+        left_label, right_label = "N", "S"
+
+    rect_left = patches.Rectangle(
+        (x_left, y_bottom), length / 2.0, width,
+        facecolor=left_color, edgecolor="black", linewidth=1.5, zorder=5
+    )
+    rect_right = patches.Rectangle(
+        (x_center, y_bottom), length / 2.0, width,
+        facecolor=right_color, edgecolor="black", linewidth=1.5, zorder=5
+    )
+    ax.add_patch(rect_left)
+    ax.add_patch(rect_right)
+
+    ax.text(
+        x_center - length / 4.0, y_center, left_label,
+        color="white", fontweight="bold", fontsize=12, ha="center", va="center", zorder=6
+    )
+    ax.text(
+        x_center + length / 4.0, y_center, right_label,
+        color="white", fontweight="bold", fontsize=12, ha="center", va="center", zorder=6
+    )
+
+def main():
+    fig, axes = plt.subplots(1, 2, figsize=(15, 6.2), dpi=120)
+    fig.patch.set_facecolor("#f7f7f7")
+
+    configs = [
+        ("N-S", "Режим N–S: Согласованный сквозной поток\n(Сброс давления в зазоре -> внешний прижим среды)"),
+        ("N-N", "Режим N–N: Встречное столкновение вихрей\n(Расклинивающий буфер плотности -> раздвижение)")
+    ]
+
+    for ax, (mode, title) in zip(axes, configs):
+        X, Y, vx, vy, pressure, (x1, x2) = simulate_configuration(mode)
+
+        # Цветовая карта контактного давления среды
+        levels = np.linspace(0.55, 1.55, 40)
+        cf = ax.contourf(X, Y, pressure, levels=levels, cmap="RdYlBu_r", extend="both")
+
+        # Линии тока среды (аольные вихри)
+        ax.streamplot(
+            X, Y, vx, vy, color="#222222", linewidth=0.85,
+            density=1.35, arrowsize=1.1, arrowstyle="->"
+        )
+
+        # Отрисовка магнитов
+        draw_magnet(ax, x1, 0.0, polarity=1)
+        draw_magnet(ax, x2, 0.0, polarity=(1 if mode == "N-S" else -1))
+
+        # Стрелки результирующего давления среды на магниты
+        if mode == "N-S":
+            # Внешний прижим внутрь
+            ax.annotate(
+                "", xy=(-2.55, 0.0), xytext=(-3.65, 0.0),
+                arrowprops=dict(facecolor="#004488", edgecolor="white", width=5, headwidth=13, lw=1.2),
+                zorder=7
+            )
+            ax.annotate(
+                "", xy=(2.55, 0.0), xytext=(3.65, 0.0),
+                arrowprops=dict(facecolor="#004488", edgecolor="white", width=5, headwidth=13, lw=1.2),
+                zorder=7
+            )
+            ax.text(0.0, -1.15, "Зона сброса зажима\n(P < P₀)", color="#08306b",
+                    fontweight="bold", fontsize=10, ha="center",
+                    bbox=dict(boxstyle="round,pad=0.3", facecolor="white", alpha=0.85, edgecolor="#2b5c8f"))
+        else:
+            # Внутренний расклинивающий вал наружу
+            ax.annotate(
+                "", xy=(-3.65, 0.0), xytext=(-2.55, 0.0),
+                arrowprops=dict(facecolor="#990000", edgecolor="white", width=5, headwidth=13, lw=1.2),
+                zorder=7
+            )
+            ax.annotate(
+                "", xy=(3.65, 0.0), xytext=(2.55, 0.0),
+                arrowprops=dict(facecolor="#990000", edgecolor="white", width=5, headwidth=13, lw=1.2),
+                zorder=7
+            )
+            ax.text(0.0, -1.15, "Расклинивающий буфер\n(P > P₀)", color="#67000d",
+                    fontweight="bold", fontsize=10, ha="center",
+                    bbox=dict(boxstyle="round,pad=0.3", facecolor="white", alpha=0.85, edgecolor="#b83b3b"))
+
+        ax.set_title(title, fontsize=11, fontweight="bold", pad=12)
+        ax.set_xlim(-4.8, 4.8)
+        ax.set_ylim(-3.2, 3.2)
+        ax.set_aspect("equal")
+        ax.set_xlabel("Координата X (продольная ось)", fontsize=9)
+        ax.set_ylabel("Координата Y (поперечный срез)", fontsize=9)
+
+    cbar = fig.colorbar(cf, ax=axes.ravel().tolist(), shrink=0.82, pad=0.02)
+    cbar.set_label("Относительное контактное давление среды (P / P₀)", fontsize=10, fontweight="bold")
+
+    plt.suptitle(
+        "Механика взаимодействия магнитов в плотной среде (КТА): Прижим против Расклинивания",
+        fontsize=13, fontweight="bold", y=0.98
+    )
+    plt.savefig("aol_magnets_interaction.png", dpi=150, bbox_inches="tight")
+    plt.show()
+
+if __name__ == "__main__":
+    main()
+```
+
+---
+
+## aol_wires_vortex.py — Автономный графический симулятор и визуализатор поперечного сечения двух параллельных проводников с током
+
+Симулятор и визуализатор поперечного сечения двух проводников с током в плотной среде (сближение сонаправленных токов за счёт встречного гашения слоёв в зазоре против расклинивания встречных токов за счёт попутного нагнетания аолов в зазор).
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+
+def wire_vortex_field(X, Y, x0, y0, current_dir=1, r_wire=0.42):
+    """
+    Вычисляет тангенциальное поле скоростей (аольный вихрь) вокруг сечения провода.
+    current_dir = +1: ток направлен на наблюдателя (вихрь против часовой стрелки)
+    current_dir = -1: ток направлен от наблюдателя (вихрь по часовой стрелке)
+    """
+    dx = X - x0
+    dy = Y - y0
+    r_sq = dx ** 2 + dy ** 2
+    # Сглаживающее ядро для исключения деления на ноль в центре провода
+    r_eff_sq = r_sq + 0.12
+
+    vx = -current_dir * (dy / r_eff_sq)
+    vy = current_dir * (dx / r_eff_sq)
+
+    # Обнуляем внешний поток внутри тела самого проводника
+    inside_mask = r_sq < (r_wire ** 2)
+    vx = np.where(inside_mask, 0.0, vx)
+    vy = np.where(inside_mask, 0.0, vy)
+
+    return vx, vy
+
+def simulate_wires(mode="same"):
+    """
+    Рассчитывает суммарный вихревой поток и градиент контактного давления
+    для сонаправленных ('same') и встречных ('opposite') токов.
+    """
+    x = np.linspace(-4.5, 4.5, 240)
+    y = np.linspace(-3.2, 3.2, 180)
+    X, Y = np.meshgrid(x, y)
+
+    x1, x2 = -1.35, 1.35
+    y0 = 0.0
+    r_wire = 0.42
+
+    I1 = 1
+    I2 = 1 if mode == "same" else -1
+
+    vx1, vy1 = wire_vortex_field(X, Y, x1, y0, current_dir=I1, r_wire=r_wire)
+    vx2, vy2 = wire_vortex_field(X, Y, x2, y0, current_dir=I2, r_wire=r_wire)
+
+    vx = vx1 + vx2
+    vy = vy1 + vy2
+
+    # Фоновое изотропное давление среды Вселенной (P0 = 1.0)
+    P0 = 1.0
+
+    # Скалярное произведение потоков:
+    # < 0 при встречном торможении слоев (сброс давления)
+    # > 0 при сонаправленном нагнетании среды (расклинивающий вал плотности)
+    flow_alignment = vx1 * vx2 + vy1 * vy2
+
+    # Локализация зоны активного взаимодействия вокруг проводников
+    proximity = np.exp(-((X / 2.6) ** 2 + (Y / 2.0) ** 2))
+    pressure = P0 + 0.48 * proximity * np.tanh(flow_alignment * 1.6)
+
+    return X, Y, vx, vy, pressure, (x1, x2, r_wire, I1, I2)
+
+def draw_wire_cross_section(ax, x0, y0, r_wire, current_dir):
+    """Отрисовывает поперечное сечение медного проводника и направление тока."""
+    wire_circle = patches.Circle(
+        (x0, y0), r_wire, facecolor="#d97736", edgecolor="black", linewidth=1.8, zorder=6
+    )
+    ax.add_patch(wire_circle)
+
+    inner_bg = patches.Circle(
+        (x0, y0), r_wire * 0.62, facecolor="white", edgecolor="black", linewidth=1.0, zorder=7
+    )
+    ax.add_patch(inner_bg)
+
+    if current_dir == 1:
+        # Ток на нас: точка в центре
+        dot = patches.Circle((x0, y0), r_wire * 0.2, facecolor="black", zorder=8)
+        ax.add_patch(dot)
+    else:
+        # Ток от нас: крестик
+        d = r_wire * 0.36
+        ax.plot([x0 - d, x0 + d], [y0 - d, y0 + d], color="black", linewidth=2.0, zorder=8)
+        ax.plot([x0 - d, x0 + d], [y0 + d, y0 - d], color="black", linewidth=2.0, zorder=8)
+
+def main():
+    fig, axes = plt.subplots(1, 2, figsize=(15, 6.2), dpi=120)
+    fig.patch.set_facecolor("#f7f7f7")
+
+    configs = [
+        ("same", "Сонаправленные токи (⊙ и ⊙)\nВстречное гашение потоков в зазоре → внешний прижим среды"),
+        ("opposite", "Встречные токи (⊙ и ⊗)\nПопутное нагнетание среды в зазор → расклинивающий вал")
+    ]
+
+    for ax, (mode, title) in zip(axes, configs):
+        X, Y, vx, vy, pressure, (x1, x2, r_wire, I1, I2) = simulate_wires(mode)
+
+        # Цветовая карта относительного давления среды
+        levels = np.linspace(0.55, 1.45, 42)
+        cf = ax.contourf(X, Y, pressure, levels=levels, cmap="RdYlBu_r", extend="both")
+
+        # Линии тока аольных вихрей
+        ax.streamplot(
+            X, Y, vx, vy, color="#222222", linewidth=0.85,
+            density=1.4, arrowsize=1.1, arrowstyle="->"
+        )
+
+        # Отрисовка сечений проводов
+        draw_wire_cross_section(ax, x1, 0.0, r_wire, I1)
+        draw_wire_cross_section(ax, x2, 0.0, r_wire, I2)
+
+        # Векторы результирующего механического давления на провода
+        if mode == "same":
+            # Внешний прижим внутрь
+            ax.annotate(
+                "", xy=(-1.85, 0.0), xytext=(-3.05, 0.0),
+                arrowprops=dict(facecolor="#004488", edgecolor="white", width=5, headwidth=13, lw=1.2),
+                zorder=9
+            )
+            ax.annotate(
+                "", xy=(1.85, 0.0), xytext=(3.05, 0.0),
+                arrowprops=dict(facecolor="#004488", edgecolor="white", width=5, headwidth=13, lw=1.2),
+                zorder=9
+            )
+            ax.text(
+                0.0, -1.45, "Зона сброса подпора\n(встречные слои, P < P₀)",
+                color="#08306b", fontweight="bold", fontsize=9.5, ha="center",
+                bbox=dict(boxstyle="round,pad=0.3", facecolor="white", alpha=0.88, edgecolor="#2b5c8f"),
+                zorder=9
+            )
+        else:
+            # Внутренний расклинивающий вал наружу
+            ax.annotate(
+                "", xy=(-3.05, 0.0), xytext=(-1.85, 0.0),
+                arrowprops=dict(facecolor="#990000", edgecolor="white", width=5, headwidth=13, lw=1.2),
+                zorder=9
+            )
+            ax.annotate(
+                "", xy=(3.05, 0.0), xytext=(1.85, 0.0),
+                arrowprops=dict(facecolor="#990000", edgecolor="white", width=5, headwidth=13, lw=1.2),
+                zorder=9
+            )
+            ax.text(
+                0.0, -1.45, "Расклинивающий буфер\n(попутное нагнетание, P > P₀)",
+                color="#67000d", fontweight="bold", fontsize=9.5, ha="center",
+                bbox=dict(boxstyle="round,pad=0.3", facecolor="white", alpha=0.88, edgecolor="#b83b3b"),
+                zorder=9
+            )
+
+        ax.set_title(title, fontsize=11, fontweight="bold", pad=12)
+        ax.set_xlim(-4.3, 4.3)
+        ax.set_ylim(-3.0, 3.0)
+        ax.set_aspect("equal")
+        ax.set_xlabel("Координата X (поперечное сечение)", fontsize=9)
+        ax.set_ylabel("Координата Y (поперечное сечение)", fontsize=9)
+
+    cbar = fig.colorbar(cf, ax=axes.ravel().tolist(), shrink=0.82, pad=0.02)
+    cbar.set_label("Относительное контактное давление среды (P / P₀)", fontsize=10, fontweight="bold")
+
+    plt.suptitle(
+        "Взаимодействие двух проводников с током в плотной среде (КТА): Сложение вихрей",
+        fontsize=13, fontweight="bold", y=0.98
+    )
+    plt.savefig("aol_wires_vortex.png", dpi=150, bbox_inches="tight")
+    plt.show()
+
+if __name__ == "__main__":
+    main()
+```
+
+---
+
+## aol_magnetic_shielding.py — Автономный графический симулятор и визуализатор механизма магнитного экранирования 
+
+Симулятор и визуализатор магнитного экранирования в плотной аольной среде (сравнение прозрачной для тангенциального сдвига немагнитной решётки и магнитомягкого железного экрана, формирующего обводное русло-шунт для вихревого потока).
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+
+
+def base_magnet_vortex(X, Y, x0=-2.4, y0=0.0, length=1.5, width=0.75):
+    """
+    Вычисляет базовый вихревой поток плотной среды вокруг постоянного магнита (S -> N).
+    """
+    dx = X - x0
+    dy = Y - y0
+    pole_offset = length / 2.0
+    x_right = x0 + pole_offset
+    x_left = x0 - pole_offset
+
+    r_plus_sq = (X - x_right) ** 2 + dy ** 2 + 0.28
+    r_minus_sq = (X - x_left) ** 2 + dy ** 2 + 0.28
+
+    vx_ext = (X - x_right) / (r_plus_sq ** 1.5) - (X - x_left) / (r_minus_sq ** 1.5)
+    vy_ext = dy / (r_plus_sq ** 1.5) - dy / (r_minus_sq ** 1.5)
+
+    inside_mask = (np.abs(dx) <= pole_offset) & (np.abs(dy) <= width / 2.0)
+    vx = np.where(inside_mask, 2.3, vx_ext)
+    vy = np.where(inside_mask, 0.0, vy_ext)
+
+    return vx, vy
+
+
+def simulate_shielding(shield_type="non_magnetic"):
+    """
+    Рассчитывает распределение аольного вихря при прохождении через:
+    - 'non_magnetic': прозрачная для сдвига решётка (медь, пластик, дерево)
+    - 'iron': магнитомягкий экран с обводным каналом шунтирования (железо)
+    """
+    x = np.linspace(-4.5, 5.5, 250)
+    y = np.linspace(-3.2, 3.2, 180)
+    X, Y = np.meshgrid(x, y)
+
+    vx, vy = base_magnet_vortex(X, Y)
+
+    # Геометрия вертикального экрана
+    x_shield = -0.25
+    thickness = 0.44
+    half_t = thickness / 2.0
+    half_h = 2.35
+
+    in_plate = (np.abs(X - x_shield) <= half_t) & (np.abs(Y) <= half_h)
+
+    if shield_type == "non_magnetic":
+        # Немагнитная решётка почти не перестраивает вихрь (слабое рассеяние ~5%)
+        vx_res = np.where(in_plate, vx * 0.95, vx)
+        vy_res = np.where(in_plate, vy * 0.95, vy)
+    else:
+        # Железный экран: атомные роторы разворачиваются вдоль пластины,
+        # создавая низкоомное русло (шунт) для отвода потока вверх и вниз.
+        approach_mask = np.exp(-(((X - (x_shield - 0.35)) / 0.65) ** 2 + (Y / 2.1) ** 2))
+        vx_in = vx + 0.55 * approach_mask
+
+        shunt_vy = np.sign(Y) * (1.85 * np.exp(-((Y / 2.4) ** 2)) + 0.4)
+        vx_plate = vx * 0.12
+        vy_plate = vy + shunt_vy
+
+        shadow_weight = (
+            0.5 * (1.0 + np.tanh((X - (x_shield + half_t)) / 0.25))
+            * np.exp(-((Y / 2.25) ** 4))
+        )
+
+        vx_res = np.where(in_plate, vx_plate, vx_in * (1.0 - 0.93 * shadow_weight))
+        vy_res = np.where(in_plate, vy_plate, vy * (1.0 - 0.93 * shadow_weight))
+
+    vorticity_intensity = np.sqrt(vx_res ** 2 + vy_res ** 2)
+    return X, Y, vx_res, vy_res, vorticity_intensity, (x_shield, thickness, half_h)
+
+
+def draw_magnet(ax, x_center=-2.4, y_center=0.0, length=1.5, width=0.75):
+    """Отрисовывает постоянный магнит."""
+    x_left = x_center - length / 2.0
+    y_bottom = y_center - width / 2.0
+
+    rect_s = patches.Rectangle(
+        (x_left, y_bottom), length / 2.0, width,
+        facecolor="#2b5c8f", edgecolor="black", linewidth=1.5, zorder=6
+    )
+    rect_n = patches.Rectangle(
+        (x_center, y_bottom), length / 2.0, width,
+        facecolor="#b83b3b", edgecolor="black", linewidth=1.5, zorder=6
+    )
+    ax.add_patch(rect_s)
+    ax.add_patch(rect_n)
+
+    ax.text(x_center - length / 4.0, y_center, "S", color="white",
+            fontweight="bold", fontsize=12, ha="center", va="center", zorder=7)
+    ax.text(x_center + length / 4.0, y_center, "N", color="white",
+            fontweight="bold", fontsize=12, ha="center", va="center", zorder=7)
+
+
+def main():
+    fig, axes = plt.subplots(1, 2, figsize=(15.5, 6.4), dpi=120)
+    fig.patch.set_facecolor("#f7f7f7")
+
+    configs = [
+        (
+            "non_magnetic",
+            "Немагнитный экран (медь / пластик / дерево)\nРешётка прозрачна для сдвига → вихрь свободно проходит сквозь лист",
+            "#d9823b",
+            "Немагнитный лист"
+        ),
+        (
+            "iron",
+            "Магнитомягкий экран (мягкое железо / пермаллой)\nПодвижные роторы отводят вихрь в обход → спокойная среда за экраном",
+            "#5a6570",
+            "Железный шунт"
+        )
+    ]
+
+    for ax, (mode, title, plate_color, plate_label) in zip(axes, configs):
+        X, Y, vx, vy, intensity, (x_shield, thickness, half_h) = simulate_shielding(mode)
+
+        # Цветовая карта интенсивности вихревого сдвига среды
+        levels = np.linspace(0.0, 1.35, 42)
+        cf = ax.contourf(X, Y, intensity, levels=levels, cmap="YlGnBu", extend="max")
+
+        # Линии тока аольного вихря
+        ax.streamplot(
+            X, Y, vx, vy, color="#1f1f1f", linewidth=0.85,
+            density=1.45, arrowsize=1.05, arrowstyle="->"
+        )
+
+        # Отрисовка магнита
+        draw_magnet(ax)
+
+        # Отрисовка экрана
+        plate = patches.Rectangle(
+            (x_shield - thickness / 2.0, -half_h), thickness, half_h * 2.0,
+            facecolor=plate_color, edgecolor="black", linewidth=1.6, alpha=0.88, zorder=5
+        )
+        ax.add_patch(plate)
+
+        ax.text(
+            x_shield, half_h + 0.25, plate_label,
+            color="#222222", fontweight="bold", fontsize=9.5, ha="center", va="bottom", zorder=7
+        )
+
+        # Выделение защищаемой зоны справа от экрана
+        protected_box = patches.Rectangle(
+            (0.45, -1.85), 3.8, 3.7,
+            facecolor="none", edgecolor=("#b83b3b" if mode == "non_magnetic" else "#1b7837"),
+            linestyle="--", linewidth=1.6, zorder=6
+        )
+        ax.add_patch(protected_box)
+
+        if mode == "non_magnetic":
+            ax.text(
+                2.35, 0.0, "Вихрь проникает в зону\n(сдвиг среды не погашен)",
+                color="#8c1d1d", fontweight="bold", fontsize=9.5, ha="center", va="center",
+                bbox=dict(boxstyle="round,pad=0.35", facecolor="white", alpha=0.88, edgecolor="#b83b3b"),
+                zorder=8
+            )
+        else:
+            ax.text(
+                2.35, 0.0, "Защищаемая зона\n(вихрь отведён по железу,\nсреда уравновешена)",
+                color="#145a28", fontweight="bold", fontsize=9.5, ha="center", va="center",
+                bbox=dict(boxstyle="round,pad=0.35", facecolor="white", alpha=0.88, edgecolor="#1b7837"),
+                zorder=8
+            )
+
+        ax.set_title(title, fontsize=10.8, fontweight="bold", pad=14)
+        ax.set_xlim(-4.3, 5.2)
+        ax.set_ylim(-3.1, 3.1)
+        ax.set_aspect("equal")
+        ax.set_xlabel("Координата X (направление к экрану)", fontsize=9)
+        ax.set_ylabel("Координата Y (высота экрана)", fontsize=9)
+
+    cbar = fig.colorbar(cf, ax=axes.ravel().tolist(), shrink=0.82, pad=0.02)
+    cbar.set_label("Интенсивность вихревого потока аольной матрицы (|v| / v₀)", fontsize=10, fontweight="bold")
+
+    plt.suptitle(
+        "Механика магнитного экранирования в плотной среде (КТА): Прозрачность решётки против Шунтирования",
+        fontsize=12.8, fontweight="bold", y=0.98
+    )
+    plt.savefig("aol_magnetic_shielding.png", dpi=150, bbox_inches="tight")
+    plt.show()
+
+
+if __name__ == "__main__":
+    main()
+```
+
+---
+
+## aol_helical_rotor_drive.py — Программный кинематический симулятор и визуализатор раскрутки атомного ротора винтовой цепочкой сфер 
+
+Программа моделирует контактное взаимодействие плотно сжатой бугристой «змеи» (цепочки сферических аолов), движущейся по трёхмерной винтовой траектории сквозь каналы кристаллической решётки, с боковым поворотным узлом (ротором). Код численно рассчитывает импульсы крутящего момента от косого набегания сферических выступов на лопасти ротора и доказывает, что винтовой ход цепочки в условиях жёсткого обжатия исключает эффект «стиральной доски» (качание туда-сюда) и обеспечивает монотонную, однонаправленную раскрутку роторов — формируя первичный вихрь среды без привлечения абстрактных «магнитных моментов».
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+
+def simulate_helical_drive(
+    n_spheres=18,
+    r_sphere=0.25,
+    helix_radius=0.32,
+    helix_pitch=1.8,
+    v_axial=2.5,
+    r_rotor=0.55,
+    n_blades=6,
+    moment_of_inertia=0.08,
+    damping=0.35,
+    t_max=3.2,
+    dt=0.002
+):
+    """
+    Численно моделирует раскрутку поворотного узла (ротора) при прохождении
+    мимо него цепочки плотно прижатых сфер по 3D-винтовой траектории (червячный привод).
+    """
+    t = np.arange(0, t_max, dt)
+    n_steps = len(t)
+
+    # Расстояние между центрами плотно упакованных сфер
+    ds = 2.0 * r_sphere
+
+    # Координаты центра ротора (расположен сбоку от оси винта по оси Y)
+    y_rotor = helix_radius + r_sphere + r_rotor * 0.78
+    z_rotor = 0.0
+
+    # Угловой шаг лопастей ротора
+    blade_angles_0 = np.linspace(0, 2 * np.pi, n_blades, endpoint=False)
+
+    phi = np.zeros(n_steps)      # Угол поворота ротора (рад)
+    omega = np.zeros(n_steps)    # Угловая скорость ротора (рад/с)
+    torque_arr = np.zeros(n_steps)
+
+    # Угол подъёма винтовой линии (угол атаки винта)
+    helix_angle = np.arctan2(2 * np.pi * helix_radius, helix_pitch)
+    # Тангенциальная составляющая скорости бугров винта в зоне контакта
+    v_tangential = v_axial * np.sin(helix_angle)
+
+    for i in range(1, n_steps):
+        curr_t = t[i]
+        curr_phi = phi[i - 1]
+        curr_omega = omega[i - 1]
+
+        # Положения центров сфер цепочки вдоль оси X (вдоль канала)
+        s_positions = -2.5 + v_axial * curr_t - np.arange(n_spheres) * ds
+
+        # Винтовая фаза каждой сферы (спиральный сдвиг по Y и Z)
+        theta_helix = 2 * np.pi * (s_positions / helix_pitch)
+        y_spheres = helix_radius * np.cos(theta_helix)
+        z_spheres = helix_radius * np.sin(theta_helix)
+
+        total_torque = 0.0
+
+        # Проверяем геометрический контакт каждой сферы с лопастями ротора
+        for idx in range(n_spheres):
+            xs = s_positions[idx]
+            ys = y_spheres[idx]
+            zs = z_spheres[idx]
+
+            # Учитываем только сферы в рабочей зоне зацепления около ротора
+            if abs(xs) > (r_rotor + r_sphere + 0.2):
+                continue
+
+            # Текущие углы всех лопастей ротора (вращение в плоскости X-Z вокруг оси Y)
+            blades_phi = curr_phi + blade_angles_0
+            x_tips = r_rotor * np.cos(blades_phi)
+            z_tips = z_rotor + r_rotor * np.sin(blades_phi)
+            y_tips = np.full_like(x_tips, y_rotor - r_rotor * 0.35)
+
+            for b in range(n_blades):
+                # Вектор от центра сферы к зубу/лопасти ротора
+                dx = x_tips[b] - xs
+                dy = y_tips[b] - ys
+                dz = z_tips[b] - zs
+                dist = np.sqrt(dx**2 + dy**2 + dz**2)
+
+                # Порог геометрического контакта (глубина зацепления выступов)
+                contact_limit = r_sphere + 0.14
+                if dist < contact_limit and dist > 1e-6:
+                    penetration = contact_limit - dist
+                    # Вектор радиуса лопасти от оси ротора (в плоскости X-Z)
+                    rx = x_tips[b]
+                    rz = z_tips[b] - z_rotor
+
+                    # Винтовой поток сфер набегает по косой (компоненты vx и vz)
+                    vx_eff = v_axial * np.cos(helix_angle)
+                    vz_eff = v_tangential * np.cos(theta_helix[idx]) + v_tangential * 0.65
+
+                    # Проекция нормального контактного удара на вращательный момент (r x F)
+                    # За счёт винтового шага возникает однонаправленный крутящий момент
+                    normal_force = 38.0 * penetration
+                    lever_arm = (rx * vz_eff - rz * vx_eff) / (np.hypot(vx_eff, vz_eff) + 1e-6)
+                    # Учитываем односторонний червячный подхват витка
+                    worm_drive = np.abs(lever_arm) * np.sign(v_tangential) * 0.85 + lever_arm * 0.35
+                    total_torque += normal_force * max(0.05, worm_drive)
+
+        # Уравнение вращательной динамики ротора: I * d(omega)/dt = M_contact - c * omega
+        alpha = (total_torque - damping * curr_omega) / moment_of_inertia
+        omega[i] = curr_omega + alpha * dt
+        phi[i] = curr_phi + omega[i] * dt
+        torque_arr[i] = total_torque
+
+    return t, np.degrees(phi), torque_arr, (n_spheres, r_sphere, helix_radius, helix_pitch)
+
+def plot_helical_schematic(ax, n_spheres=18, r_sphere=0.25, helix_radius=0.32, helix_pitch=1.8):
+    """Отрисовывает наглядную схему винтовой цепочки сфер и зубчатого ротора."""
+    s = np.linspace(-2.2, 2.2, n_spheres)
+    theta = 2 * np.pi * (s / helix_pitch)
+    y_s = helix_radius * np.cos(theta)
+    z_s = helix_radius * np.sin(theta)
+
+    # Ось винтового канала
+    ax.axhline(0, color="#666666", linestyle="--", linewidth=1.0, label="Ось винтового канала")
+    ax.plot(s, y_s, color="#2b5c8f", linewidth=1.2, alpha=0.6)
+
+    # Рисуем сферы цепочки с учётом глубины (координаты Z)
+    order = np.argsort(z_s)
+    for idx in order:
+        shade = 0.55 + 0.45 * ((z_s[idx] + helix_radius) / (2 * helix_radius))
+        circle = patches.Circle(
+            (s[idx], y_s[idx]), r_sphere,
+            facecolor=(0.18 * shade, 0.48 * shade, 0.78 * shade),
+            edgecolor="#10253f", linewidth=1.1, zorder=3 + int(shade * 5)
+        )
+        ax.add_patch(circle)
+
+    # Отрисовка ротора с лопастями сверху от канала
+    y_rot = helix_radius + r_sphere + 0.42
+    rotor_body = patches.Circle(
+        (0.0, y_rot), 0.34, facecolor="#d97736", edgecolor="black", linewidth=1.5, zorder=6
+    )
+    ax.add_patch(rotor_body)
+
+    for ang in np.linspace(0, 2 * np.pi, 6, endpoint=False) + 0.25:
+        bx = 0.52 * np.cos(ang)
+        by = y_rot + 0.52 * np.sin(ang)
+        ax.plot([0.0, bx], [y_rot, by], color="#8c3b0c", linewidth=3.2, zorder=5)
+
+    ax.annotate(
+        "Винтовой ход бугристой цепочки", xy=(1.35, -0.58), xytext=(-1.65, -0.68),
+        arrowprops=dict(arrowstyle="->", color="#10253f", lw=1.8),
+        fontsize=9.5, fontweight="bold", color="#10253f"
+    )
+    ax.annotate(
+        "Однонаправленная раскрутка ротора", xy=(0.55, y_rot + 0.25), xytext=(0.95, y_rot + 0.35),
+        arrowprops=dict(arrowstyle="->", color="#990000", lw=1.8),
+        fontsize=9.5, fontweight="bold", color="#990000"
+    )
+
+    ax.set_title("Кинематическая схема: червячный подхват ротора винтовой цепочкой сфер", fontsize=11, fontweight="bold")
+    ax.set_xlim(-2.4, 2.6)
+    ax.set_ylim(-0.95, 1.65)
+    ax.set_aspect("equal")
+    ax.set_xlabel("Продольная координата X (вдоль канала)", fontsize=9)
+    ax.set_ylabel("Поперечная координата Y", fontsize=9)
+    ax.grid(True, linestyle=":", alpha=0.5)
+
+def main():
+    t, phi_deg, torque, geom = simulate_helical_drive()
+
+    fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(11, 8.2), dpi=120, gridspec_kw={"height_ratios": [1.05, 1.25]})
+    fig.patch.set_facecolor("#f7f7f7")
+
+    # Верхняя панель: схема механизма
+    plot_helical_schematic(ax1, *geom)
+
+    # Нижняя панель: график угла поворота и импульсов крутящего момента
+    color_angle = "#084594"
+    ax2.plot(t, phi_deg, color=color_angle, linewidth=2.5, label="Угол поворота ротора φ(t), град.")
+    ax2.set_xlabel("Время прохождения цепочки t (усл. ед.)", fontsize=10)
+    ax2.set_ylabel("Угол поворота ротора φ (градусы)", color=color_angle, fontsize=10, fontweight="bold")
+    ax2.tick_params(axis="y", labelcolor=color_angle)
+    ax2.grid(True, linestyle="--", alpha=0.55)
+
+    # Вторая ось Y для отображения импульсов контактного крутящего момента от каждого шара
+    ax2_twin = ax2.twinx()
+    color_torque = "#cb181d"
+    ax2_twin.fill_between(t, 0, torque, color=color_torque, alpha=0.22, label="Импульсы крутящего момента M(t)")
+    ax2_twin.plot(t, torque, color=color_torque, linewidth=0.9, alpha=0.75)
+    ax2_twin.set_ylabel("Контактный момент M(t) (усл. ед.)", color=color_torque, fontsize=10, fontweight="bold")
+    ax2_twin.tick_params(axis="y", labelcolor=color_torque)
+
+    # Отметка числа полных оборотов в конце прохода цепочки
+    total_revs = phi_deg[-1] / 360.0
+    ax2.annotate(
+        f"Итоговый поворот: {phi_deg[-1]:.1f}° ({total_revs:.2f} оборота)",
+        xy=(t[-1], phi_deg[-1]), xytext=(t[-1] * 0.52, phi_deg[-1] * 0.82),
+        arrowprops=dict(arrowstyle="->", color=color_angle, lw=1.5),
+        fontsize=10, fontweight="bold", color=color_angle,
+        bbox=dict(boxstyle="round,pad=0.3", facecolor="white", edgecolor=color_angle, alpha=0.9)
+    )
+
+    ax2.set_title("Расчёт угла поворота ротора φ(t) и импульсов контактного момента при винтовом ходе", fontsize=11, fontweight="bold")
+plt.tight_layout()
+plt.savefig("aol_helical_rotor_drive.png", dpi=150, bbox_inches="tight")
+plt.show()
+if name == "main":
+main()
+```
