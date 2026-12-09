@@ -445,6 +445,7 @@ The Basis of Aol Physics
 The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact  
 The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality  
 Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium  
+Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”    
 My Attitude Towards Physicists  
 The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI  
 Author’s Testimony: The Price of the "Russian World"
