@@ -6,6 +6,7 @@
 - [The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact](#the-third-pillar-of-physics-action-from-the-mysticism-of-fields-to-the-reality-of-contact)
 - [The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
 - [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)
+- [Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”](#nikola-tesla-the-great-20th-century-mechanic-against-curved emptiness)
 - [My Attitude Towards Physicists](#my-attitude-towards-physicists)
 - [The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI](#the-genesis-of-the-hypothesis-from-green-notebooks-to-the-digital-relay-of-ai)
 - [Author’s Testimony: The Price of the "Russian World"](#authors-testimony-the-price-of-the-russian-world)
@@ -357,15 +358,11 @@ And just as heliocentrism once cleansed astronomy of the accumulation of Ptolema
 
 > **Elasticity of a body is a manifestation of the action of the aol medium upon the volumetric geometry of a passive body forcibly altered by an external action.**
 
----
-
 ### The Trap of the Obvious
 
 We compress a steel spring, bend a ruler, or stretch a rubber band—and our palm instantly feels a dense, stubborn pushback. As soon as we let go, the object snaps back into its original shape. For human perception, this is enough to jump to a seemingly obvious conclusion: *"The body itself is resisting. Invisible springs and some kind of 'memory' are hidden inside it, forcing the substance to regain its former appearance."*
 
 Yet the moment we apply strict materialistic logic and ask a direct question—**what exactly inside a piece of dead, passive matter pushes the atoms back, and where does this continuous work come from?**—the neat textbook picture crumbles to dust.
-
----
 
 ### The Mainstream View: Hooke’s Law Bookkeeping and the Magic of the Void
 
@@ -379,8 +376,6 @@ When textbooks are forced down to the atomic level to explain *why* a crystal la
 
 Once again, mainstream physics has replaced a real physical mechanism with mathematical camouflage, endowing passive matter with mystical internal forces.
 
----
-
 ### QTA Axiomatics: Total Passivity and Unified Symbiosis
 
 The Quantum Theory of Aolodynamics (QTA) strips matter of all human-invented regalia. Let us recall our unshakeable foundation: **matter is totally passive at all times.**
@@ -392,8 +387,6 @@ It is held together by the sole real Prime Mover of the Universe—**the aol spa
 Every macro-body is submerged in an ultra-dense, omnidirectionally pressing, and continuously vibrating ($\approx 10^{13}\text{ Hz}$) ocean of aols. The medium and the body submerged within it form a **single balanced symbiosis**. In this tandem, the body acts strictly as a totally passive geometric template, while all activity, pressure, and dynamics belong exclusively to the aol matrix.
 
 What we call the "natural shape" of a body is, in reality, the **point of geometric rest of the medium itself**. The initial configuration of a crystal lattice is the sole position of passive atoms in which the multi-ton press of the surrounding aol space is balanced along all coordinate axes.
-
----
 
 ### The Mechanics of Elasticity in QTA: Atomic Geometry Alteration and Asymmetrical Pummeling
 
@@ -420,8 +413,6 @@ Under any elastic impact—whether compressing a steel cube or stretching a rubb
 
 The instant the external action ceases, the uneven pummeling of the medium (increased impact frequency in compressed zones combined with intensified lateral pressure on bound elements forced out of equilibrium) **literally hammers the deformed atoms back into their original, most compact and symmetrical 3D configuration**. Once symmetry is restored, pummeling from all sides equalizes again, and motion stops.
 
----
-
 ### Tangible Proof: The Poisson Effect Without Tabular Camouflage
 
 Well-known in mechanics of materials, the **Poisson effect** serves as direct macroscopic confirmation that elasticity is governed by the alteration of an atom's 3D geometry and the external press of the medium.
@@ -432,8 +423,6 @@ In Aol Physics, the mechanism is crystal clear:
 
 1. **Under axial tension**, the external action stretches the 3D atomic frameworks lengthwise. Passive bound aols-lunols realign along the vector of pull, freeing geometric space along the flanks. The surrounding aol matrix ($\approx 10^{13}\text{ Hz}$), pressing continuously from all directions, immediately squeezes the narrowed framework from the sides—the rod "thins out" under the lateral press of the medium. At the same time, the axially elongated atom exposes a sharply increased lateral area to transverse pummeling (the geometric factor). The moment you release the ends, this powerful transverse pressure of the medium drives the elongated atoms back into a compact sphere, restoring the rod's original thickness and length.
 2. **Under axial compression**, a mirror-image process unfolds: the atom flattens vertically and bulges laterally. In the flattened zone, the vibrational clamping frequency spikes (the frequency factor), while the bulging sides are exposed to intensified matrix pummeling (the geometric factor). Removing the load allows the medium from both fronts—top/bottom and sides—to drive the framework back into its initial symmetry.
-
----
 
 ### The Elastic Limit: Reassembly and Fracture
 
@@ -446,6 +435,71 @@ This exact same mechanics, without a single abstraction, explains where elastici
 
 Elasticity is not an innate property of matter, but the external grip of aol space.
 A passive body merely provides a template through its volumetric geometry, while all the work of resistance, shape retention, and recovery is performed by the sole Prime Mover of the Universe. In a world where neither void nor mystical attraction exists, every spring compresses and expands exclusively within the vise of the surrounding matrix.
+
+
+
+
+
+# Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”
+
+For me, there are three great figures in physics. I did not stand on the shoulders of these giants, as until recently I knew almost nothing of their true views; yet having discovered them, I feel a profound respect.
+
+The first of them is Aristotle, who grasped the most essential truth in physics: motion is impossible without an external pushing contact force. He was mistaken in many other respects, but this fundamental principle holds true. The science of the Modern Era, represented by Galileo and Newton, rejected it, and modern physics has never restored it—drifting instead into “short-range action” driven by a strange mechanism that not even its own creators understand.
+
+The second is Max Planck, who uncovered the quantum nature of the world. He was a deeply honest scientist: he openly admitted that he did not understand the physics of the process, that he had introduced quantization merely as a mathematical crutch, and he spent the rest of his life searching in vain for a physical explanation of the “paradox” he had discovered. He rejected “flying” quanta, yet never realized that quantization is the discrete, portioned tapping of atoms and the aols of the medium. Nothing flies anywhere, yet it strikes discretely. It was precisely these tiny impacts that Planck unknowingly calculated.
+
+And the third physicist on my list of respect is Nikola Tesla, who came remarkably close to a true understanding of how the world works. I sincerely regret that humanity never got to see his manuscripts.
+
+This chapter is dedicated to him.
+
+Nikola Tesla is usually portrayed as an eccentric inventor of coils and alternating-current generators. Yet he considered himself first and foremost a physicist-mechanic and natural philosopher who relied on strict determinism and tangible cause-and-effect relationships. When theoretical physics in the early 20th century took a sharp turn toward abstract formulas, empty spacetime, and photons “flying through nothingness,” Tesla stood among the few prominent scientists who openly challenged this trend, calling the new physics a return to medieval scholasticism.
+
+### 1. The Battle Against “a Beggar Clothed in Purple”
+
+In the 1920s and 1930s, at the height of the worldwide cult surrounding Albert Einstein, Nikola Tesla regularly spoke out in major American newspapers (*The New York Times*, *New York Herald Tribune*) with fierce and remarkably precise engineering criticism of the theory of relativity.
+
+For Tesla, the ultimate criterion of truth remained the presence of a physical mechanism and a material medium. He regarded the idea that empty space could “curve” under the weight of stars and thereby hold planets in orbit as a logical absurdity:
+
+*“To say that in the presence of large bodies space becomes curved is equivalent to stating that something can act upon nothing. I, for one, refuse to subscribe to such a view.”* (Nikola Tesla, *New York Herald Tribune*, 1932)
+
+In Tesla’s view, 20th-century theoretical physics had committed a fatal substitution: it threw the real physical medium out of its calculations, replaced it with a set of tensors and geometric coordinates, and then declared those mathematical symbols to be reality itself. In a 1935 interview with *The New York Times*, Tesla coined a famous phrase for this phenomenon, calling the theory of relativity “a beggar clothed in purple whom ignorant people take for a king.” He pointed out directly that scientists had lost their way by placing mathematical equations above real physical experiment and a genuine understanding of natural phenomena.
+
+### 2. A Superdense Elastic Medium and Longitudinal “Shock” Waves
+
+Denying the existence of emptiness, Tesla relied on the concept of a primary universal medium (the ether) densely filling the entire Universe. At the same time, his vision of it differed radically from the naive 19th-century models that treated the ether as a rarefied gas or a “wind.”
+
+Tesla viewed space as a medium infinitely fine in structure, yet unimaginably dense, elastic, and virtually incompressible, behaving at high frequencies like an ultra-rigid crystal. From this architecture of the medium stemmed his main disagreements with the official electrodynamics of Hertz and Maxwell:
+
+* **Rejection of transverse waves in a vacuum.** Official physics claimed that radio waves and light propagate as transverse oscillations (like ripples on the surface of water), inevitably dispersing and attenuating in space. Tesla considered the model of Hertzian waves a gross error and a dead end.
+* **Longitudinal waves of compression and pressure.** According to Tesla, in a dense, compressed universal medium, any impulse is transmitted longitudinally—as a wave of elastic compression and rarefaction traveling from element to element in a straight line, much like sound in water or the blow of a hammer passing through a long steel rod.
+* **Absence of “internal energy” in matter.** Tesla rejected Einstein’s formula $E = mc^2$ as the conversion of matter into mystical “pure energy.” In his landmark 1900 article *“The Problem of Increasing Human Energy”* and in later works, he insisted that all matter is inherently passive and possesses no mysterious internal engine. Every process—from the motion of electrons to radioactive decay—is powered from the outside by the continuous pressure and vibrations of the surrounding universal medium, while material bodies act merely as converters and resonators of this cosmic pressure.
+
+### 3. The “Dynamic Theory of Gravity” and the Mystery of the Missing Archives
+
+Tesla regarded the “Dynamic Theory of Gravity,” on which he worked for several decades, as the crowning theoretical achievement of his life. In July 1937, on his 81st birthday, he officially announced to the press that he had completed this theory, stating that it *“explains the causes of this force and the motions of heavenly bodies under its influence so satisfactorily that it will put an end to idle speculations and false conceptions, as that of curved space.”*
+
+The manuscript itself was never published during the author’s lifetime; however, from his articles, interviews, and patent specifications (including his famous 1901 patent for an *“Apparatus for the Utilization of Radiant Energy”*), the core contours of his gravitational model can be reconstructed:
+
+1. **Rejection of the mysticism of “attraction.”** Tesla completely ruled out the idea of action at a distance—the ability of one body to pull another across empty space without physical contact. In his worldview, gravity is the result of an external dynamic action of the universal medium upon material bodies.
+2. **The role of the primary medium as the Prime Mover.** The entire Universe is filled with a primary medium in a state of continuous high-frequency motion and colossal internal tension. Material bodies are immersed in this medium and subjected to its constant omnidirectional pressure.
+3. **Shielding and the pressure gradient.** Every massive body (a star or a planet), through its dense atomic structure, introduces a disturbance and attenuates the action of the universal medium passing through it. As a result, a pressure gradient (a differential in medium tension) forms in the space around massive objects, and neighboring bodies are physically pushed toward one another by external pressure, moving along the path of least resistance.
+4. **Unity of mechanics and electromagnetism.** Tesla maintained that there are no separate, independent forces in nature: gravity, inertia, light, and electricity are merely different manifestations of mechanical compression, vibration, and vortex motion within one and the same dense cosmic medium.
+
+### 4. The Tragic Finale of a Great Practitioner
+
+This uncompromising stance cost Tesla total isolation within the academic world. After banker J. P. Morgan cut off funding for the Wardenclyffe Tower—upon learning that the inventor intended to transmit impulses through the Earth and the medium free of charge rather than sell metered power—Tesla was cut off from laboratories and major capital. Leading university professors preferred not to debate him on substance, dismissing his challenges to Einstein as the “eccentricity of an old engineer.”
+
+Nikola Tesla died entirely alone on January 7, 1943, at the age of 86, in Room 3327 of the Hotel New Yorker from heart failure. Immediately after his death, agents of the FBI and the U.S. Office of Alien Property Custodian opened his safes and confiscated all his scientific papers, notebooks, and the very manuscript of the *Dynamic Theory of Gravity*. Officially, the authorities announced that they had found nothing of practical value in the papers, yet a substantial portion of his theoretical legacy was never made public.
+
+### Parallels with Aol Physics (QTA)
+
+Nikola Tesla’s engineering intuition remarkably anticipated the core principles of the Quantum Theory of Aolodynamics (QTA), formulated in 2000:
+
+* **A single dense stationary medium instead of emptiness** — in Tesla’s view, a superdense elastic ether; in QTA, a stationary close-packed lattice of spherical aols under permanent vibrational confinement ($\approx 10^{13}\text{ Hz}$).
+* **Longitudinal elastic impulses instead of “flying photons”** — a relay of contact taps along a chain of medium elements.
+* **Rejection of the mysticism of “attraction” and “internal energy”** in favor of the passivity of matter and the prevailing external pressure of the medium as the sole Prime Mover of the Universe.
+
+The Quantum Theory of Aolodynamics (QTA) was developed from scratch, independently of Nikola Tesla’s views, of which I was unaware at the time. This makes the convergence in fundamental principles all the more remarkable. Not knowing another’s conception spared me the risk of falling into the rut of Tesla’s ideas or coming under the sway of his authority. While working on the hypothesis, concepts of the ether fell outside my field of view altogether, and aol space itself was from the very beginning conceived not as a passive medium, but as the fundamental foundation of the Universe. Within this model, it acts not merely as a prime mover, but as the active builder of complex matter—from atoms to macro-objects—forming them and holding them in a bound state. In this picture of the world, the role of aol space is not merely great—it is absolute.
 
 
 
