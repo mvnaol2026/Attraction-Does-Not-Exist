@@ -305,6 +305,8 @@ Thus, the world around us is a continuous interaction of matter with matter thro
 
 
 
+
+
 # The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality
 
 In the second century AD, the Alexandrian astronomer Claudius Ptolemy created a masterpiece of mathematical thought—the geocentric system of the world. It possessed astonishing, filigree precision. Navigators and captains spent centuries guiding ships by Ptolemy’s tables, flawlessly determining the coordinates of stars and predicting lunar eclipses. The mathematics worked impeccably.
@@ -515,6 +517,7 @@ Modern field physics is the direct heir to the system of the ancient Greek astro
 
 Modern official physics has done the exact same thing, only descending into the microcosm. It has built a grandiose mathematical accounting system that makes it possible to build lasers, smartphones, and nuclear reactors. Yet behind every new mystery, it simply writes a new field, a new quantum, or a new symmetry into its equations—just another epicycle.
 And if we strip away the formulas, cross out the invented words that have no explanation (“field,” “photon,” “energy,” “mass,” “charge,” “spin”), and look honestly at what remains behind the instrument readings, the answer to the question “how are fundamental fields and the particles born from them structured?” will be short, honest, and the only true one: **we do not know.**
+
 
 
 
