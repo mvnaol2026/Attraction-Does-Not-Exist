@@ -6,7 +6,7 @@
 - [The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact](#the-third-pillar-of-physics-action-from-the-mysticism-of-fields-to-the-reality-of-contact)
 - [The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
 - [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)
-- [Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”](#nikola-tesla-the-great-20th-century-mechanic-against-curved emptiness)
+- [Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”](#nikola-tesla-the-great-20th-century-mechanic-against-curved-emptiness)
 - [My Attitude Towards Physicists](#my-attitude-towards-physicists)
 - [The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI](#the-genesis-of-the-hypothesis-from-green-notebooks-to-the-digital-relay-of-ai)
 - [Author’s Testimony: The Price of the "Russian World"](#authors-testimony-the-price-of-the-russian-world)
