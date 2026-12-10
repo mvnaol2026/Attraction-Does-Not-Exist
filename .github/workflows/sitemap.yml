@@ -1,0 +1,35 @@
+name: Generate Sitemap
+on:
+  push:
+    branches: [ main ]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create sitemap.xml
+        run: |
+          python3 -c '
+          import os
+          base = "https://" + "mvnaol2026.github.io/Attraction-Does-Not-Exist/"
+          urls = [base]
+          for root, _, files in os.walk("."):
+              if ".git" in root: continue
+              for f in sorted(files):
+                  if f.endswith(".md") and f != "README.md":
+                      p = os.path.join(root, f)[2:].replace("\\", "/")[:-3]
+                      urls.append(base + p)
+          with open("sitemap.xml", "w", encoding="utf-8") as out:
+              out.write("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://sitemaps.org\">\n")
+              for u in urls: out.write(f"  <url><loc>{u}</loc></url>\n")
+              out.write("</urlset>\n")
+          '
+      - name: Save sitemap.xml
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add sitemap.xml
+          git diff --staged --quiet || git commit -m "Auto-update sitemap.xml"
+          git push
