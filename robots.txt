@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mvnaol2026.github.io/Attraction-Does-Not-Exist/sitemap.xml
