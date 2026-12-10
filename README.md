@@ -1171,6 +1171,7 @@ This is a completed conceptual model, accompanied by functional scripts, intende
 * 🌐 **Web-version (HTML) / Веб-версия (HTML):**
 https://mvnaol2026.github.io/Attraction-Does-Not-Exist/Aol_Physics_Full_Book_EN    
 или на русском языке: https://mvnaol2026.github.io/Attraction-Does-Not-Exist/Aol_Physics_Full_Book_RU
+* ✍️ **Medium Blog (Articles / Статьи):** [https://medium.com](https://medium.com/@aolphysics2026)
 
 ---
 
