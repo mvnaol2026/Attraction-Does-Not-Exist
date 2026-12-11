@@ -442,6 +442,7 @@ For a deeper analysis of how statistical templates influence automated reviews o
 * [43_afterword.md](EN/43_afterword.md) — Afterword
 * [44_additional_materials.md](EN/44_additional_materials.md) — **Additional Materials**    
 The Basis of Aol Physics   
+Four Ptolemies: A Chronicle of the Great Mathematical Substitution in Physics    
 The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact  
 The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality  
 Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium  
