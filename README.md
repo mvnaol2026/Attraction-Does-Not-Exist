@@ -1168,9 +1168,9 @@ This is a completed conceptual model, accompanied by functional scripts, intende
 ### 📥 Alternative sources for download (PDF) & reading / Альтернативные источники для скачивания (PDF) и чтения:
 * 📢 **Telegram Channel / Telegram-канал:** https://t.me/aol_physics
 * 💾 **Google Drive / Google Диск:** https://drive.google.com/drive/folders/1OVC0xUzREFqSUQBBDp2l7sJpnIj839-7?usp=drive_link
-* 🌐 **Web-version (HTML) / Веб-версия (HTML):**
-https://mvnaol2026.github.io/Attraction-Does-Not-Exist/Aol_Physics_Full_Book_EN    
-или на русском языке: https://mvnaol2026.github.io/Attraction-Does-Not-Exist/Aol_Physics_Full_Book_RU
+* 🌐 **Web-version (HTML) / Веб-версия (HTML):**    
+https://mvnaol2026.github.io/Attraction-Does-Not-Exist/Aol_Physics_Full_Book_EN         
+https://mvnaol2026.github.io/Attraction-Does-Not-Exist/Aol_Physics_Full_Book_RU    
 * ✍️ **Medium Blog (Articles / Статьи):**    
 [Read Chapters & Articles on Medium (Structured Lists)](https://medium.com/@aolphysics2026/list/attraction-does-not-exist-articles-chapters-en-aa083f905e30)    
 [Читать главы и статьи на Medium (упорядоченные списки)](https://medium.com/@aolphysics2026/list/ru-8224c0c6fa4c)
