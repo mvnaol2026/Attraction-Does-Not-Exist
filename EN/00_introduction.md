@@ -70,6 +70,7 @@ The text was completed in Kyiv on May 10, 2026.
 - [Afterword](/EN/43_afterword.md)
 - **[ADDITIONAL MATERIALS](/EN/44_additional_materials.md)**    
 The Basis of Aol Physics  
+Four Ptolemies: A Chronicle of the Great Mathematical Substitution in Physics    
 The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact  
 The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality  
 Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium  
