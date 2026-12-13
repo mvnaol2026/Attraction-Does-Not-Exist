@@ -2,7 +2,7 @@
 ## АОЛЬНАЯ ФИЗИКА. УСТРОЙСТВО ФИЗИЧЕСКОГО МИРА
 
 
-**Автор:** Вячеслав, M.В.Н. (MvnAol2026)    
+**Автор:** Вячеслав, M.В.Н. (mvnaol2026)    
 **ORCID:** [0009-0008-1505-7612](https://orcid.org/0009-0008-1505-7612)      
 **Постоянный архив (DOI):** [10.5281/zenodo.24461768](https://doi.org/10.5281/zenodo.24461768)    
 **Репозиторий и Python-симуляторы (GitHub):** [https://github.com/mvnaol2026/Attraction-Does-Not-Exist](https://github.com/mvnaol2026/Attraction-Does-Not-Exist)    
