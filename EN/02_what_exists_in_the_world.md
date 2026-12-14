@@ -200,7 +200,7 @@ Official physics lacks a physical Driver of vibration. One "numerical property" 
 
 **2. The Riddle of Friction: How Did the Fields Stretch Along with Space?**
 
-While the inflaton was mysteriously inflating the Universe at an extreme, faster-than-light speed, the coordinate numerical grid expanded by a factor of 10²⁶ (или гораздо больше).     
+While the inflaton was mysteriously inflating the Universe at an extreme, faster-than-light speed, the coordinate numerical grid expanded by a factor of 10²⁶ (or much more)).     
 Along with it, all the other sleeping fields "stretched" as well. But what kind of friction or coupling did they have with space?
 
 •	If space is an empty stage, and empty fields are its properties, how can properties stretch along with emptiness?    
