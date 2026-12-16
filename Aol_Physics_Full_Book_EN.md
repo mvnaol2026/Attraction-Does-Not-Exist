@@ -137,7 +137,7 @@ In QAD, the three-dimensional space of the Universe is strictly linear, stationa
 
 **Filling of Space.** Absolute void does not exist in nature. The entire space of the Universe is maximally densely filled with a material medium.
 
-**Cellular Structure of the Universe.** The Universe consists of an infinite multitude of colossal Minor Universes. The shape of each such cell is a rhombic dodecahedron, which ensures their perfect spatial tessellation without any gaps. All Minor Universes are absolutely identical in their dimensions and in the processes occurring within them.
+**Cellular Structure of the Universe.** The Universe consists of an infinite multitude of colossal Mini-Universes. The shape of each such cell is a rhombic dodecahedron, which ensures their perfect spatial tessellation without any gaps. All Mini-Universes are absolutely identical in their dimensions and in the processes occurring within them.
 
 **The Aol Medium.** The aol space is a chaotic, ultra-dense packing of spherical aols. Within this congested assembly, the number of mechanical contacts between any individual aol and its neighbors ranges from 4 to 12, constantly undergoing dynamic restructuring due to the geometric impossibility of achieving static equilibrium.
 
@@ -3024,7 +3024,7 @@ The atom is structured far more simply, economically, and logically from the sta
 ## Chapter 12. ATOMS — HOW MATTER IS BUILT FROM AOLS AND LUNOLS
 
 We have approached the point where the surrounding world begins to physically assemble into a single whole.
-In the previous chapters, two basic elements of aol physics were introduced: ideal spherical aols and lunols — that is, aols that have undergone plastic axial stamping in the centers of Minor universes and received one or two dimples.
+In the previous chapters, two basic elements of aol physics were introduced: ideal spherical aols and lunols — that is, aols that have undergone plastic axial stamping in the centers of Mini-Universes and received one or two dimples.
 
 Now it is necessary to answer the main question: in what manner are atomic structures formed from this simple set of material elements?
 We will design the atom not as a speculative abstraction with virtual electron orbits, probability clouds, and quarks fantastically held together by "glue," but as a real, tangible, and visual mechanical structure assembled from lunols and aols. A structure that will provide a logical rigidity to atoms.
@@ -3067,7 +3067,7 @@ This means that an atom should be viewed not as an absolutely stationary body, b
 
 **The Phenomenon of "Lunol-in-Dimple" Interlocking and Spatial Branching**
 
-The fundamental complication of the architecture of matter and the transition from light elements to heavy atoms begin when the dimple of a lunol receives not an aol, but the spherical surface of another lunol. Since lunols are incredibly abundant in the epicenters of Minor universes, such interlocking of lunols occurs frequently.
+The fundamental complication of the architecture of matter and the transition from light elements to heavy atoms begin when the dimple of a lunol receives not an aol, but the spherical surface of another lunol. Since lunols are incredibly abundant in the epicenters of Mini-Universes, such interlocking of lunols occurs frequently.
 
 Let us analyze the geometry of the resulting joint.    
 When one double-dimple lunol settles with its convex spherical part into the dimple of a second one, they form a rigid spatial node:
@@ -4266,11 +4266,11 @@ As a result of this shadow, the intensity of the aols' vibrational pressure drop
 From this follows the conclusion as to why Newton's law of gravitation is not actually absolutely "universal."  
 In classical physics, the gravitational constant is proclaimed as an unalterable constant. However, if one takes into account the real cellular structure of the Universe, this assertion crumbles.
 
-The force pressure of the aol medium is strictly gradient-driven: it escalates toward the centers of Minor universes and drops to a critical minimum on their periphery, near the boundaries of the rhombic dodecahedrons.
+The force pressure of the aol medium is strictly gradient-driven: it escalates toward the centers of Mini-Universes and drops to a critical minimum on their periphery, near the boundaries of the rhombic dodecahedrons.
 
 Consequently, the magnitude of the force of the bodies' external gravitational pressing during screening is a variable quantity, rigidly bound to the coordinates of the object within the cosmic cell:
 
-•	**In the centers of Minor universes**, gravitational pressing reaches peak values, compressing matter into gigantic objects.
+•	**In the centers of Mini-Universes**, gravitational pressing reaches peak values, compressing matter into gigantic objects.
 
 •	**On the periphery of the cells**, within the zones of pressure drop, the aol medium completely loses its capacity to press bodies toward one another. The force of screening drops to zero. 
 
@@ -4621,7 +4621,7 @@ The force of gravitational pressing decreases as 1/r<sup>2</sup> not because som
 
 There is another critical aspect that is entirely ignored within classical physics. It is assumed that the gravitational constant is identical throughout the entire Universe. However, if one recalls the structure of the aol space, this turns out to be false.
 
-The pressure of the medium varies; it is higher within the central regions and lower at the periphery. Consequently, the pressing of bodies is also variable. It reaches its maximum within the centers and falls to its minimum — all the way down to a complete absence of pressing, not only for macro-bodies but even for the elements within the atoms themselves — at the periphery of the Minor universes.
+The pressure of the medium varies; it is higher within the central regions and lower at the periphery. Consequently, the pressing of bodies is also variable. It reaches its maximum within the centers and falls to its minimum — all the way down to a complete absence of pressing, not only for macro-bodies but even for the elements within the atoms themselves — at the periphery of the Mini-Universes.
 
 The mathematical structure of the formula may remain the same. However, the coefficient within it (the gravitational "constant") is by no means universal. It depends entirely upon the local state of the medium.
 
@@ -8070,11 +8070,11 @@ Furthermore, if the official bubble of the Universe were indeed physically expan
 However, a physical medium cannot border an absolute nothing without an instant drop in pressure and the destruction of its own edge. The birth of elastic properties from the geometric expansion of empty coordinates is pure magic.
 
 The aol mechanism completely destroys this paradox of multiplication.    
-No fabric of space stretches anywhere, swells, or flies into an external void. The Ocean of aols is infinite, stationary, initially close-packed, and immovable as the global matrix of the Universe, partitioned into cells of Minor universes.
+No fabric of space stretches anywhere, swells, or flies into an external void. The Ocean of aols is infinite, stationary, initially close-packed, and immovable as the global matrix of the Universe, partitioned into cells of Mini-Universes.
 
 What official science mistakes for the "expansion of space" and the action of mystical "dark energy" is actually the natural centrifugal drift of passive macro-objects (galaxies).
 
-Matter, stamped in the centers of Minor universes, is purely mechanically squeezed outward along the pressure gradient — from the zone of peak central pressure to the zones of peripheral minimum within the rhombic dodecahedron cell. It is not the canvas of space that expands; rather, passive bodies simply move through the medium under the action of the eternal aol conveyor.
+Matter, stamped in the centers of Mini-Universes, is purely mechanically squeezed outward along the pressure gradient — from the zone of peak central pressure to the zones of peripheral minimum within the rhombic dodecahedron cell. It is not the canvas of space that expands; rather, passive bodies simply move through the medium under the action of the eternal aol conveyor.
 
 ### 6. Spontaneous Motion and Resistance to Displacement (The Paradox of Inertia and Mass Without External Support)
 
@@ -8479,7 +8479,7 @@ Official cosmology invites us to believe in an absurd picture: first, a certain 
 Today, the scattering of billions of tangible galaxies is allegedly regulated by "dark energy" — that is, by an ordinary constant number inputted by mathematicians to rescue collapsing calculations.
 
 Such a Universe has no real power drive.    
-In aol physics, this dead end is resolved once and for all. Space does not need initial explosions and mythical "motors made of numbers," because the super-dense, vibrating aol space itself, with the colossal gradient pressure of Minor universes, is the eternal, continuous, contact-based Master Drive of the entire cosmos.
+In aol physics, this dead end is resolved once and for all. Space does not need initial explosions and mythical "motors made of numbers," because the super-dense, vibrating aol space itself, with the colossal gradient pressure of Mini-Universes, is the eternal, continuous, contact-based Master Drive of the entire cosmos.
 
 In aol physics, this piled-up nonsense of the Big Bang is not even considered.
 
@@ -8489,7 +8489,7 @@ No starting points, faster-than-light inflations, or heating of the void ever ex
 
 The Universe faces no heat death or collapse-expansion back into a point.
 
-The Universe has always been as it is and will remain so forever. Within it, only atoms and objects (planets and stars) change, living a long life of billions of years from their stamping in the centers of Minor universes to their decay on the peripheries and conversion back into initial aols. And this cycle of matter transformation is eternal.
+The Universe has always been as it is and will remain so forever. Within it, only atoms and objects (planets and stars) change, living a long life of billions of years from their stamping in the centers of Mini-Universes to their decay on the peripheries and conversion back into initial aols. And this cycle of matter transformation is eternal.
 
 ### Conclusion. The Master Engineering Defect of Official Physics: A Universe Without a Drive
 
