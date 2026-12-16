@@ -1996,7 +1996,7 @@ Therefore, under normal conditions, they are capable of displacing relative to o
 And this is critically important. Otherwise, the medium itself would be "viscous" in the negative sense of the word. The absence of viscous friction allows the elements of the medium to slide past one another without losing kinetic impulse.  
 This is crucial: otherwise, within a short, decaying timeframe, the aol space would slow down and freeze any wave and oscillatory processes in the Universe, and would hinder the motion of macro-bodies.
 
-**5. Absolute Indivisibility, Incorrodibility, and Eternity**
+**5. Absolute Indivisibility, Inabrasibility, and Eternity**
 
 The aol is a truly monolithic primary matter. It lacks any internal structure, constituent parts, layers, or subagents. Mechanical wear or abrasion (abrasive wear) is possible only for composite objects of the macro-world, where an external force can tear away a portion of the structure or a layer from the whole.  
 An aol, however, cannot be divided, split, or worn down precisely because it is indivisible and represents the elementary physical quantum of matter. Aols are eternal and unalterable in their pristine state.
