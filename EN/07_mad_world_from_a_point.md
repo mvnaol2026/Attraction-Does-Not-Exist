@@ -28,7 +28,7 @@ In this chapter, we shall strip modern cosmology of its aura of untouchable sanc
 
 **Part 1. The Mathematical Dead End at t = 0 (The Singularity)**
 
-The official cosmological chronology commences with a mesmerizing and chilling word — "singularity". If you open any modern textbook, popular science article, or pick up a documentary film, you will be authoritatively told: "13.8 billion years ago, the Universe was in a state of singularity. All matter, all energy, and space itself were compressed into a single point with zero volume and infinite density. And then, the Big Bang occurred." 
+The official cosmological chronology commences with a mesmerizing and chilling word — "singularity". If you open any modern textbook, popular science article, or watch a documentary film, you will be authoritatively told: "13.8 billion years ago, the Universe was in a state of singularity. All matter, all energy, and space itself were compressed into a single point with zero volume and infinite density. And then, the Big Bang occurred." 
 
 They tell you this with such unwavering confidence, as if physicists had personally measured this point with a ruler. But let us switch on harsh geometric logic and see what actually hides behind this beautiful term.
 
@@ -42,7 +42,7 @@ But wait, in the real physical world, there is no such thing as "infinite densit
 When Einstein’s General Relativity reaches the moment t = 0, its equations begin to divide by zero and yield a mathematical absurdity. Instead of honestly admitting, "Our formulas are imperfect, they have hit a dead end and cannot describe this stage of reality," theoretical physics committed a fraud. It declared this bug in the equations to be an actual physical state of the Universe. The word "singularity" was simply used to cover up the intellectual impotence of mathematical models.
 
 Realizing that a "zero volume" too severely insults the ears of any person possessing common sense, science immediately utilizes a "crutch" from quantum mechanics — the so-called Planck scale.   
-We are told: "Fine, let us assume the volume was not entirely zero. The Universe was compressed to the Planck length — approximately 10<sup>-35</sup> meters. This is infinitesimally small, quadrillions of times smaller than a protn, yet it is still not a zero."
+We are told: "Fine, let us assume the volume was not entirely zero. The Universe was compressed to the Planck length — approximately 10<sup>-35</sup> meters. This is infinitesimally small, quadrillions of times smaller than a proton, yet it is still not a zero."
 
 However, this crutch does not salvage the geometry; it merely compounds the absurdity. The density of the Universe at this stage still turns out to be monstrous — 10<sup>93</sup> grams per cubic centimeter. To help you comprehend the scale of this fantasy: into a single cubic centimeter (the size of a sugar cube), theoretical physics manages to "pack" the mass of our entire immense Observable Universe with its trillions of galaxies.
 
@@ -134,7 +134,7 @@ Yet of what does the Higgs field itself consist? Science asserts that it is fund
 
 Upon activating, this field instantaneously transformed into an invisible "viscous syrup" filling the entire gigantic volume of the Solar System. The massless quarks and electrons flying at the speed of light began to "rub" against this newly manifested mathematical syrup, their velocity dropped, and formulas endowed them with the property we term mass. Only after this were the decelerated electrons capable of hooking onto the quarks to construct the first atoms in the future.
 
-And here we stumble upon the next, utterly fantastical crutch. Since the moment the Higgs field activated, the Universe has expanded by billions of billions of times — from the dimensions of the Solar System to an un-envisageable infinity. Any real material medium (a gas, a liquid, a foam), during such an expansion, is obligated to thin out, losing its density and concentration. If you stretch a syrup across an immense room, it will transform into an invisible vapor.
+And here we stumble upon the next, utterly fantastical crutch. Since the moment the Higgs field activated, the Universe has expanded by billions of billions of times — from the dimensions of the Solar System to an unimaginable infinity. Any real material medium (a gas, a liquid, a foam), during such an expansion, is obligated to thin out, losing its density and concentration. If you stretch a syrup across an immense room, it will transform into an invisible vapor.
 
 Yet with the Higgs field, this failed to transpire! Space inflated colossally, but the density of the Higgs "syrup" inside every single cubic centimeter of the Universe remained strictly immutable. The field miraculously preserved its properties at 100%. The mass of an electron on Earth today is precisely the same as it was billions of years ago inside that tiny Solar System. 
 
@@ -159,7 +159,7 @@ If you mentally draw a gigantic triangle between three distant galaxies, then wi
 **3.	An Everyday Example:**    
 Visualize an ordinary room inside your apartment. The walls, the floor, and the ceiling all around constitute a 3D volume; you can look in absolutely any direction. Yet, the corners in the room are right angles, the floor is level, and the ceiling is flat. Light within it travels along straight lines.
 
-Our Universe is exactly such a room, only infinite and devoid of walls. Substance fills it across all three dimensions, which is why telescopes observe stars in any direction. However, the space itself inside this three-dimensional "room" is ideally level and uncurbed by global gravitation.
+Our Universe is exactly such a room, only infinite and devoid of walls. Substance fills it across all three dimensions, which is why telescopes observe stars in any direction. However, the space itself inside this three-dimensional "room" is ideally level and uncurved by global gravitation.
 
 Now, having liberated the word "flat" from any associations with a kitchen pancake and having understood that we are dealing with an ideally level three-dimensional geometric grid, let us return to our primary question: how did this level, infinite grid manage to be born out of a negligible point?
 
@@ -331,7 +331,7 @@ However, the most beautiful optical trick lies in the fact that we witness these
 
 The official crutch explaining this miracle is structured as follows: the light we capture today (for instance, via the James Webb space telescope) was launched billions of years ago. In that ancient epoch, the Universe was smaller, and these galaxies were located much closer to us. The velocity of space expansion between us back then was still subluminal, and the photons managed to escape forward.
 
-For billions of years, they traveled through the expanding canvas; they were carried backw ard, yet they stubbornly advanced forward, gradually transitioning to those sectors of the cosmic "dough" that are closer to the Earth. And the closer to the Earth, the slower the space itself expands. Ultimately, the light broke out of the "superluminal trap" and fell upon our sensors.
+For billions of years, they traveled through the expanding canvas; they were carried backward, yet they stubbornly advanced forward, gradually transitioning to those sectors of the cosmic "dough" that are closer to the Earth. And the closer to the Earth, the slower the space itself expands. Ultimately, the light broke out of the "superluminal trap" and fell upon our sensors.
 
 We are looking at the ancient ghost of a galaxy, broadcasting its subluminal past to us. Yet its present is already cut off from us forever: the light it is emitting right now, in 2026, due to the acceleration of the Universe by dark energy, will never be capable of overcoming the expansion of space and will fly off into the infinite darkness.
 
@@ -339,7 +339,7 @@ Official cosmology has constructed a world in which real physical objects — ga
 
 **Part 8. The Clash of Ghosts: The Dark "Who-Knows-What" vs. Gravitation**
 
-Thus, our Universe has survived to the mark of 13.8 billion years. From a negligible Planckian point, through the stage of a ten-meter inflationary "house," and the scale of the massless "Solar System," it has expanded into an un-envisageable ocean of galaxies.
+Thus, our Universe has survived to the mark of 13.8 billion years. From a negligible Planckian point, through the stage of a ten-meter inflationary "house," and the scale of the massless "Solar System," it has expanded into an unimaginable ocean of galaxies.
 
 And today, attempting to calculate what will become of this colossal pie next, official science clashes in a mortal combat two of the chief ghosts of its theory: the warping force of Gravitation and the enigmatic Dark Energy.
 
@@ -355,9 +355,9 @@ Depending on exactly how this mathematical "who-knows-what" behaves in the futur
 
 This is the mainstream of modern cosmology. It will operate if the density of dark energy within space remains strictly immutable.
 
-•	First, in 100 billion years, dark energy will drag the "neighboring houses"-universes so far apart that the velocity of their recession will definitively exceed the speed of light, and they will depart forever beyond the horizon of our visibility. Our habitable bubble will be left in absolute loneliness.
+•	First, in 100 billion years, dark energy will drag the neighboring "house" universes so far apart that the velocity of their recession will definitively exceed the speed of light, and they will depart forever beyond the horizon of our visibility. Our habitable bubble will be left in absolute loneliness.
 
-•	Yet the stretching will not grind to a halt there. By the laws of this theory, the cosmos will continue to inflate with acceleration, and new kilometers of void will begin to violently generate already inside our very own bubble. Space between clusters of galaxies will stretch across monstrous, un-envisageable distances. All the neighboring galaxies that we witness in the sky today will hurtle so far away that their light will no longer be capable of breaching through to us.
+•	Yet the stretching will not grind to a halt there. By the laws of this theory, the cosmos will continue to inflate with acceleration, and new kilometers of void will begin to violently generate already inside our very own bubble. Space between clusters of galaxies will stretch across monstrous, unimaginable distances. All the neighboring galaxies that we witness in the sky today will hurtle so far away that their light will no longer be capable of breaching through to us.
 
 •	Ultimately, the expansion of space will overcome the gravitational bonds inside the galactic systems themselves. The fabric of spacetime will begin to push objects apart inside the Milky Way. Stars, planetary systems, and gas clouds will find themselves torn away from one another. The distances between them will become so gigantic that every cooling star, every planet, and every asteroid will transform into absolutely lonely, isolated islands, lost within an infinitely growing, icy void.
 
@@ -397,9 +397,8 @@ Let us look back upon this labyrinth of formulas through which we have passed:
 2.	To prevent the singularity from devolving into chaos, 26 independent quantum fields, which are materially vacant yet for some reason do not mix, are packed inside a Planckian diameter (10<sup>-35</sup> meters).  
 3.	To explain why the Universe failed to collapse back, they invent a detonator field — the inflaton, which in 10<sup>-32</sup> seconds inflates empty space faster than light. Subsequently, through a mathematical resonance "out of the negative credit of gravitation," it miraculously births real substance by exciting other fields through an unknown mechanism (formulas).  
 4.	To prevent this substance from scattering as luminous ghosts, at the mark of 10<sup>-12</sup> seconds inside the volume of the Solar System, they instantaneously turn on the Higgs field. This field "feels the cold" despite having no structure, and endows particles with mass, remaining eternally immutable during an expansion of billions of times.  
-5.	To reconcile this nonsense with the observed flat geometry of the cosmos, a single bead is transformed into an infinite garland of concurrently swelling "houses" that expand flush against one another, yet somehow manage not to collide via their boundaries.
-
-To explain the accelerating recession of galaxies in the finale, they introduce dark energy — a mythical "who-knows-what" whose density does not drop upon expansion and which represents merely a dry number inscribed on the margins of equations.
+5.	To reconcile this nonsense with the observed flat geometry of the cosmos, a single bead is transformed into an infinite garland of concurrently swelling "houses" that expand flush against one another, yet somehow manage not to collide via their boundaries.    
+6. To explain the accelerating recession of galaxies in the finale, they introduce dark energy — a mythical "who-knows-what" whose density does not drop upon expansion and which represents merely a dry number inscribed on the margins of equations.
 
 When an ordinary person, liberated from the hypnosis of academic titles, witnesses this avalanche of continuous assumptions, Occam’s razor inevitably triggers: if one must multiply a multitude of invisible miracle-properties to salvage a theory, it implies that the initial model itself is fundamentally erroneous.
 
@@ -411,7 +410,7 @@ Within the hypotheses concerning the Big Bang and the future of the Universe, lo
 
 The time has come to return to human thought the courage to trust its own intellect and simple common sense. It is time to acknowledge that the Universe is eternal, infinite, and tightly filled with a real physical medium, and all its grandiose processes — from the micro-world to the recession of galaxies — can and must be explained in the simple, sane language of contact interaction, pressure, and the motion of real material particles. 
 
-It is precisely this task that Aol physics resolves, returning science from the mad world of mathematical points back onto the solid ground of mechanistic realism. How the Universe is structured within the Aol model, you shall read in the next chapter.
+It is precisely this task that Aol physics resolves, returning science from the mad world of mathematical points back onto the solid ground of mechanistic realism. How the Universe is structured within the Aol model, you will read in the next chapter. 
 
 [← Previous Chapter](06_aols.md) | [Table of Contents](../README.md#-english-version--en---the-book-attraction-does-not-exist-in-45-files) | [Next Chapter →](08_aol_space.md)
 
