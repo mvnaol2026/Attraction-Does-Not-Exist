@@ -1,7 +1,7 @@
 ## Chapter 12. ATOMS — HOW MATTER IS BUILT FROM AOLS AND LUNOLS
 
 We have approached the point where the surrounding world begins to physically assemble into a single whole.
-In the previous chapters, two basic elements of aol physics were introduced: ideal spherical aols and lunols — that is, aols that have undergone plastic axial stamping in the centers of Minor universes and received one or two dimples.
+In the previous chapters, two basic elements of aol physics were introduced: ideal spherical aols and lunols — that is, aols that have undergone plastic axial stamping in the centers of Mini-Universes and received one or two dimples.
 
 Now it is necessary to answer the main question: in what manner are atomic structures formed from this simple set of material elements?
 We will design the atom not as a speculative abstraction with virtual electron orbits, probability clouds, and quarks fantastically held together by "glue," but as a real, tangible, and visual mechanical structure assembled from lunols and aols. A structure that will provide a logical rigidity to atoms.
@@ -44,7 +44,7 @@ This means that an atom should be viewed not as an absolutely stationary body, b
 
 **The Phenomenon of "Lunol-in-Dimple" Interlocking and Spatial Branching**
 
-The fundamental complication of the architecture of matter and the transition from light elements to heavy atoms begin when the dimple of a lunol receives not an aol, but the spherical surface of another lunol. Since lunols are incredibly abundant in the epicenters of Minor universes, such interlocking of lunols occurs frequently.
+The fundamental complication of the architecture of matter and the transition from light elements to heavy atoms begin when the dimple of a lunol receives not an aol, but the spherical surface of another lunol. Since lunols are incredibly abundant in the epicenters of Mini-Universes, such interlocking of lunols occurs frequently.
 
 Let us analyze the geometry of the resulting joint.    
 When one double-dimple lunol settles with its convex spherical part into the dimple of a second one, they form a rigid spatial node:
