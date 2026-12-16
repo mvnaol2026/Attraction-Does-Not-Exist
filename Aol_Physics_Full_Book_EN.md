@@ -2710,7 +2710,7 @@ Matter has no choice, lacks inertia as a form of internal resistance, and is loc
 
 ## Chapter 10. LUNOLS — HOW THE BASIS OF MATTER IS BORN FROM A SMOOTH SPHERE
 
-The extreme cumulative gradient of forces in the central regions of Minor universes creates unique conditions that are fundamentally impossible on their periphery or in the middle zone. It is precisely within these central zones of colossal compression that the process of plastic deformation of aols is triggered, marking a qualitative transition from an isotropic elastic medium to stable matter in the sense familiar to us.
+The extreme cumulative gradient of forces in the central regions of Mini-Universes creates unique conditions that are fundamentally impossible on their periphery or in the middle zone. It is precisely within these central zones of colossal compression that the process of plastic deformation of aols is triggered, marking a qualitative transition from an isotropic elastic medium to stable matter in the sense familiar to us.
 
 As long as the base elements of space — aols — remain ideal smooth spheres, the Universe is devoid of the mechanical interlocks necessary for constructing stable material objects. A homogeneous spherical medium is capable of elastically translating pressure, vibrating, and transferring impulses, but it physically cannot assemble itself into the rigid frameworks of atoms, molecules, planets, and stars. For the structural diversity of the cosmos to arise, a qualitative change in the geometry of aols is required — the appearance of lunols.
 
@@ -2720,14 +2720,14 @@ If a rigid aol is surrounded by identical spherical particles and the system is 
 
 When attempting to design a stable, discrete structure exclusively out of smooth spheres, an insurmountable structural obstacle arises. The sphere is a perfect geometric shape for sliding, rolling, and isotropic distribution of forces, but it is absolutely unsuited for the spatial fixation of objects. Two ideal spheres can contact each other only at a point, transmitting a mechanical impact or shifting, yet they completely lack any natural mechanism for rigid and reliable engagement.
 
-A Universe consisting solely of smooth aols would forever remain a world of pure dynamics and the transit of wave impulses, completely ruling out the existence of stationary, complex bodies. For stable structures to appear in the cosmos, primal matter had to acquire zones of mechanical fixation. In Aol physics, the role of such interlocking connections is assumed by the deformational recesses of lunols — their sockets (lunkas).
+A Universe consisting solely of smooth aols would forever remain a world of pure dynamics and the transit of wave impulses, completely ruling out the existence of stationary, complex bodies. For stable structures to appear in the cosmos, primal matter had to acquire zones of mechanical fixation. In Aol Physics, the role of such interlocking connections is assumed by the deformational recesses of lunols — their sockets.
 
 **2. The Ultimate Physical Strength of Aols**
 
 The capacity for plastic alteration of an aol's geometry directly stems from its base properties. An aol possesses extreme, yet strictly finite rigidity. Were the primal matter absolutely rigid, elastic interactions would propagate through the Universe instantaneously, and any local deformation would be entirely ruled out. The non-infinite speed of light demonstrates that the rigidity of aols is colossal, but not limitless.
 
 Under ordinary conditions, the stiffness of an aol is more than sufficient to preserve its ideal sphericity. Any negligible micro-deformation is immediately straightened out by trillions of micro-impacts within the vibrating medium. Sphericity is maintained automatically.   
-However, in the central zones of Minor universes, where the vectors of omnidirectional compression reach their critical maximum, the mechanical load overcomes the ultimate strength of the aol. A lunol is not a qualitatively different type of substance — it is the original base aol that has undergone extreme structural overstrain, deforming its geometric shape.
+However, in the central zones of Mini-Universes, where the vectors of omnidirectional compression reach their critical maximum, the mechanical load overcomes the ultimate strength of the aol. A lunol is not a qualitatively different type of substance — it is the original base aol that has undergone extreme structural overstrain, deforming its geometric shape.
 
 **3. The Mechanics of Strictly Diametrical Compression**
 
@@ -2762,7 +2762,7 @@ At the very foundation of Aol Physics lies a key postulate: the substance of the
 
 From this, the Axiom of Volume Invariance logically follows: the volume of an aol is a universal constant. It cannot decrease or increase by even a single iota, as there are simply no voids or pores inside the particle that could be compressed.
 
-When an aol enters the epicenter of a colossal gravitational press — within the centers of Minor Universes — the external pressure of the medium begins to constrain its geometry. To restore equilibrium under conditions of extreme confinement, the spherical aol is forced to transform into a lunol under the action of diametral compression.
+When an aol enters the epicenter of a colossal gravitational press — within the centers of Mini-Universes — the external pressure of the medium begins to constrain its geometry. To restore equilibrium under conditions of extreme confinement, the spherical aol is forced to transform into a lunol under the action of diametral compression.
 
 This process obeys a strict geometric law: what is compressed in one place is equally displaced in another.
 
@@ -2808,11 +2808,11 @@ The presence of three recesses would require the simultaneous application of for
 Each individual recess requires its own rigidly centered and sustained axis of opposing compression. The stable alignment of a multitude of such independent axes at the scale of a single microparticle is mathematically and mechanically improbable.
 
 A hypothetical scenario of compression along two mutually perpendicular axes simultaneously could theoretically lead to the formation of four sockets. However, this exotic configuration is blocked by the loss of axial symmetry after the very first impact.  
-As with the highly improbable three contact flats, an aol with four flats is far more likely to be straightened back out by the medium than to successfully enter the indentation regime of four sockets. Within the framework of Aol physics, a rigid rule is accepted: the basic structural building block of the Universe remains the two-socket lunol (with a certain probability of the existence of single-socket lunols).
+As with the highly improbable three contact flats, an aol with four flats is far more likely to be straightened back out by the medium than to successfully enter the indentation regime of four sockets. Within the framework of Aol Physics, a rigid rule is accepted: the basic structural building block of the Universe remains the two-socket lunol (with a certain probability of the existence of single-socket lunols).
 
 **8. The Nature of Plasticity and the Dynamic Strength of Engagements**
 
-The deformation of an aol is strictly plastic, rather than elastic, in nature. Once the material’s ultimate strength is overcome within the central zones of Minor universes, an irreversible geometric rearrangement of the aol takes place.  
+The deformation of an aol is strictly plastic, rather than elastic, in nature. Once the material’s ultimate strength is overcome within the central zones of Mini-Universes, an irreversible geometric rearrangement of the aol takes place.  
 The lunol cannot independently return to its original form once the peak axial pressure ceases—it acquires a stable geometric shape. Were the deformation elastic and easily reversible, any inter-atomic engagements would instantaneously fall apart at the slightest fluctuations of the medium, rendering the assembly of stable matter impossible.
 
 At the same time, the mere presence of deformational sockets does not guarantee an absolute, indestructible locking of the mated elements.  
@@ -2835,7 +2835,7 @@ The lunol once again becomes an aol, indistinguishable from all the others.
 
 The process of the irreversible geometric alteration of primal matter is rigidly bound to the cosmological structure of the Universe. Lunols are fundamentally incapable of emerging at arbitrary points in space, since their stamping requires a unique convergence of extreme physical factors: colossal omnidirectional compression, strictly diametrical force geometry, multiple cumulative collisions, and the retention of a stable load axis.
 
-This specific set of conditions forms exclusively within the central zones of the rhombic dodecahedrons of Minor universes. Lunols are not a ubiquitous, background property of space; they are the product of local, high-pressure cosmic presses. This is precisely why matter in the Universe is born and assembled into stable constructs locally — only where the geometry and dynamics of the primal medium establish rigid mechanical conditions for it.
+This specific set of conditions forms exclusively within the central zones of the rhombic dodecahedrons of Mini-Universes. Lunols are not a ubiquitous, background property of space; they are the product of local, high-pressure cosmic presses. This is precisely why matter in the Universe is born and assembled into stable constructs locally — only where the geometry and dynamics of the primal medium establish rigid mechanical conditions for it.
 
 Lunols are the first and only real, tangible "structural components" of the Universe. Prior to their emergence, reality was merely a homogeneous, isotropic primal medium capable of transmitting elastic waves of pressure. With the appearance of strictly paired deformational sockets acting as mechanical slots, hooks, or "interlocking connections," the true, intuitive architecture of the material world takes its root, opening a direct path to the assembly of atomic structures without relying on mystical fields.
 
