@@ -3,7 +3,7 @@
 In the previous chapters, we arrived at a simple mechanical picture of matter. An atom represents a spatial structure assembled from aols and lunols. A molecule represents a larger structure in which individual atoms are connected via real mechanical contacts.
 
 Now it is necessary to understand what happens when one molecular structure transforms into another. This is precisely what we call a chemical reaction.    
-In aol physics, a chemical reaction does not require the introduction of a special mechanism existing solely for chemistry. It is an ordinary mechanical reconfiguration of already existing structures under the impact of the aol space.
+In Aol Physics, a chemical reaction does not require the introduction of a special mechanism existing solely for chemistry. It is an ordinary mechanical reconfiguration of already existing structures under the impact of the aol space.
 
 **1. The Primary Mechanism of Chemical Combination**
 
@@ -84,7 +84,7 @@ This is particularly crucial for understanding chemical reactions. There is no s
 
 **8. Why Temperature Affects Chemical Reactions**
 
-From the chapter on the oscillations of matter, we already know the core proposition of aol physics: atomic structures constantly experience the impact of the vibrating aol space.
+From the chapter on the oscillations of matter, we already know the core proposition of Aol Physics: atomic structures constantly experience the impact of the vibrating aol space.
 
 When temperature changes, the intensity of movement of material structures and the nature of the oscillatory impacts transmitted to them also change. As the intensity of movement increases, the probability that an existing mechanical node will be disrupted rises. Simultaneously, the probability of new collisions and new spatial configurations increases.
 
@@ -95,7 +95,7 @@ Therefore, a rise in temperature can simultaneously:
 • create more opportunities for the formation of new shared aols;  
 • accelerate the transition of the system to new stable configurations.
 
-Thus, the influence of temperature on chemical processes in aol physics has a purely mechanical nature, excluding speculative quantum "potential barriers."
+Thus, the influence of temperature on chemical processes in Aol Physics has a purely mechanical nature, excluding speculative quantum "potential barriers."
 
 **9. Why Chemical Reactions Do Not Occur Under Just Any Conditions**
 
@@ -147,7 +147,7 @@ The question of how frequently and under what specific geometric conditions the 
 **14. CHAPTER SUMMARY**
 
 At the bedrock of chemistry, as at the bedrock of the entire architecture of the Universe, there is no place for abstract quantum fields or long-range charges.    
-In aol physics, a chemical reaction is not the emergence of a new non-material entity, nor is it the action of a special non-contact force. It is a purely mechanical reconfiguration of already existing atomic structures.
+In Aol Physics, a chemical reaction is not the emergence of a new non-material entity, nor is it the action of a special non-contact force. It is a purely mechanical reconfiguration of already existing atomic structures.
 
 The primary elementary mechanism of combination is the formation of a shared aol for two boundary lunols:    
 **lunol — aol — lunol**
@@ -159,7 +159,7 @@ The atom, meanwhile, remains an absolutely passive material structure. It "wants
 
 Chemical processes naturally continue the exact same mechanics by which the atoms and molecules themselves are constructed. No separate law of chemistry is required for this. There is only one and the same mechanics of matter, manifesting itself at the next level of complexity.
 
-The entire table of elements and its transformations obey the triad of aol physics: the carrier (aols and lunols), the contact (their physical touching), and the pressure (the external force impact of space).
+The entire table of elements and its transformations obey the triad of Aol Physics: the carrier (aols and lunols), the contact (their physical touching), and the pressure (the external force impact of space).
 
 [← Previous Chapter](15_atomic_vibrations.md) | [Table of Contents](../README.md#-english-version--en---the-book-attraction-does-not-exist-in-45-files) | [Next Chapter →](17_inertia.md)
 
