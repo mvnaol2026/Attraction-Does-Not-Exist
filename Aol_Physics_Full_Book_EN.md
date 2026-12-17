@@ -259,7 +259,7 @@ In nature, there are fundamentally no long-range forces or remote attraction for
 In reality, there is no abstract "energy" as an independent entity. The concept of energy is merely a convenient mathematical characteristic for applied calculations. Absolutely all physical processes in the Universe are determined exclusively by the mechanical motion and contact pressure of the aol medium.
 
 **The Nature of Cosmological Expansion.**    
-Galaxies fly apart not because they are being "scattered" by a mythical "dark energy." They move because the aol medium constantly presses on them from the center of the Minor Universe cell, and their motion itself is continuously accelerated by aol wedges driven from behind. This is a completely transparent mechanical picture.
+Galaxies fly apart not because they are being "scattered" by a mythical "dark energy." They move because the aol medium constantly presses on them from the center of the Mini-Universes cell, and their motion itself is continuously accelerated by aol wedges driven from behind. This is a completely transparent mechanical picture.
 
 **The Illusion of Time.**    
 Time as a fundamental physical quantity does not exist. What official science records as "time dilation" in relativistic experiments is merely a banal alteration in the rate of localized physical processes due to changes in the density, geometry, and pressure of the surrounding aol medium.
@@ -2828,7 +2828,7 @@ This mechanical play — the capacity for the reconfiguration of engagements —
 
 Once a lunol has formed, aols fall into its sockets, and within this configuration, the lunol is protected from being straightened back out. This assembly already constitutes an atom. These structures can take a vast multitude of forms, and in all of them, the straightening out of lunols is impossible. 
 
-The lifespan of a lunol is long — spanning billions of years — but it is not infinite. When objects, having traversed a long and arduous journey of billions of kilometers and billions of years, reach the periphery of a Minor universe, they disintegrate into atoms, and those atoms break down into aols and lunols. Within the vibrating medium, the lunols gradually — or, more likely, rapidly — straighten back out, returning to their original spherical shape.  
+The lifespan of a lunol is long — spanning billions of years — but it is not infinite. When objects, having traversed a long and arduous journey of billions of kilometers and billions of years, reach the periphery of a Mini-Universes, they disintegrate into atoms, and those atoms break down into aols and lunols. Within the vibrating medium, the lunols gradually — or, more likely, rapidly — straighten back out, returning to their original spherical shape.  
 The lunol once again becomes an aol, indistinguishable from all the others.
 
 **10. The Topology of Stamping and the Architectural Upshot**
@@ -4203,130 +4203,133 @@ Uncovering the nature of mass in the Aol model forever returns physics from the 
 
 ## Chapter 19. NEWTON’S LAWS
 
-Whenever natural science turns to mechanics, Isaac Newton's three laws and the law of universal gravitation invariably stand as the unshakable foundation and universally accepted axiom. This is entirely justified: these postulates formed the bedrock of classical physics. They work flawlessly in practice, enabling engineers to calculate the trajectories of macro-objects with supreme precision, design highly sophisticated machinery, and launch spacecraft.
+When the subject of mechanics arises in natural science, the three laws of Isaac Newton and the law of universal gravitation invariably serve as its unshakeable foundation and universally accepted axiom. This is natural: these postulates formed the bedrock of classical physics. They work impeccably in practice, allowing engineers to calculate the trajectories of macro-objects with the highest precision, design complex machines, and launch spacecraft.
 
-However, the academic community overlooks a crucial methodological principle: a flawlessly working mathematical formula is not synonymous with understanding the physical mechanism of a process. One can possess a perfect mathematical apparatus for calculating effects and yet completely misinterpret the very nature of the root cause. This is precisely the conceptual failure that occurred with Newton's legacy.
+However, academic circles overlook a vital methodological law: an impeccably working mathematical formula is not synonymous with understanding the physical mechanism of a process. One can possess a perfect mathematical apparatus for calculating consequences while completely misinterpreting the very nature of the root cause. It is precisely this conceptual failure that befell Newton's legacy.
 
-To grasp the scale of this failure, one must comprehend the grandeur of that era. Until the late 17th century, humanity lived in a fragmented, chaotic, and deeply mystified world. The Earth obeyed one set of laws — the laws of decay and heaviness — while the distant heavens, in the view of medieval scholastics, were governed by entirely different, divine principles. The great breakthroughs of Galileo and Kepler provided fragments of truth — the formula for falling bodies and the laws of planetary orbits — but these discoveries existed in isolation from one another. The world lacked a single architect capable of binding the microcosm and the macrocosm into an unbreakable system.
+To comprehend the scale of this failure, one must realize the grandeur of that era. Until the end of the 17th century, humanity lived in a fractured, chaotic, and deeply mystified world. Earth obeyed one set of laws – the laws of decay and heaviness – while the distant heavens, according to medieval scholastics, were governed by entirely different, divine principles. The great breakthroughs of Galileo and Kepler yielded grains of truth – the formula for falling bodies and the laws of planetary orbits – yet these discoveries existed separately from one another. The world lacked a single architect capable of binding the microcosm and macrocosm into an unbreakable system.
 
-And Isaac Newton became that architect. In 1687, with the publication of his epochal work, Philosophiæ Naturalis Principia Mathematica ("Mathematical Principles of Natural Philosophy"), humanity made the most monumental intellectual leap in its history. Newton spearheaded a revolution whose scale can hardly be overstated: he proved for the first time that the universe is neither chaotic nor capricious, and that it requires no split-second divine intervention to keep the planets rotating. It is subject to a strict, unified, and knowable Mathematical Law.
+And Isaac Newton became that architect. In 1687, with the publication of his epochal work *Mathematical Principles of Natural Philosophy*, humanity made the grandest intellectual leap in its history. Newton accomplished a revolution whose scale is difficult to overestimate: for the first time, he proved that the Universe is not chaotic, not capricious, and does not require second-by-second divine intervention to keep the planets rotating. It is governed by a strict, unified, and knowable Mathematical Law.
 
-The fundamentality of Newton's three laws lies in their absolute, almost terrifying universality. Newton took three laconic formulations and bound all of existence with them. It turned out that an apple falling from a branch in an English garden, the Moon orbiting the Earth, and distant comets cutting through the night darkness all move according to the exact same mathematical rules.
+The fundamentality of Newton's three laws lies in their absolute, almost frightening universality. Newton took three concise formulations and bound all of existence with them. It turned out that an apple falling from a branch in an English garden, the Moon revolving in orbit around Earth, and distant comets slicing through the nocturnal darkness all move according to the exact same mathematical rules.
 
-Newtonian mechanics transformed physics from speculative philosophy into a rigorous, triumphant engineering discipline.   
-The power of these laws was so immense that based on them, humanity was able to:    
-•	Calculate the trajectories of artillery shells and construct bridges of colossal strength.    
-•	Predict solar and lunar eclipses centuries in advance, with down-to-the-minute precision.    
-•	Discover new planets (as happened with Neptune) literally "at the tip of a pen," merely by noticing minute deviations in the orbits of other celestial bodies.
+Newtonian mechanics transformed physics from speculative philosophy into a rigorous, triumphant engineering discipline. The power of these laws was so great that on their basis, people were able to:
 
-Newton gifted civilization a sense of the omnipotence of human reason. His laws created a rigorous, beautiful, "clockwork" picture of the world, where every action has an equal reaction, and matter obediently follows strict geometric trajectories. This grandeur of mathematical precision laid the groundwork for the entire Industrial Revolution and dictated the development of science for three hundred years to come, becoming the unshakable foundation upon which the whole edifice of modern physics was erected.
+• Calculate the trajectories of artillery shells and build bridges of colossal strength.
+• Predict solar and lunar eclipses centuries in advance, down to the exact minute.
+• Discover new planets (as happened with Neptune) literally "at the tip of a pen," simply by noticing tiny deviations in the orbits of other celestial bodies.
 
-But this is precisely where the trap lies.    
-Blinded by the grand successes of mathematical calculations, humanity forgot to ask the pivotal question: "Why?" What is the hidden mechanical engine that stands behind these formulas and forces matter to obey Newtonian protocols?    
-Newton's great laws are not a description of physical reality, but correct mathematical protocols of observations. Aol Physics does not invalidate these formulas, but it strips them of their mystical status as "things-in-themselves," exposing the hidden, visual mechanical essence of the processes. Aol Physics has explained Newton's formulas and observations.
+Newton gifted civilization a sense of the omnipotence of human reason. His laws created a rigorous, beautiful, "clockwork" picture of the world, where every action has an equal reaction, and matter obediently follows strict geometric trajectories. This grandeur of mathematical precision formed the foundation of the entire Industrial Revolution and determined the development of science for three hundred years ahead, becoming the unshakeable bedrock upon which the entire edifice of modern physics grew.
+
+Yet it is precisely here that the trap lies hidden. Blinded by the grandiose successes of mathematical calculations, humanity forgot to ask the main question: "Why?" What is the hidden mechanical engine that stands behind these formulas and compels matter to obey Newtonian protocols?
+
+Newton's great laws are not a description of physical reality, but accurate mathematical protocols of observations. Aol Physics does not cancel these formulas, yet it strips them of their mystical status as "things-in-themselves," exposing the hidden, visual mechanical essence of the processes. Aol Physics has explained Newton's formulas and observations.
 
 **1. The Third Law: The Sole True Postulate of Contact Mechanics**
 
-Let us begin with the Third Law (the equality of action and reaction). Out of the entire triad of Newton's laws, this is the only one that is fundamentally correct and directly reflects the physics of local action (contact mechanics).
+Let us begin with the Third Law (equality of action and reaction). Out of Newton's entire triad of laws, it is precisely this one that is the sole fundamentally true law directly reflecting the physics of short-range action.
 
-A deep mechanical truth is embedded within the formulation **"action is equal to reaction."** 
+In the formulation "action equals reaction" lies embedded a profound mechanical truth.
 
-And it was precisely from this truth that one should have understood **the utter absurdity of a body's internal resistance.** That is, I exert pressure upon a body while bearing against a support (otherwise, I cannot exert pressure), which means the body, in response, exerts pressure upon me while bearing against a support as well. The pressing bodies act identically. In their interaction, they cannot utilize different laws of physics. Bearing against oneself is impossible. One should have understood, through one’s own physical experience, that for pressure — whether it is an oncoming pressing pressure or a responsive pressure — a support is required. The easiest way to understand this would be when two people push against each other: both bear against their respective supports. It is all completely elementary, after all. 
+It was precisely from this that one ought to have realized the utter absurdity of the fictional "internal resistance" of bodies. That is, if I press against a body while bracing myself against a support (otherwise I cannot press – everyday life experience tells us this), then the body also presses back against me while bracing itself against a support. Pressing bodies act identically – they cannot use different laws of physics during an interaction. Bracing against oneself or against emptiness is impossible. One ought to have understood from personal experience that for any pressure (whether pushing pressure or counteracting pressure), a support is required. The simplest way to grasp this is when two people push against each other – both brace themselves against supports. Everything is elementary.
 
-From this, a rigid rule of the strength of materials is derived: **force pressure in nature is physically impossible without the presence of an external support.**
+From this is derived a rigid rule of the strength of materials: forceful pressure in nature is physically impossible without the presence of an external support.
+There exist no mechanisms capable of "pressing into a void" or "pressing out of a void" – that is, bracing against oneself. Any real interaction of objects requires the presence of a continuous material intermediate medium or a closed chain of direct contacts.
 
-There are no mechanisms capable of "pressing into a void" or "pressing out of a void" — which is to say, bearing against oneself. Any real interaction between objects requires the presence of a continuous material intermediary medium or a closed chain of direct contacts.
+From Newton's Third Law inevitably followed the conclusion of the total filling of the Universe with a material medium providing support. Yet academic science preferred to take a step toward mystical non-contact action at a distance, attributing to bodies an innate ability to resist displacement without any external support whatsoever.
 
-The Third Law of Newton inevitably led to the conclusion that the Universe is totally filled with a material medium; yet, academic science preferred to take a step toward contactless action-at-a-distance, while attributing an inherent capacity to bodies to resist displacement without possessing any support whatsoever.
+**2. The First Law: Correct Statics and the Illusion of "Forceless" Flight**
 
-**2. The First Law: Correct Statics and the Illusion of "Force-Free" Flight**
+Newton's First Law (the law of inertia) is divided in Aol Physics into strict physical reality and a catastrophic illusion:
 
-In Aol Physics, Newton's First Law (the law of inertia) is bifurcated into physical reality and mathematical illusion:
+• **The first (static) part of the law** — "a body remains in a state of rest unless acted upon by external forces" — is completely legitimate. It harmonizes entirely with the aol principle of the fundamental passivity of matter: an object is devoid of the ability to move itself independently and remains at rest as long as the external pressure of the medium around it is completely balanced.
 
-•	**The first (static) part of the law** — "a body preserves its state of rest unless acted upon by external forces" — is absolutely legitimate. It aligns in complete harmony with the aol principle of the fundamental passivity of matter: an object is entirely deprived of the capacity to move itself independently and remains at rest as long as the external pressure of the medium is balanced.
+• **The second (dynamic) part of the law** — "a body moves uniformly and rectilinearly on its own in the absence of forces" — is a profound delusion that sent physics down a false path, along which it obediently follows to this day. Newton recorded the effect of a body's continuing flight, yet failed to uncover its hidden cause.
 
-•	**The second (dynamic) part of the law** — "a body moves uniformly and rectilinearly on its own in the absence of forces" — is a profound misconception that directed physics down a false path, along which it continues to travel to this day. Newton protocolled the observed effect of an object's sustained flight but failed to uncover its hidden root cause.
+Within the framework of Aol Physics, motion (including rectilinear motion) without the application of forces is impossible. A flying object interacts with the ultra-dense medium. The emergence of a void in this system is absolutely impossible – it cannot be created by any mechanism, because for a void to arise, one would have to push space apart, and there is nothing to do this with – emptiness cannot move anything. The medium never lags behind the body. During motion, aol wedges do not fill a vacuum; rather, under the colossal press of the Universe, they are forced between the body and the non-lagging medium, forming a high-frequency series of aol wedges continuously pushing the object forward.
 
-Within the framework of Aol Physics, rectilinear motion without the support of forces is impossible. A flying object interacts with a super-dense medium. The medium is displaced by the object, flows around it, and — under the press of the Universe — is driven behind the body, forming a continuous, high-frequency sequence of aol wedges.
-
-The body does not fly "on its own" — it is forcefully driven forward by the pressure of the space's aol wedges. If this process of aol wedge action were to cease for even a single instant, the object would not coast by inertia for even a single micrometer; it would stop instantaneously, without any smooth decay of velocity.
-
-Instantaneously — let me emphasize this. Without continuous contact pressure, motion in both the macro- and micro-world is physically impossible.
+A body does not fly "on its own" — it is forcibly driven forward by the pressure of the aol wedges of space. Were this process of the action of aol wedges to cease for even an instant, the object would not fly by inertia a single micrometer and would stop instantaneously, without any gradual damping of velocity whatsoever. Instantaneously – let me emphasize this. Without continuous contact pressure, motion in the macro- and micro-world is physically impossible.
 
 **3. The Second Law: A Mechanical Explanation of the Nature of Acceleration**
 
-Newton's Second Law is described by the most famous formula in classical physics:
-**F = ma**
+Newton's Second Law is described by the most famous formula in classical physics: **F = m a**
 
-It is postulated that if an object is acted upon by an external force that is strictly constant in magnitude, the object begins to displace with a linear increment of velocity — acceleration. Uniformly accelerated motion.
+It is postulated that if a constant external force acts upon a body, the object begins to move with a linear increment of velocity — acceleration. Uniformly accelerated motion. Here, Aol Physics is obligated to point out a fundamental logical paradox of dynamics: if the external force applied to a body is strictly constant, then why is the resulting motion not uniform? Why does the velocity continuously increase? Why is the motion uniformly accelerated?
 
-Here, Aol Physics is under obligation to point out a fundamental logical paradox of dynamics: if the external force applied to the body is strictly constant, then why is the resulting motion not uniform? Why does the velocity continuously increase? Why is the motion uniformly accelerated?
+Aol Physics asserts that under the action of a constant force upon a body, the motion of the body will be uniform.
+Accelerated motion requires a growing force.
+The true cause of acceleration remained hidden from official science because Newton operated with a model of an empty vacuum and knew nothing of the existence of the aol space. In reality, it is not a single isolated external force that acts upon an accelerating body.
 
-Aol Physics asserts that when a constant force acts upon a body, the motion of the body will be uniform. Accelerated motion requires a growing force.
-The true cause of acceleration remained hidden from official science because Newton operated within a model of an empty vacuum and was unaware of the existence of the aol space.
+As the object speeds up, its interaction with the medium increases:
 
-In reality, it is not a single, isolated external force that acts upon an accelerating body. As the object gains speed, its interaction with the medium escalates:
+• The volume of aols displaced and redirected behind the body per unit of time increases.
+• The frequency of driving elastic aol wedges behind the body increases.
+• To the initial external constant force, a progressively and linearly increasing pressure of the medium begins to be added – through the growth in the number of aol wedges driven in per unit of time.
+• The external constant force acts as a regulator of the process: its magnitude dictates the specific algorithm and frequency for driving in the aol wedges.
 
-•	The volume of aols displaced and redirected behind the body per unit of time increases. 
+The cumulative pushing pressure on the object continuously grows linearly, which is precisely what generates the effect of acceleration. A force does not cause acceleration "on its own" out of a mathematical formula — acceleration is a consequence of summing the constant external load and the growing forceful pressure of the medium. It is precisely the second term of the cumulative force – the growing force of the action of aol wedges — that imparts acceleration to the body.
 
-•	The frequency with which elastic aol wedges are driven behind the body intensifies.
+A logical question arises: in what manner does the formula of the Second Law yield ideally accurate calculated results if its classical theoretical justification is false?
 
-•	The growing pressure of the medium begins to progressively and linearly add itself to the initial external constant force — through the increase in the number of driven aol wedges per unit of time.
+The reason is that Newton's formula is purely empirical in nature. In it, the starting force is measured, the resulting acceleration is recorded, and mass acts in the role of a coefficient linking these two quantities. Let me emphasize that mass is a coefficient.
 
-•	**The external constant force acts as a process regulator:** its magnitude establishes the specific algorithm and frequency for driving the aol wedges.
-	
-The cumulative pushing pressure upon the object grows continuously and linearly, which is precisely what generates the effect of acceleration. A force does not cause acceleration "on its own" out of a mathematical formula — acceleration is the consequence of summing the constant external load and the growing force onslaught of the medium.  
-It is specifically the second component of the total force — **the growing force of the aol wedges' action — that imparts acceleration to the body.**
+In reality, mass in Newton's equation is not an abstract mathematical number. It blindly and automatically accounts for the interaction of the body with the aol space, recording how strongly the medium reacts with resistance to displacement and with what frequency it is capable of stamping pushing wedges behind the body. Newton's mathematics recorded the aol medium in the form of the mass coefficient long before its mechanical basis was uncovered. It has been uncovered by Aol Physics.
 
-A logical question arises: how does the formula of the Second Law yield perfectly accurate calculation results if its classical theoretical foundation is incorrect?
-The reason is that Newton's formula is of a purely empirical character. It measures the starting force, records the resulting acceleration, and mass acts as a coefficient linking these two values. Let me emphasize that mass is a coefficient.
+**4. The Law of Gravitation: Deconstruction of Action at a Distance and the Gradient of "Universal Pressing Together"**
 
-In reality, mass within Newton's equation is not an abstract mathematical number. It blindly and automatically accounts for the body's interaction with the aol space, recording how intensely the medium reacts with resistance against displacement and at what frequency it is capable of stamping pushing wedges behind the body. Newton's mathematics captured the aol medium in the form of a mass coefficient long before its mechanical basis was uncovered. It has now been uncovered by Aol Physics.
+Newton's Law of Universal Gravitation is yet another example of an impeccable mathematical calculator completely devoid of a physical mechanism.
+The formula allows one to calculate planetary orbits, yet remains completely silent about what material carrier maintains the connection between celestial bodies across millions of kilometers. Isaac Newton himself acknowledged this conceptual dead end, explicitly declaring in his works that he feigns no hypotheses regarding the nature of gravitation, and was ultimately forced to appeal to divine, non-material forces.
 
-**4. The Law of Gravitation: Deconstruction of Action-at-a-Distance and the Gradient of "Universal Pressing"**
+From the standpoint of the laws of mechanics, remote "attraction" across a void is absolutely impossible. No material object is capable of pulling another object toward itself without the presence of a rigid intermediate element (a rope, a cable, a chain, a hawser) or direct contact with the object.
 
-Newton's law of universal gravitation is yet another example of a flawless mathematical calculator completely devoid of a physical mechanism.
+In Aol Physics, the concept of attraction is rejected completely.
+In nature, there exists only contact pressing together.
 
-The formula allows for the calculation of planetary orbits, yet it remains completely silent about what material carrier executes the connection between celestial bodies across millions of kilometers. Isaac Newton himself acknowledged this conceptual dead end, explicitly stating in his works that he frames no hypotheses (hypotheses non fingo) regarding the nature of gravity, and was ultimately forced to appeal to divine, non-material forces.
+The aol space, residing in a regime of vibrational pressure, presses upon any objects in the Universe from all sides with colossal force. When two isolated material bodies (for example, Earth and the Moon) find themselves relatively close to one another in space, their arrays begin to act as spatial filters. They partially shadow — screen — one another from the vibrational pressure of the medium.
 
-From the standpoint of the laws of mechanics, remote "attraction" through a void is absolutely impossible. Not a single material object is capable of pulling another object toward itself without the presence of a rigid intermediate element (a rope, a cable, a chain, a tether) or direct contact with the object.
+As a result of this shadow, in the gap between the bodies, the intensity of the vibrational pressure of aols drops. A pressure difference arises: the external pressure of space from the side of open cosmos begins to prevail over the weakened pressure in the shadow zone between the objects. This gradient of forces presses the bodies toward one another. Objects do not "attract" one another via internal forces — they are pressed toward one another by the external medium of the Universe.
 
-In Aol Physics, the concept of **attraction is denied entirely.**
-**In nature, there exists only contact pressing.**
+From this follows the conclusion as to why Newton's law of gravitation is in reality not absolutely "universal."
+In classical physics, the gravitational constant is proclaimed to be an invariant constant. Yet if one takes into account the real cellular structure of the Universe, this assertion crumbles.
+The forceful pressure of the aol medium is strictly gradient-based: it grows toward the centers of Mini-Universes and drops to a critical minimum at their periphery, near the boundaries of the rhombic dodecahedrons.
 
-The aol space, existing in a regime of vibrational pressure, presses upon any objects in the Universe from all sides with colossal force. When two isolated material bodies (for example, the Earth and the Moon) find themselves relatively close in space, their arrays begin to operate as spatial filters. They partially shade — screen — the medium's vibrational pressure from one another.
+Consequently, the magnitude of the force of external gravitational pressing together of bodies under screening is a variable quantity, rigidly bound to the coordinates of the object inside a cosmic cell:
 
-As a result of this shadow, the intensity of the aols' vibrational pressure drops in the space between the bodies. A pressure differential arises: the external pressure of space from the direction of open cosmos begins to predominate over the weakened pressure within the shadow zone between the objects. This gradient of forces presses the bodies toward one another. Objects do not "attract" each other through internal forces — they are pressed together by the external medium of the Universe.
+• At the centers of Mini-Universes, gravitational pressing reaches peak values, compressing matter into gigantic objects.
+• At the periphery of the cells, in zones of pressure drop, the aol medium completely loses its ability to press bodies toward one another. The force of screening drops to zero. Moreover, at the outskirts of a rhombic dodecahedron, the medium loses its ability to hold elements inside atoms themselves, causing complex macro-objects to irreversibly disintegrate, while lunols straighten back out and return to the phase of free aols. That is to say, pressing bodies toward one another is out of the question altogether, and the bodies themselves fall apart. The gravitational "constant" drops to zero.
 
-From this follows the conclusion as to why Newton's law of gravitation is not actually absolutely "universal."  
-In classical physics, the gravitational constant is proclaimed as an unalterable constant. However, if one takes into account the real cellular structure of the Universe, this assertion crumbles.
+The mathematical structure of Newton's formula is correct, yet the coefficient within it fundamentally has no right to be called a universal cosmic constant. It smoothly varies from a maximum down to zero in different zones of a Mini-Universe.
 
-The force pressure of the aol medium is strictly gradient-driven: it escalates toward the centers of Mini-Universes and drops to a critical minimum on their periphery, near the boundaries of the rhombic dodecahedrons.
+**Neo-Newtonian Laws**
 
-Consequently, the magnitude of the force of the bodies' external gravitational pressing during screening is a variable quantity, rigidly bound to the coordinates of the object within the cosmic cell:
+**FIRST LAW OF AOLODYNAMICS (Law of Rest and "Inertia")**
+A material structure remains in a state of relative macroscopic rest under the complete symmetrical equality of omnidirectional contact pressures of the compressing medium of aols, and performs uniform rectilinear motion under a prevailing rear pressure, constant in magnitude and direction, from the medium that never lags behind the moving body and the aol wedges driven in by it.
 
-•	**In the centers of Mini-Universes**, gravitational pressing reaches peak values, compressing matter into gigantic objects.
+**SECOND LAW OF AOLODYNAMICS (Law of Uniformly Accelerated Motion)**
+A material structure performs uniformly accelerated motion when acted upon by a linearly increasing prevailing rear pressure, provided by a linearly growing frequency of driving single-layer aol wedges per unit of time, the rate of increment of which is rigidly determined by the magnitude of the constant external force applied to the body.
 
-•	**On the periphery of the cells**, within the zones of pressure drop, the aol medium completely loses its capacity to press bodies toward one another. The force of screening drops to zero. 
+**THIRD LAW OF AOLODYNAMICS (Law of Active Counteraction)**
+When a body transmits a mechanical effort onto an immovable support, the latter exerts an active contact counteraction equal in magnitude and opposite in vector, physically ensured by a local increase in the vibrational pressure of the support's atoms and the free aols of the medium within the reduced interatomic space.
 
-Moreover, at the outskirts of the rhombic dodecahedron, the medium loses the capacity to retain the elements inside the atoms themselves, causing complex macro-objects to irreversibly disintegrate, while lunols are straightened back out and return to the phase of free aols. That is to say, there is no question of bodies pressing toward one another, and the bodies themselves break down. The gravitational "constant" is nullified.
-	
-The mathematical structure of Newton's formula is correct, but the coefficient within it fundamentally has no right to be proclaimed a universal cosmic constant. It smoothly alters from a maximum to zero across different zones of a Minor universe.
+**LAW OF AOL PRESSING (Law of Gravitation of QTA)**
+The mutual convergence of material structures in the Universe is caused by the external contact vibrational pressure of the medium with a force directly proportional to the product of their masses, decreasing inversely proportional to the square of the distance between them, and determined by a local gravitational coefficient whose magnitude is proportional to the pressure of the medium in a specific zone of a Mini-Universe.
 
-**THE UPSHOT OF THE CHAPTER**
+**CHAPTER SUMMARY**
 
-Isaac Newton’s laws represent the greatest triumph of empirical observational description in history; however, they completely blocked the development of mechanistic causality. Science obtained functioning formulas, but simultaneously acquired an erroneous understanding of those formulas, which stagnated theoretical physics for centuries and led it into its current dead end.
+Isaac Newton's laws represent the greatest triumph in history of the empirical description of observations, which, however, completely blocked the development of mechanistic causality. Science obtained ideally working formulas, yet along with them — a false interpretation of their physical essence. This conceptual failure stalled theoretical physics for centuries and led it into its current dead end, where formulas have replaced reality.
 
-•	**The First Law** captured the phenomenon of flight but failed to account for the fact that **a body is continuously pushed from behind by aol wedges.**
+Aol Physics separates the protocol of observations and their hidden mechanics onto different sides:
 
-•	**The Second Law** produced a flawless calculation formula but failed to account for the true cause of acceleration — **the escalating pressure of the medium itself.**
+• The First Law recorded the phenomenon of continuing flight, yet gave birth to the illusion of "forceless" motion in a void. It failed to account for the main thing: a body does not fly on its own — it is continuously and forcibly pushed from behind by aol wedges.
 
-•	**The Third Law** correctly indicated the equality of the forces of action and reaction, yet it failed to account for the fact that a support is always necessary. As a result, it produced the **absurd notion of an inherent property of bodies to resist displacement without possessing any support.**
+• The Second Law yielded an impeccable calculation formula, yet completely distorted the nature of the process. It failed to account for the true cause of acceleration — the progressively increasing pressure of the medium itself, activated by the forcibly accelerating body.
 
-•	**The Law of Gravitation** perfectly calculated orbits but generated the mystical simulacrum of contactless action-at-a-distance through a void — attraction. **Attraction ruined theoretical physics.**
+• The Third Law accurately recorded the equality of action and reaction forces, yet academic science ignored the basic rule of mechanics: one can press only by bracing against a support. Having discarded the material medium, physics endowed bodies with a mystical innate property to resist displacement by bracing against themselves.
 
-Aol Physics does not engage in the destruction of the functioning mathematical tools of classical mechanics. It provides Newton’s formulas with a physical foundation and describes the step-by-step mechanism of every dynamic process.  
-It is precisely this transition from blind mathematical calculation to an intuitive understanding of the essence of processes that transforms physics from an abstract mathematical calculus into a true science of nature.
+• The Law of Gravitation ideally calculated orbits, yet gave birth to the mystical simulacrum of non-contact action at a distance across a void – attraction. It was precisely the myth of "attraction" that ruined theoretical physics, replacing the real pressing of the medium with non-material magic.
+
+Aol Physics does not engage in destroying the working mathematical tools of classical mechanics. It provides Newton's formulas with a physical justification and describes the step-by-step mechanism of every dynamic process.
+It is precisely this transition from abstract mathematical calculus to a visual understanding of the essence of processes that returns physics from the plane of formulas into a true science of nature.
 
 
 
@@ -4604,7 +4607,7 @@ Because the bodies:
 
 As a result, the external pressure remains powerful, while the pressure between the bodies is weakened. A pressure differential arises. And a pressure differential invariably leads to motion. The medium begins to "press" the bodies toward one another. Not to pull. But precisely to press.
 
-And it would press the bodies tightly together — until they crashed into one another — but due to the motion of the bodies (caused by completely different reasons: their displacement from the center to the periphery of a Minor universe, and the presence of aol wedges pushing the objects), the bodies do not crash into each other; instead, the motion becomes orbital — along ellipses.
+And it would press the bodies tightly together — until they crashed into one another — but due to the motion of the bodies (caused by completely different reasons: their displacement from the center to the periphery of a Mini-Universes, and the presence of aol wedges pushing the objects), the bodies do not crash into each other; instead, the motion becomes orbital — along ellipses.
 
 Why does this appear to be attraction? We observe only the final result — the bodies drawing closer together. And we habitually term this "attraction," considering such a phenomenon to actually exist. Yet, if one looks at the physical mechanism, the picture is completely different. The bodies do not pull each other. They are pressed together by the external pressure of the medium. This is a fundamentally different explanation.
 
