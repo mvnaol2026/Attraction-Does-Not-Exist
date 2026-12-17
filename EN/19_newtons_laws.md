@@ -88,14 +88,14 @@ As a result of this shadow, in the gap between the bodies, the intensity of the 
 
 From this follows the conclusion as to why Newton's law of gravitation is in reality not absolutely "universal."
 In classical physics, the gravitational constant is proclaimed to be an invariant constant. Yet if one takes into account the real cellular structure of the Universe, this assertion crumbles.
-The forceful pressure of the aol medium is strictly gradient-based: it grows toward the centers of Minor Universes and drops to a critical minimum at their periphery, near the boundaries of the rhombic dodecahedrons.
+The forceful pressure of the aol medium is strictly gradient-based: it grows toward the centers of Mini-Universes and drops to a critical minimum at their periphery, near the boundaries of the rhombic dodecahedrons.
 
 Consequently, the magnitude of the force of external gravitational pressing together of bodies under screening is a variable quantity, rigidly bound to the coordinates of the object inside a cosmic cell:
 
-• At the centers of Minor Universes, gravitational pressing reaches peak values, compressing matter into gigantic objects.
+• At the centers of Mini-Universes, gravitational pressing reaches peak values, compressing matter into gigantic objects.
 • At the periphery of the cells, in zones of pressure drop, the aol medium completely loses its ability to press bodies toward one another. The force of screening drops to zero. Moreover, at the outskirts of a rhombic dodecahedron, the medium loses its ability to hold elements inside atoms themselves, causing complex macro-objects to irreversibly disintegrate, while lunols straighten back out and return to the phase of free aols. That is to say, pressing bodies toward one another is out of the question altogether, and the bodies themselves fall apart. The gravitational "constant" drops to zero.
 
-The mathematical structure of Newton's formula is correct, yet the coefficient within it fundamentally has no right to be called a universal cosmic constant. It smoothly varies from a maximum down to zero in different zones of a Minor Universe.
+The mathematical structure of Newton's formula is correct, yet the coefficient within it fundamentally has no right to be called a universal cosmic constant. It smoothly varies from a maximum down to zero in different zones of a Mini-Universe.
 
 **Neo-Newtonian Laws**
 
@@ -109,7 +109,7 @@ A material structure performs uniformly accelerated motion when acted upon by a 
 When a body transmits a mechanical effort onto an immovable support, the latter exerts an active contact counteraction equal in magnitude and opposite in vector, physically ensured by a local increase in the vibrational pressure of the support's atoms and the free aols of the medium within the reduced interatomic space.
 
 **LAW OF AOL PRESSING (Law of Gravitation of QTA)**
-The mutual convergence of material structures in the Universe is caused by the external contact vibrational pressure of the medium with a force directly proportional to the product of their masses, decreasing inversely proportional to the square of the distance between them, and determined by a local gravitational coefficient whose magnitude is proportional to the pressure of the medium in a specific zone of a Minor Universe.
+The mutual convergence of material structures in the Universe is caused by the external contact vibrational pressure of the medium with a force directly proportional to the product of their masses, decreasing inversely proportional to the square of the distance between them, and determined by a local gravitational coefficient whose magnitude is proportional to the pressure of the medium in a specific zone of a Mini-Universe.
 
 **CHAPTER SUMMARY**
 
