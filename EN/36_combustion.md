@@ -8,7 +8,7 @@ The process of combustion is, perhaps, the most ancient and visually manifest ph
 During the era of Aristotle, science did not burden itself with the search for mechanical causes. Fire was proclaimed one of the four sacred "primary elements." Wood burned simply because a "spirit of fire" slept within it, which, upon ignition, was liberated and rushed upward — toward its mythical celestial primary source. 
 
 **•	The Phlogiston Theory (18th Century):**  
-With the arrival of the Age of Enlightenment, alchemists transformed into chemists, and a new masking word emerged into the world — phlogiston. Johann Becher and Georg Ernst Stahl authoritatively declared: combustion is a process of decay. Combustible bodies consist of ash and an "fiery substance" (phlogiston). When wood burns, phlogiston flies out into the air with a hiss, while a dead slag remains upon the hearth.
+With the arrival of the Age of Enlightenment, alchemists transformed into chemists, and a new masking word emerged into the world — phlogiston. Johann Becher and Georg Ernst Stahl authoritatively declared: combustion is a process of decay. Combustible bodies consist of ash and a "fiery substance" (phlogiston). When wood burns, phlogiston flies out into the air with a hiss, while a dead slag remains upon the hearth.
 
 **•	The Trap of the Scales:**  
 This beautiful fairy tale endured for nearly a century, until engineers began to weigh substances before and after incineration. And here, the baseline theory of Becher and Stahl burst with a loud crash: it was revealed that upon the burning (calcination) of metals, the resulting ash and scale weigh more than the initial piece of pure metal.  
@@ -35,7 +35,7 @@ Official science provides zero mechanism for this contact push within an empty v
 
 **•	The Quantum Leaps of a Luminous Flame:**  
 An even greater absurdity commences when science attempts to explain why a campfire emits light. We are told that electrons inside the born atoms execute "quantum leaps" from high orbitals to low ones. At every single such mathematical hop, the electron emits a massless ghost — a photon. And this photon, lacking a rest mass, an acceleration phase, and an engine, instantaneously — from the zeroeth second — acquires a velocity of 300,000 kilometers per second and hurtles through an empty vacuum to warm your face.
-Official combustion represents a legalized thermodynamic chaos. Physics has recorded that heat and light are liberated upon the combination of atoms, yet instead of a mechanistic description of the process, it has jammed the space of the Universe with "electron clouds of probability" and "numerical potentials" that explode and heat entirely on their own, devoid of an contact carrier.
+Official combustion represents a legalized thermodynamic chaos. Physics has recorded that heat and light are liberated upon the combination of atoms, yet instead of a mechanistic description of the process, it has jammed the space of the Universe with "electron clouds of probability" and "numerical potentials" that explode and heat entirely on their own, devoid of a contact carrier.
 
 ### Aol Physics on Combustion
 
