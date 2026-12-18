@@ -458,7 +458,8 @@ Without the act of "emission," it is impossible to explain a single fundamental 
 This is the second PILLAR of quantum physics (the first pillar being the shimmering of particles).
 
 **•	How officialdom explains vision and light:**    
-An atom heats up, transitions to a lower energy level, and "spits out" a photon. The photon travels through the void, strikes the retina of the eye, and the eye "absorbs" it.
+An atom heats up, transitions to a lower energy level, and "spits out" a photon. The photon travels through the void, strikes the retina of the eye, and the eye "absorbs" it.    
+
 **•	How officialdom explains the forces of nature (Quantum Field Theory):**    
 Two particles attract or repel each other not because a real material medium compresses them, but because they continuously exchange carrier particles (virtual quanta). Electrons exchange photons — this is allegedly how electricity works. Quarks exchange gluons — this is how atomic nuclei work.
 
