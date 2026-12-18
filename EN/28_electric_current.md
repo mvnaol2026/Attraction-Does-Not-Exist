@@ -87,13 +87,13 @@ Here, it is no longer a girl at a snail’s pace attempting to rock a pile of ta
 
 **Heating, Light, and Resistance**
 
-The aols are spherical; therefore, along the entire length of the chain, protrusions and recesses continuously alternate. When this "serpent," under external pressure, advances through the crystal lattice, by virtue of its geometry, it alternately either drops the atoms of the conductor into its recesses or pushes them outward with force via its protrusions. Billions of aols fit within a single millimeter of wire length.
+The aol "serpent" has a bumpy structure. The aols are spherical; therefore, along the entire length of the chain, protrusions and recesses continuously alternate. When this "serpent," under external pressure, advances through the crystal lattice, by virtue of its geometry, it alternately either drops the atoms of the conductor into its recesses or pushes them outward with force via its protrusions. Billions of aols fit within a single millimeter of wire length.
 
 Consequently, even at a current velocity of one-tenth of a millimeter per second, every single atom of the metal receives several million mechanical pushes per second. These are megahertz of additional, forced oscillations that are superimposed upon the already existing, natural thermal vibration. The conductor commences to intensively heat up. Under a sufficient force of pressure and velocity of the "serpent" (wherein the frequency of pushes grows), the metal incandesces, and at a critical threshold — it melts.
 
 Everything becomes explainable, visualizable, and commensurate. Furthermore, the motion of the conductor's atoms downward — into the recess of the serpent — transpires under the action of the aol space; it not only pushes the serpent, but permanently participates in the vibrations of the atom. In both the thermal ones, and the additional ones — originating from the motion of the serpent.
 
-When the atomic configurations of the incandescent filament commence to wildly vibrate at a frequency exceeding 10<sup>14</sup> Hertz, the lamp's incandescent filament heats up to several thousand degrees. These powerful mechanical oscillations are transmitted to the aols of the surrounding space and commence to propagate in all directions at the velocity of an elastic wave. We witness light. There are zero "flying photons" of a mystical origin here. Light is simply high-frequency mechanical waves of pressure within the aol medium, reaching the retina of our eye.
+When the atomic configurations of the incandescent filament commence to wildly vibrate at a frequency exceeding 10¹⁴ Hertz, the lamp's incandescent filament heats up to several thousand degrees. These powerful mechanical oscillations are transmitted to the aols of the surrounding space and commence to propagate in all directions at the velocity of an elastic wave. We witness light. There are zero "flying photons" of a mystical origin here. Light is simply high-frequency mechanical waves of pressure within the aol medium, reaching the retina of our eye.
 
 The electrical resistance of a conductor is concurrently not some manner of inherent, magical property of the material. The atomic configurations of the metal continuously vibrate, and every single one of their motions physically, partially obstructs the path of the moving aol "serpent," forcing it to push the atoms apart. The directed helical motion of the "serpent" is hindered, the vibration of the atoms grows, and the heating of the conductor increments. The more geometric obstacles reside in the path of the "serpent," the higher the resistance of the material and the stronger its heating.
 
@@ -160,7 +160,7 @@ Inside itself, matter possesses neither energy, nor charges, nor anything else. 
 
 Furthermore, it can execute motion rotationally—clockwise or counter-clockwise. And inside this case, to such a rotational motion, one can artificially assign a positive or a negative "charge." And these "charges" will be pressed together or repelled, depending upon the coordinated or uncoordinated encounter motion of the twisted space's aol "vortices."
 
-In the end, we witness one and the same mechanism everywhere: contact, pressure, motion. Electricity ceases to be an enigma and becomes that which it actually is — the mechanics of the aol medium, or aol-dynamics.
+In the end, we witness one and the same mechanism everywhere: contact, pressure, motion. Electricity ceases to be an enigma and becomes that which it actually is — the mechanics of the aol medium, or aoldynamics.
 
 The might of electrical processes is explained not by the enigmatic properties of rare invisible particles barely crawling inside a void, but by the properties of a dense, continuous medium surrounding and permeating all substance, and capable of transmitting colossal mechanical interactions. Inside electricity and magnetism, we witness the power of the Mover of the Universe.
 
