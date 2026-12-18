@@ -7097,35 +7097,35 @@ Only the motion of aols — contact and pressure.
 
 ### The Rise, Fall, and Hidden Return of the Aether: A Chronicle of the Universe's Primary Substance
 
-For two and a half thousand years, the central debate in physics revolved around a single fundamental question: what fills the space between the stars and planets? The human mind, accustomed to tangible mechanics, refused to believe that one body could push or pull another across an absolute void. To transfer momentum, a material medium is required. In the history of science, this medium became the aether—an all-pervading substance that underwent several radical transformations over two millennia, changing its properties from solid crystal to viscous pitch, until scientists attempted to replace it with pure geometry and equations.
+For two and a half thousand years, the central debate in physics revolved around a single fundamental question: what fills the space between the stars and planets? The human mind, accustomed to tangible mechanics, refused to believe that one body could push or pull another across an absolute void. To transfer momentum, a material medium is required. In the history of science, this medium became the aether — an all-pervading substance that underwent several radical transformations over two millennia, changing its properties from solid crystal to viscous pitch, until scientists attempted to replace it with pure geometry and equations.
 
 ### The First Era: Solid Celestial Crystal (4th Century BC – 1577)
 
-Aristotle first introduced the aether as a strict physical category in the 4th century BC. The ancient worldview divided the Universe into two non-overlapping tiers. Below, in the "sublunary world" of Earth, everything consisted of four coarse, mutable elements: earth, water, air, and fire. Yet above the Moon's orbit, in the "superlunary world," began the realm of eternity and ideal order, filled with a fifth element (quintessence)—the aether (translated from Greek as "pure upper air" or "always running").
+Aristotle first introduced the aether as a strict physical category in the 4th century BC. The ancient worldview divided the Universe into two non-overlapping tiers. Below, in the "sublunary world" of Earth, everything consisted of four coarse, mutable elements: earth, water, air, and fire. Yet above the Moon's orbit, in the "superlunary world," began the realm of eternity and ideal order, filled with a fifth element (quintessence) — the aether (translated from Greek as "pure upper air" or "always running").
 
 The ancient aether possessed unique properties unattainable on Earth: it had neither heaviness nor lightness, did not age, did not heat up, and could only move in perfectly uniform circles. In the 2nd century AD, Claudius Ptolemy gave the aether a rigid mechanical form in his work Planetary Hypotheses. To explain why the planets do not fall to Earth, Ptolemy constructed the Universe as a giant nesting doll of solid, completely transparent aethereal spheres. The planets were embedded within the thickness of these crystal shells like precious stones in a ring. The spheres fit tightly against one another without a single gap, transferring rotation via mechanical friction from the outer sphere of the stars to the inner orbits.
 
-This model endured for nearly two thousand years until 1577, when the Danish astronomer Tycho Brahe dealt it a fatal blow. Observing a bright comet and accurately measuring its distance, Brahe proved that the comet was traveling far beyond the Moon—passing directly through the orbits of Venus and Mars. The comet did not shatter against the celestial vaults, which meant that no solid crystal spheres existed in the sky.
+This model endured for nearly two thousand years until 1577, when the Danish astronomer Tycho Brahe dealt it a fatal blow. Observing a bright comet and accurately measuring its distance, Brahe proved that the comet was traveling far beyond the Moon — passing directly through the orbits of Venus and Mars. The comet did not shatter against the celestial vaults, which meant that no solid crystal spheres existed in the sky.
 
 ### The Second Era: From Soft Fluid to Descartes' Vortices (1577 – 1687)
 
 Following the collapse of the solid spheres, physics entered a transitional period in search of a new celestial mechanics. Tycho Brahe himself (1577–1601) suggested that the aether was not solid crystal, but an ultra-fine, soft, and completely permeable heavenly fluid through which planets and comets swim freely, like fish in water.
 
-In 1609, his student Johannes Kepler—who discovered that planets move not in circles, but in elongated ellipses—attempted to find a new driving force within this medium. Kepler concluded that the rotating Sun emits invisible magnetic vortices (rays) around itself, which, like the spokes of a giant wheel, catch hold of the planets and drag them along their orbits.
+In 1609, his student Johannes Kepler — who discovered that planets move not in circles, but in elongated ellipses — attempted to find a new driving force within this medium. Kepler concluded that the rotating Sun emits invisible magnetic vortices (rays) around itself, which, like the spokes of a giant wheel, catch hold of the planets and drag them along their orbits.
 
 A comprehensive mechanical picture of the aethereal world was created by the French philosopher and physicist René Descartes in 1644. Descartes flatly denied the very possibility of a void: by his logic, if there is nothing between two bodies, they must be touching. Therefore, Descartes packed the entire cosmos tightly with microscopic, mutually touching particles of aether. In this system, stars and planets moved because they floated inside gigantic aethereal whirlpools (vortices), like woodchips in a river current. The Cartesian worldview appeared remarkably visual and intuitive, allowing it to captivate all of continental Europe for an entire century.
 
 ### The Third Era: Newton's Void vs. "Repairing" the Vortices (1687 – 1750s)
 
-In 1687, Isaac Newton published his magnum opus, Mathematical Principles of Natural Philosophy (Principia), which split the scientific world in two. Newton mathematically proved that Descartes' vortices could not work: inside a whirlpool, heavy and light planets would be swept along by the current differently, and retrograde comets would be blown away altogether. Newton took a revolutionary and deeply controversial step—for the first time in history, he completely banished the aether from celestial mechanics. In his model, planets flew by inertia through an absolute void, held in place by the mysterious force of gravity acting instantaneously at a distance without any material medium.
+In 1687, Isaac Newton published his magnum opus, Mathematical Principles of Natural Philosophy (Principia), which split the scientific world in two. Newton mathematically proved that Descartes' vortices could not work: inside a whirlpool, heavy and light planets would be swept along by the current differently, and retrograde comets would be blown away altogether. Newton took a revolutionary and deeply controversial step — for the first time in history, he completely banished the aether from celestial mechanics. In his model, planets flew by inertia through an absolute void, held in place by the mysterious force of gravity acting instantaneously at a distance without any material medium.
 
 Continental Europe met Newton's void with fierce hostility, dismissing attraction across nothingness as a regression to medieval magic. For half a century, the greatest minds of the era tried to rescue and "repair" aethereal mechanics:
 
 **•	In 1689, Gottfried Leibniz** divided the aether into two independent layers (one for light, another for gravity), attempting to mathematically match the speeds of the vortices to planetary orbits.
 
-**•	In 1690, Christiaan Huygens** replaced Descartes' slow whirlpools with a chaotic swarm of ultra-tiny aether particles darting about at tremendous speeds. Driven by centrifugal force, these particles tended to fly upward away from the Earth, pushing ordinary heavy bodies downward—thus Huygens mechanically explained falling objects without any need for attraction.
+**•	In 1690, Christiaan Huygens** replaced Descartes' slow whirlpools with a chaotic swarm of ultra-tiny aether particles darting about at tremendous speeds. Driven by centrifugal force, these particles tended to fly upward away from the Earth, pushing ordinary heavy bodies downward — thus Huygens mechanically explained falling objects without any need for attraction.
 
-**•	In the 1730s, Johann Bernoulli** proposed a "spongy" aether—an ultra-fine medium capable of flowing freely through the pores inside atoms like water through a fishing net, transmitting gravitational pressure without slowing down the planets.
+**•	In the 1730s, Johann Bernoulli** proposed a "spongy" aether — an ultra-fine medium capable of flowing freely through the pores inside atoms like water through a fishing net, transmitting gravitational pressure without slowing down the planets.
 
 By the 1740s, however, the vortex aether had lost the battle. Saving it required far too many artificial caveats, whereas Newton's formulas of the void predicted the motion of planets and comets with impeccable precision. For the sake of mathematical accuracy, science sacrificed an intuitive mechanism, and the gravitational aether was sent into retirement.
 
@@ -7133,27 +7133,27 @@ By the 1740s, however, the vortex aether had lost the battle. Saving it required
 
 Having banished the aether from planetary mechanics, physicists in the early 19th century discovered they could not do without it in optics. Between 1801 and 1818, Thomas Young and Augustin-Jean Fresnel irrefutably proved that light is not a stream of particles (as Newton had believed), but a wave. And every wave requires a material medium to oscillate. Thus, the luminiferous aether took the stage, and attempts to describe its physical properties led science into a profound paradox.
 
-Experiments with the polarization of light showed that a light wave is transverse—it oscillates perpendicular to its direction of travel, much like a wave along a taut string. Transverse waves do not occur in gases or liquids; they exist only in solid elastic bodies. Given the colossal speed of light (300,000 kilometers per second), this solid aether had to possess an elasticity billions of times greater than that of tempered steel. Yet at the same time, the Earth was hurtling through this "ultra-solid crystal" at a speed of 30 kilometers per second without the slightest friction or drag.
+Experiments with the polarization of light showed that a light wave is transverse — it oscillates perpendicular to its direction of travel, much like a wave along a taut string. Transverse waves do not occur in gases or liquids; they exist only in solid elastic bodies. Given the colossal speed of light (300,000 kilometers per second), this solid aether had to possess an elasticity billions of times greater than that of tempered steel. Yet at the same time, the Earth was hurtling through this "ultra-solid crystal" at a speed of 30 kilometers per second without the slightest friction or drag.
 
-To reconcile the properties of a diamond with those of an absolute void, British physicist George Stokes proposed the "pitch-aether" model in 1845 (by analogy with shoemaker's wax). If you strike a lump of pitch with a hammer—a rapid impact akin to a high-frequency light wave—it shatters like solid glass. Yet if you place a lead ball on top of it and wait for months—a slow motion akin to a planet's flight—the ball will sink smoothly into it without any resistance. Furthermore, Stokes believed that as the Earth moves, it drags an adjacent layer of this viscous aether along with it, like a sphere coated in honey.
+To reconcile the properties of a diamond with those of an absolute void, British physicist George Stokes proposed the "pitch-aether" model in 1845 (by analogy with shoemaker's wax). If you strike a lump of pitch with a hammer — a rapid impact akin to a high-frequency light wave — it shatters like solid glass. Yet if you place a lead ball on top of it and wait for months — a slow motion akin to a planet's flight — the ball will sink smoothly into it without any resistance. Furthermore, Stokes believed that as the Earth moves, it drags an adjacent layer of this viscous aether along with it, like a sphere coated in honey.
 
 ### The Fifth Era: The Great Turning Point and the Abolition of the Medium (1887 – 1905)
 
-By the end of the 19th century, most physicists—including James Clerk Maxwell, who had formulated the equations of electromagnetism specifically as the mechanics of tensions within the aether—believed that the luminiferous aether stood completely stationary throughout the Universe while material bodies moved through it. Then, in 1887, American physicists Albert Michelson and Edward Morley conducted a decisive experiment. They set out to measure the head-on "aether wind" generated by the Earth's orbit around the Sun by comparing the speed of light traveling along the Earth's motion with that traveling perpendicular to it. The result stunned the scientific world: the speed of light proved to be completely identical in every direction. The apparatus detected no aether wind whatsoever.
+By the end of the 19th century, most physicists — including James Clerk Maxwell, who had formulated the equations of electromagnetism specifically as the mechanics of tensions within the aether — believed that the luminiferous aether stood completely stationary throughout the Universe while material bodies moved through it. Then, in 1887, American physicists Albert Michelson and Edward Morley conducted a decisive experiment. They set out to measure the head-on "aether wind" generated by the Earth's orbit around the Sun by comparing the speed of light traveling along the Earth's motion with that traveling perpendicular to it. The result stunned the scientific world: the speed of light proved to be completely identical in every direction. The apparatus detected no aether wind whatsoever.
 
-To rescue the concept of a stationary aether, Dutch physicist Hendrik Lorentz and Irishman George FitzGerald (between 1892 and 1904) offered a purely mechanical explanation for the experiment's failure. Lorentz argued that the head-on pressure of the aether physically compresses (flattens) the electron shells of atoms within a moving body along its direction of travel and slows down their internal oscillations. The apparatus's measuring rod physically shortened by just enough to mask the difference in the speed of the light beams. It was specifically to describe this physical contraction within a medium that Lorentz derived his famous mathematical formulas—the Lorentz transformations.
+To rescue the concept of a stationary aether, Dutch physicist Hendrik Lorentz and Irishman George FitzGerald (between 1892 and 1904) offered a purely mechanical explanation for the experiment's failure. Lorentz argued that the head-on pressure of the aether physically compresses (flattens) the electron shells of atoms within a moving body along its direction of travel and slows down their internal oscillations. The apparatus's measuring rod physically shortened by just enough to mask the difference in the speed of the light beams. It was specifically to describe this physical contraction within a medium that Lorentz derived his famous mathematical formulas — the Lorentz transformations.
 
 In 1905, however, 26-year-old Albert Einstein staged a radical coup. He took the ready-made formulas of Lorentz and Henri Poincaré, yet completely discarded the aether itself as a "superfluous" entity. Einstein declared that bodies contract and time slows down not due to the resistance of a real material medium, but simply because such is the geometry of empty space and time, in which the speed of light must, by postulate, remain constant for any observer. Once again, science favored a convenient mathematical abstraction over the search for a tangible physical carrier.
 
 ### The Sixth Era: The Hidden Return of the Aether Under New Names (1920 – Present Day)
 
-After 1905, the word "aether" fell under an unspoken ban in mainstream science, becoming synonymous with outdated views. Yet the problem of the void itself never went away—it simply changed its nameplate.
+After 1905, the word "aether" fell under an unspoken ban in mainstream science, becoming synonymous with outdated views. Yet the problem of the void itself never went away — it simply changed its nameplate.
 
-Curiously, as early as 1920, in his famous Leiden address, Albert Einstein himself walked back his earlier stance. While developing the general theory of relativity, which explained gravity as the "curvature" of spacetime, he was forced to admit that it is impossible to curve absolute nothingness. Einstein publicly stated: "According to the general theory of relativity, space without aether is unthinkable," proposing to understand it as the metric field itself—endowed with physical properties, yet devoid of a conventional mechanical structure.
+Curiously, as early as 1920, in his famous Leiden address, Albert Einstein himself walked back his earlier stance. While developing the general theory of relativity, which explained gravity as the "curvature" of spacetime, he was forced to admit that it is impossible to curve absolute nothingness. Einstein publicly stated: "According to the general theory of relativity, space without aether is unthinkable," proposing to understand it as the metric field itself — endowed with physical properties, yet devoid of a conventional mechanical structure.
 
 In the second half of the 20th century and into the 21st century, the "abolished" aether made a definitive comeback in theoretical physics, though now under the names of the quantum vacuum, fundamental fields (the 17 fields of the Standard Model), the Higgs field (an invisible, all-pervading "jelly" in which particles bog down, thereby acquiring mass), and dark energy pushing the Universe apart.
 
-Today, mainstream science maintains that no void exists—every point in space is filled with continuous fields, and the particles of matter familiar to us are merely local "ripples" and excitations of these fields. Having abandoned a material, granular aether at the beginning of the 20th century, physics ultimately arrived at a "mathematical aether"—a system of invisible media lacking a material carrier, leaving the central question regarding the mechanical nature of the world's primary substance wide open.
+Today, mainstream science maintains that no void exists — every point in space is filled with continuous fields, and the particles of matter familiar to us are merely local "ripples" and excitations of these fields. Having abandoned a material, granular aether at the beginning of the 20th century, physics ultimately arrived at a "mathematical aether" — a system of invisible media lacking a material carrier, leaving the central question regarding the mechanical nature of the world's primary substance wide open.
 
 ### The Main Oddities and Logical Dead Ends of the Official Rejection of the Aether
 
@@ -7166,13 +7166,13 @@ Having rejected a single unified substance, quantum field theory was forced to a
 **•	Ignoring Local Causality:**    
 Without a continuous medium, mainstream science has slid into the mysticism of contactless action at a distance: charges attract one another across a vacuum, and quantum particles instantaneously "teleport." By removing the material intermediary, physics removed the very mechanics of contiguous action.
 
-Modern science has driven itself into a methodological trap. It relies on the properties of a universal medium in every field equation and cosmological model, yet categorically refuses to acknowledge its material nature or search for its real physical Prime Mover—for such an admission would demand a complete overhaul of the foundations of relativity and quantum field theory.
+Modern science has driven itself into a methodological trap. It relies on the properties of a universal medium in every field equation and cosmological model, yet categorically refuses to acknowledge its material nature or search for its real physical Prime Mover — for such an admission would demand a complete overhaul of the foundations of relativity and quantum field theory.
 
 ### The Aol Model of the Aether
 
 #### Why Aol Space Is Not the Aether
 
-When I wrote this hypothesis back in 2000, I was not thinking about the aether at all. To me, Aol space was an independent idea—so distinct from the familiar image of the aether that the term itself never even crossed my mind. I remember my disappointment when, as I was finishing the work, I suddenly realized that what I was describing could technically be called an aether. This irritated me for a long time.
+When I wrote this hypothesis back in 2000, I was not thinking about the aether at all. To me, Aol space was an independent idea — so distinct from the familiar image of the aether that the term itself never even crossed my mind. I remember my disappointment when, as I was finishing the work, I suddenly realized that what I was describing could technically be called an aether. This irritated me for a long time.
 
 It irritated me because the word "aether" drags behind it too heavy a trail of mistakes. False properties that were attributed to it over the centuries. A false perception of it as something secondary, passive, decorative, almost poetic. It was precisely this conventional image that rendered physicists incapable of accepting a dense, active medium even when they came right up to its doorstep.
 
@@ -7181,17 +7181,17 @@ Aol space is not an aether in the historical sense. It is something fundamentall
 It is the "holder" of all things.     
 It is the essence of the Universe, its foundation, and its Prime Mover.**
 
-**It is the sole source of inexhaustible "energy" in the Universe** (I place the word "energy" in quotation marks because, in reality, behind it lies not some mysterious substance, but moving and interacting matter). It is precisely the pressure and vibration of Aol space that supply "energy" to absolutely every process in the world—other sources simply do not exist. The pressure and vibration of Aol space are what is conventionally called "energy."
+**It is the sole source of inexhaustible "energy" in the Universe** (I place the word "energy" in quotation marks because, in reality, behind it lies not some mysterious substance, but moving and interacting matter). It is precisely the pressure and vibration of Aol space that supply "energy" to absolutely every process in the world — other sources simply do not exist. The pressure and vibration of Aol space are what is conventionally called "energy."
 
-Everything is composed of its ultra-hard particles—there is nothing harder in nature. Any material object and Aol space form a single, indivisible whole, an absolute symbiosis. At the same time, Aol space can exist independently, whereas no object could exist without it for a single instant. It resides not only around bodies, but also inside them, binding together all objects in the Universe.
+Everything is composed of its ultra-hard particles — there is nothing harder in nature. Any material object and Aol space form a single, indivisible whole, an absolute symbiosis. At the same time, Aol space can exist independently, whereas no object could exist without it for a single instant. It resides not only around bodies, but also inside them, binding together all objects in the Universe.
 
-Thanks to Aol space, the Universe constitutes a single dynamic-kinematic system—a system in which the oscillation of a single aol inevitably affects the entire whole, and where not a single aol ever breaks tight, high-pressure contact with its neighbors for even a moment.
+Thanks to Aol space, the Universe constitutes a single dynamic-kinematic system — a system in which the oscillation of a single aol inevitably affects the entire whole, and where not a single aol ever breaks tight, high-pressure contact with its neighbors for even a moment.
 
 All the tangible matter familiar to us is merely a negligible sprinkling within the colossal might of Aol space. All objects are completely subject to its power and cannot exist without it.
 
-It is precisely Aol space that serves as the primary and sole intermediary in transmitting interactions across a distance. Through it, bodies act upon one another via contact at a distance, without violating the unshakable law of physics—the law stating that interaction is transmitted exclusively through contact pressure.
+It is precisely Aol space that serves as the primary and sole intermediary in transmitting interactions across a distance. Through it, bodies act upon one another via contact at a distance, without violating the unshakable law of physics — the law stating that interaction is transmitted exclusively through contact pressure.
 
-That is why I use the term "Aol space"—and I have no intention of giving it up.
+That is why I use the term "Aol space" — and I have no intention of giving it up.
 
 
 
@@ -7293,7 +7293,7 @@ If not — you are right. There are several fundamental problems here.
 
 **Second.** What exploded, and why? The cause of the explosion is unknown — and fundamentally cannot be named. There is nothing to explode in zero space, and no mechanism of explosion.
 
-**Third.** In an extremely short time — physicists call it ten to the minus thirty-fifth of a second, a number so small it is impossible to imagine — fragments of the point ended up billions of light-years away from the center. The speed of light was exceeded by an incomparably large factor. Yet this is exactly what physicists forbid — nothing can move faster than light.
+**Third.** In an extremely short time — physicists call it 10⁻³⁵ of a second, a number so small it is impossible to imagine — fragments of the point ended up billions of light-years away from the center. The speed of light was exceeded by an incomparably large factor. Yet this is exactly what physicists forbid — nothing can move faster than light.
 
 **Fourth.** From a homogeneous point, particles of different nature cannot arise — electrons, quarks, gluons, mesons. You cannot get a tomato from a potato no matter how you cut it. From a homogeneous point, only homogeneous fragments can emerge.
 
@@ -7309,7 +7309,7 @@ Both arguments are explained. The point is not needed.
 
 Nature does not think. It does not invent complex solutions. **It does the only thing it is capable of — it shakes its primitive primary particles under pressure.** And from this simplest action, after billions of years of self-organization, the entire diversity of the world emerges.
 
-A DVD disc stores films, music, and text using a single element — an indentation burned by a laser. Zero or one. Nothing more. From this primitive binary — any complexity
+A DVD disc stores films, music, and text using a single element — an indentation burned by a laser. Zero or one. Nothing more. From this primitive binary — any complexity.
 
 An aol is the “indentation” of nature. One element. From it — everything.
 
@@ -7339,17 +7339,17 @@ Inside our Milky Way galaxy or inside the Solar System, this expansion is imperc
 
 **The Invisible Ocean of Dark Energy** 
 
-To explain this cosmic triumph of anti-gravitation, scientists were forced to supplement the standard cosmological model (which received the designation LambdaCDM). Einstein’s equations of General Relativity witnessed the return of the cosmological constant (Lambda), which now personifies the enigmatic dark energy.
+To explain this cosmic triumph of anti-gravitation, scientists were forced to supplement the standard cosmological model (which received the designation ΛCDM). Einstein’s equations of General Relativity witnessed the return of the cosmological constant (Λ), which now personifies the enigmatic dark energy.
 
 The primary peculiarity of dark energy lies within its density. When an ordinary gas or substance expands, its density drops. Conversely, the density of dark energy remains strictly constant. Every single new cubic centimeter of space born in the process of the Universe's expansion already contains precisely the same quantity of dark energy as it did billions of years ago. 
 
 It possesses negative pressure, literally pushing the cosmos apart from within. Strange actions have been ascribed to dark energy, while completely failing to explain its structure and mechanism of action — with what and how does it stretch spacetime, and how is it born inside new volumes of space? Everything appears utterly absurd.
 
-**The Crisis of Official Cosmology: The Three Epicycles of the (LambdaCDM) Model**
+**The Crisis of Official Cosmology: The Three Epicycles of the (ΛCDM) Model**
 
 Confronted by the fact that the Universe behaves contrary to calculations, academic physics trod the path of ancient astronomers. When Ptolemy’s geocentric system ceased to coincide with reality, the scientists of the old world did not alter the core concept of the Earth residing at the center of the world. Instead, they began to invent "epicycles" — artificial mathematical superstructures justifying the errors of the theory.
 
-In the 21st century, official science executed exactly the same, introducing two hypothetical, invisible entities into the equations: dark matter and dark energy. Thus emerged the standard cosmological model, (Lambda-Cold Dark Matter), the composition of which today appears frighteningly alien to human common sense:
+In the 21st century, official science executed exactly the same, introducing two hypothetical, invisible entities into the equations: dark matter and dark energy. Thus emerged the standard cosmological model, (Λ-Cold Dark Matter), the composition of which today appears frighteningly alien to human common sense:
 
 **•	68.3% — Dark Energy.** The invisible engine of accelerated recession.  
 **•	26.8% — Dark Matter.** The invisible mass holding galaxies back from disintegrating.  
@@ -7367,7 +7367,7 @@ To grasp the scale of this blunder, visualize a number with a one followed by 12
 
 **Epicycle Two: The Hubble Tension**
 
-The second blow to the (LambdaCDM) model was dealt by the Hubble tension. Different methods of measuring the velocity of cosmic expansion (the Hubble constant) yield stubbornly discrepant results. Calculations based upon the "echo" of the Big Bang (the cosmic microwave background) demonstrate one velocity, whereas direct observations of modern supernovae reveal an entirely different, noticeably higher velocity.
+The second blow to the (ΛCDM) model was dealt by the Hubble tension. Different methods of measuring the velocity of cosmic expansion (the Hubble constant) yield stubbornly discrepant results. Calculations based upon the "echo" of the Big Bang (the cosmic microwave background) demonstrate one velocity, whereas direct observations of modern supernovae reveal an entirely different, noticeably higher velocity.
 
 Official science has ground to a halt in bewilderment. An error in measurements is excluded — the instruments are far too precise. Physicists are trying feverishly to "tweak" parameters and introduce new assumptions, yet this merely entangles the model further, proving that the basic foundation of the theory is fundamentally wrong.
 
@@ -7379,7 +7379,7 @@ Over half a century of searching, scientists have failed to detect a single part
 
 ### Aol Physics on the Recession of Galaxies
 
-Aol Physics proposes to rid ourselves of ghosts and restores materialistic rigor to cosmology. All three of these epicycles vanish in a natural manner as soon as we acknowledge: space is not empty; it is a real, dense physical medium — the aol space.  
+Aol physics proposes to rid ourselves of ghosts and restores materialistic rigor to cosmology. All three of these epicycles vanish in a natural manner as soon as we acknowledge: space is not empty; it is a real, dense physical medium — the aol space.  
 The accelerated recession of galactic systems is driven by the simultaneous action of two simple mechanisms.
 
 **The First Mechanism: The Gradient of Centrifugal Expulsion**
@@ -7392,7 +7392,7 @@ Cosmological structures formed in the central regions are inevitably forced out 
 
 The moment a cosmological structure commences its motion, the second, supporting factor activates — the effect of aol wedges. Advancing forward, the galactic system literally crashes into the aol space. The medium flows around it and, under the impact of its own colossal pressure, rushes into the zone residing behind the moving bodies. Powerful aol "wedges" are formed, which push the cosmic bodies from behind.
 
-Here, a key dependency enters into force: the higher the velocity of motion, the greater the quantity of aol wedges that manage to close behind the object per unit of time. Correspondingly, the trailing force of pressure concurrently increments. The velocity commences to grow — not merely due to the primary impulse from the center, but concurrently by virtue of the increasing efficiency of the aol-dynamic pushing. Accelerated motion is invariably the consequence of an incrementing force. Specifically — an incrementing force, not a constant one.
+Here, a key dependency enters into force: the higher the velocity of motion, the greater the quantity of aol wedges that manage to close behind the object per unit of time. Correspondingly, the trailing force of pressure concurrently increments. The velocity commences to grow — not merely due to the primary impulse from the center, but concurrently by virtue of the increasing efficiency of the aolodynamic pushing. Accelerated motion is invariably the consequence of an incrementing force. Specifically — an incrementing force, not a constant one.
 
 **This mechanism easily resolves the problem of the Hubble tension.**  
 The velocity of the recession of cosmological structures fundamentally cannot be an immutable constant. It is non-linear, given that it strictly depends upon the coordinates of the object inside the Small Universe and upon its current velocity.
@@ -7428,7 +7428,7 @@ The process of combustion is, perhaps, the most ancient and visually manifest ph
 During the era of Aristotle, science did not burden itself with the search for mechanical causes. Fire was proclaimed one of the four sacred "primary elements." Wood burned simply because a "spirit of fire" slept within it, which, upon ignition, was liberated and rushed upward — toward its mythical celestial primary source. 
 
 **•	The Phlogiston Theory (18th Century):**  
-With the arrival of the Age of Enlightenment, alchemists transformed into chemists, and a new masking word emerged into the world — phlogiston. Johann Becher and Georg Ernst Stahl authoritatively declared: combustion is a process of decay. Combustible bodies consist of ash and an "fiery substance" (phlogiston). When wood burns, phlogiston flies out into the air with a hiss, while a dead slag remains upon the hearth.
+With the arrival of the Age of Enlightenment, alchemists transformed into chemists, and a new masking word emerged into the world — phlogiston. Johann Becher and Georg Ernst Stahl authoritatively declared: combustion is a process of decay. Combustible bodies consist of ash and a "fiery substance" (phlogiston). When wood burns, phlogiston flies out into the air with a hiss, while a dead slag remains upon the hearth.
 
 **•	The Trap of the Scales:**  
 This beautiful fairy tale endured for nearly a century, until engineers began to weigh substances before and after incineration. And here, the baseline theory of Becher and Stahl burst with a loud crash: it was revealed that upon the burning (calcination) of metals, the resulting ash and scale weigh more than the initial piece of pure metal.  
@@ -7455,7 +7455,7 @@ Official science provides zero mechanism for this contact push within an empty v
 
 **•	The Quantum Leaps of a Luminous Flame:**  
 An even greater absurdity commences when science attempts to explain why a campfire emits light. We are told that electrons inside the born atoms execute "quantum leaps" from high orbitals to low ones. At every single such mathematical hop, the electron emits a massless ghost — a photon. And this photon, lacking a rest mass, an acceleration phase, and an engine, instantaneously — from the zeroeth second — acquires a velocity of 300,000 kilometers per second and hurtles through an empty vacuum to warm your face.
-Official combustion represents a legalized thermodynamic chaos. Physics has recorded that heat and light are liberated upon the combination of atoms, yet instead of a mechanistic description of the process, it has jammed the space of the Universe with "electron clouds of probability" and "numerical potentials" that explode and heat entirely on their own, devoid of an contact carrier.
+Official combustion represents a legalized thermodynamic chaos. Physics has recorded that heat and light are liberated upon the combination of atoms, yet instead of a mechanistic description of the process, it has jammed the space of the Universe with "electron clouds of probability" and "numerical potentials" that explode and heat entirely on their own, devoid of a contact carrier.
 
 ### Aol Physics on Combustion
 
@@ -7560,7 +7560,7 @@ According to molecular-kinetic theory (MKT), gases are not a continuous medium. 
 
 •	Molecules flying sideways strike the lateral walls of the chamber. Given that the chamber is cylindrical, these radial impacts mirror-compensate for one another.  
 •	Molecules flying forward strike the front blind wall (the injector head/dome) of the combustion chamber with force, exerting colossal pressure upon it (up to 250 atmospheres). This forward-directed pressure of the molecules is precisely what pushes the rocket.  
-•	Molecules flying backward rush toward the throat of the nozzle (into the "hole"), where a opposing wall of the combustion chamber is absent. Pressure in this sector of space is nonexistent.  
+•	Molecules flying backward rush toward the throat of the nozzle (into the "hole"), where an opposing wall of the combustion chamber is absent. Pressure in this sector of space is nonexistent.  
 An uncompensated difference of forces arises: from the front, a monstrous hurricane of molecules presses upon the metal, whereas from behind there is zero — there is a "hole". This pressure differential is precisely what moves the rocket.
 
 **3. The Role of the Combustion Chamber and the Escaping Jet**
@@ -7901,7 +7901,7 @@ All these fantasies represent attempts to salvage an incorrect picture of the wo
 
 An empty, rigid atom cannot exist. Electrons flying within a void cannot resist pressure while possessing zero support. It is fundamentally impossible to brace oneself against a void.  
 The atom, in reality, is structured otherwise. It is rigid. It is not empty. It does not consist of an almost absolute void. Concurrently, the clearances between atoms are not empty; they are filled with the aols of space. It is precisely for this reason that the world is perceived as dense, rigid, stable, and real, rather than as a mirage composed of flying points and disembodied rigid fields.  
-Substance within the Earth is not the size of a fist or a finger, as science asserts. Substance within the Earth is vast — the entire Earth.
+Matter within the Earth is not the size of a fist or a finger, as science asserts. Matter within the Earth is vast — the entire Earth.
 
 **16. A Big Bang of a Point Is Fundamentally Impossible**
 
@@ -7915,7 +7915,7 @@ Within the Aol model, everything is simpler: passive matter possesses only a sol
 
 **The Great Trio of Aol Physics**
 
-If states exceedingly briefly, the essence of Aol Physics lies within the Great Trio:  
+If stated exceedingly briefly, the essence of Aol Physics lies within the Great Trio:  
 1.	In place of a mysterious "energy," the hypothesis yielded **the Mover for all processes — the vibrating and pressing aol space.** That is to say, moving matter that moves everything.  
 2.	The hypothesis indicated the solitary type of action within the physical world — **contact pressure.**  
 3.	The hypothesis explained motion for the first time and yielded **the fundamental law of physics: motion is possible exclusively under unbalanced, contact, continuous pressure.**
@@ -7948,7 +7948,7 @@ Absolutely everything else is a consequence of these three primary discoveries o
 
 The main tragedy of modern theoretical physics is that it has completely ceased to be physics. Since the turn of the 20th century, when the equations of Maxwell, Einstein, and Born by a willful decision declared mathematics primary to matter, science has turned into a factory of abstract illusions, driving physics into a profound dead end.
 
-If an ordinary person or a practical engineer demands a professor to explain exactly how a particular process works physically, the official school instantly hides behind a screen of formulas. You are eloquently told: "Here is a working equation, it predicts the result, and searching for a visual mechanical drive is a primitive backwardness and everyday logic.
+If an ordinary person or a practical engineer demands a professor to explain exactly how a particular process works physically, the official school instantly hides behind a screen of formulas. You are eloquently told: "Here is a working equation, it predicts the result, and searching for a visual mechanical drive is a primitive backwardness and everyday logic".
 
 But the engineering truth is unyielding: if a system performs work, it must have a tangible, contact-based, calculable drive.
 
@@ -7992,7 +7992,7 @@ It is physically impossible to bend or deform an empty space — there is absolu
 
 One can only bend conventional coordinate lines on paper, which is precisely what Einstein did, substituting real mechanics of bodies with geometric tricks in his equations. Theoretical physicists forced humanity to believe that a mathematical grid of graphs is capable of mechanically pushing tangible trillions of tons of matter. The Drive of all this absurdity is never specified.
 
-The only alternative solution to this paradox is the Master Law of Motion in CTM (Close-packing Theory of Matter): motion is possible only under forced external contact pressure.
+The only alternative solution to this paradox is the Master Law of Motion in QTA (Quantum Theory of Aolodynamics): motion is possible only under forced external contact pressure.
 
 Two bodies move closer together not because an invisible mystical tow truck has engaged between them, or because space has bent. They move closer because the aol space in which they are submerged physically pushes them from the outside, driving passive objects along the vector of prevailing contact pressure.
 
@@ -8099,11 +8099,11 @@ Furthermore, if the official bubble of the Universe were indeed physically expan
 However, a physical medium cannot border an absolute nothing without an instant drop in pressure and the destruction of its own edge. The birth of elastic properties from the geometric expansion of empty coordinates is pure magic.
 
 The aol mechanism completely destroys this paradox of multiplication.    
-No fabric of space stretches anywhere, swells, or flies into an external void. The Ocean of aols is infinite, stationary, initially close-packed, and immovable as the global matrix of the Universe, partitioned into cells of Mini-Universes.
+No fabric of space stretches anywhere, swells, or flies into an external void. The Ocean of aols is infinite, stationary, initially close-packed, and immovable as the global matrix of the Universe, partitioned into cells of Minor universes.
 
 What official science mistakes for the "expansion of space" and the action of mystical "dark energy" is actually the natural centrifugal drift of passive macro-objects (galaxies).
 
-Matter, stamped in the centers of Mini-Universes, is purely mechanically squeezed outward along the pressure gradient — from the zone of peak central pressure to the zones of peripheral minimum within the rhombic dodecahedron cell. It is not the canvas of space that expands; rather, passive bodies simply move through the medium under the action of the eternal aol conveyor.
+Matter, stamped in the centers of Minor universes, is purely mechanically squeezed outward along the pressure gradient — from the zone of peak central pressure to the zones of peripheral minimum within the rhombic dodecahedron cell. It is not the canvas of space that expands; rather, passive bodies simply move through the medium under the action of the eternal aol conveyor.
 
 ### 6. Spontaneous Motion and Resistance to Displacement (The Paradox of Inertia and Mass Without External Support)
 
@@ -8133,7 +8133,7 @@ Unfortunately, primitive macroscopic life experience deceives people: they see a
 
 This is precisely why it is psychologically difficult for a human to grasp the fundamental law of Nature: for any continuous motion, a continuous external pusher is required.
 
-In Aol Physics, this illusion completely dissipates — a thrown object does not move on its own; it is compressed and pushed forward every second by the Ocean of aols itself.
+In aol physics, this illusion completely dissipates — a thrown object does not move on its own; it is compressed and pushed forward every second by the Ocean of aols itself.
 
 The aol mechanism fully restores the determinism of short-range action and provides a clear understanding of the essence of mass and inertia.
 
@@ -8165,7 +8165,7 @@ From which pocket of the void is the matter pulled to construct an entire new Un
 
 Furthermore, this fantasy completely capitulates before the geometry of tightness: how will the new Universe that emerged at this given point fit into an already occupied space? How will it share room with the next Universe that instantly appears right here during the next "choice" of a neighboring particle? References to "other dimensions" are merely a mathematical trick, for countless numbers of such dimensions would have to emerge every single moment. Frankly, it is even embarrassing to discuss this scientific nonsense. It should be rejected instantly. In fact, it shouldn't have even arisen as a hypothesis, save for a joke.
 
-In Aol Physics, such madness is completely excluded. It is impossible. In the two slits, or during any other process, an aol does not and cannot have any "choice" of direction. The prime particle does not fly independently through a void — it merely transmits the impulse of contact collision to neighboring elements of the medium. A dense array of clamped aols purely mechanically forms an interference pattern behind the slits according to the laws of elastic waves. No mysticism, no hidden decisions, and no creation of Universes out of mathematical indices.
+In aol physics, such madness is completely excluded. It is impossible. In the two slits, or during any other process, an aol does not and cannot have any "choice" of direction. The prime particle does not fly independently through a void — it merely transmits the impulse of contact collision to neighboring elements of the medium. A dense array of clamped aols purely mechanically forms an interference pattern behind the slits according to the laws of elastic waves. No mysticism, no hidden decisions, and no creation of Universes out of mathematical indices.
 
 ### 8. Dimensions Beyond Three (Mathematical Optical Illusion and the Geometry of a Dead End)
 
@@ -8291,7 +8291,7 @@ The aol mechanism completely cleanses electrodynamics of these mathematical inca
 There are no electric charges in nature, and there never have been. All aols are absolutely identical.
 
 All electromagnetic effects are pure geometry and kinematics of the contact interaction of environmental elements.
-In the CTM concept, the fictional "plus" and "minus" are replaced by the different directions of rotation of the locally swirled aol medium.
+In the QTA concept, the fictional "plus" and "minus" are replaced by the different directions of rotation of the locally swirled aol medium.
 
 When regions with a coordinated direction of rotation (what science calls opposite charges) move closer, the aol flows in the contact zone move in the same direction. This eliminates head-on collisions, and the pressure between the bodies drops. As a result, the prevailing external pressure of the medium presses these bodies together.
 
@@ -8352,7 +8352,7 @@ The aol mechanism completely demystifies the concept of a field, translating it 
 
 There are no non-material, substanceless fields in nature, just as there is no wind without air. A field is always a local, ordered (structured) motion of prime matter itself — the stationary Ocean of aols, driven by the general pressure of the medium.
 
-Furthermore, a material macro-object (for example, a permanent magnet) is by no means the source or creator of this motion — it lacks its own little motor. The macro-object acts exclusively as a mechanical converter. Imagine an disconnected fan placed in a powerful flow of an elastic fluid. The fan does not create the fluid; rather, by its geometry and the shape of its blades, it vortexes, shields, or redirects the pre-existing pressure.
+Furthermore, a material macro-object (for example, a permanent magnet) is by no means the source or creator of this motion — it lacks its own little motor. The macro-object acts exclusively as a mechanical converter. Imagine a disconnected fan placed in a powerful flow of an elastic fluid. The fan does not create the fluid; rather, by its geometry and the shape of its blades, it vortexes, shields, or redirects the pre-existing pressure.
 
 In the exact same way, a magnet, through the specific structure of its atoms, redistributes the permanent vibrational pressure of the Universe in which it is submerged. It transforms the chaotic collisions of environment aols into strictly directed, local flows of mechanical impulses.
 
@@ -8413,7 +8413,7 @@ No atoms and no fields possess even a gram of their own mystical activity. The m
 
 Imagine a heavy assembly workbench that stubbornly and continuously vibrates in an empty, locked workshop. If you cannot see the floor and walls, you might lose your mind and attribute an "innate wave-particle duality of oscillations" to the workbench. But if you expand your view, it turns out that behind the workshop wall, a colossal hydraulic forging press is operating, transmitting micro-seismic impacts throughout the entire building via the elastic concrete foundation.
 
-An atom in CTM is exactly such a workbench. Its vibration at a frequency of (10<sup>13</sup>) Hz even at absolute zero is not its personal credit; it is a direct consequence and a precise mechanical indicator of the fact that it is tightly pressed into the super-dense, permanently vibrating Ocean of aols.
+An atom in QTA is exactly such a workbench. Its vibration at a frequency of (10<sup>13</sup>) Hz even at absolute zero is not its personal credit; it is a direct consequence and a precise mechanical indicator of the fact that it is tightly pressed into the super-dense, permanently vibrating Ocean of aols.
 
 The eternal and only material Drive of the Universe is the aol space itself, which, due to the chaotic packing of rigid spheres, finds itself in a state of constant elastic compression and self-oscillations, continuously shaking all atomic LEGO-structures submerged within it.
 
@@ -8429,7 +8429,7 @@ It is impossible to alter the spatial coordinates of a material body without exe
 
 The aol mechanism completely destroys this myth of quantum teleportation.
 
-No spatial teleportation of particles inside the atom exists, because there are no electrons flying in orbits in nature to begin with. An atom according to CTM is a rigid, static, tightly compressed LEGO-structure assembled from lunols interlocked by their dimples and intermediate spherical environment aols. In CTM, there is no need to introduce the necessity of electron leaps. Everything operates perfectly without leaps and without electrons.
+No spatial teleportation of particles inside the atom exists, because there are no electrons flying in orbits in nature to begin with. An atom according to QTA is a rigid, static, tightly compressed LEGO-structure assembled from lunols interlocked by their dimples and intermediate spherical environment aols. In QTA, there is no need to introduce the necessity of electron leaps. Everything operates perfectly without leaps and without electrons.
 
 ### 18. Virtual Particles
 
@@ -8460,7 +8460,7 @@ If an object has no mass, no fixed volume, and no physical body — its mechanic
 The aol mechanism completely destroys this phantom camouflage.
 No virtual ghost particles exist in nature, and they never have. Physicists invented them only because they refused to admit the existence of a real, dense, continuous material medium of space, yet they somehow have to explain real action.
 
-In CTM, the transmission of absolutely all forces and interactions is a pure aol-dynamic process within the aol space. When two atoms move closer or repel each other, they do not fling invisible virtual quantum "dwarfs" at each other. They either transmit the action through direct contact collision or through the contact pressure of the medium's aols.
+In QTA, the transmission of absolutely all forces and interactions is a pure aol-dynamic process within the aol space. When two atoms move closer or repel each other, they do not fling invisible virtual quantum "dwarfs" at each other. They either transmit the action through direct contact collision or through the contact pressure of the medium's aols.
 
 
 ### 19. Constructive and Kinematic Impossibility of the Big Bang (The Collapse of the Inflationary Model)
@@ -8508,9 +8508,9 @@ Official cosmology invites us to believe in an absurd picture: first, a certain 
 Today, the scattering of billions of tangible galaxies is allegedly regulated by "dark energy" — that is, by an ordinary constant number inputted by mathematicians to rescue collapsing calculations.
 
 Such a Universe has no real power drive.    
-In Aol Physics, this dead end is resolved once and for all. Space does not need initial explosions and mythical "motors made of numbers," because the super-dense, vibrating aol space itself, with the colossal gradient pressure of Mini-Universes, is the eternal, continuous, contact-based Master Drive of the entire cosmos.
+In aol physics, this dead end is resolved once and for all. Space does not need initial explosions and mythical "motors made of numbers," because the super-dense, vibrating aol space itself, with the colossal gradient pressure of Minor universes, is the eternal, continuous, contact-based Master Drive of the entire cosmos.
 
-In Aol Physics, this piled-up nonsense of the Big Bang is not even considered.
+In aol physics, this piled-up nonsense of the Big Bang is not even considered.
 
 The Universe is eternal, infinite, and initially densely packed with a real, super-dense prime medium.
 
@@ -8518,7 +8518,7 @@ No starting points, faster-than-light inflations, or heating of the void ever ex
 
 The Universe faces no heat death or collapse-expansion back into a point.
 
-The Universe has always been as it is and will remain so forever. Within it, only atoms and objects (planets and stars) change, living a long life of billions of years from their stamping in the centers of Mini-Universes to their decay on the peripheries and conversion back into initial aols. And this cycle of matter transformation is eternal.
+The Universe has always been as it is and will remain so forever. Within it, only atoms and objects (planets and stars) change, living a long life of billions of years from their stamping in the centers of Minor universes to their decay on the peripheries and conversion back into initial aols. And this cycle of matter transformation is eternal.
 
 ### Conclusion. The Master Engineering Defect of Official Physics: A Universe Without a Drive
 
