@@ -94,7 +94,7 @@ If not — you are right. There are several fundamental problems here.
 
 **Second.** What exploded, and why? The cause of the explosion is unknown — and fundamentally cannot be named. There is nothing to explode in zero space, and no mechanism of explosion.
 
-**Third.** In an extremely short time — physicists call it ten to the minus thirty-fifth of a second, a number so small it is impossible to imagine — fragments of the point ended up billions of light-years away from the center. The speed of light was exceeded by an incomparably large factor. Yet this is exactly what physicists forbid — nothing can move faster than light.
+**Third.** In an extremely short time — physicists call it 10⁻³⁵ of a second, a number so small it is impossible to imagine — fragments of the point ended up billions of light-years away from the center. The speed of light was exceeded by an incomparably large factor. Yet this is exactly what physicists forbid — nothing can move faster than light.
 
 **Fourth.** From a homogeneous point, particles of different nature cannot arise — electrons, quarks, gluons, mesons. You cannot get a tomato from a potato no matter how you cut it. From a homogeneous point, only homogeneous fragments can emerge.
 
@@ -110,7 +110,7 @@ Both arguments are explained. The point is not needed.
 
 Nature does not think. It does not invent complex solutions. **It does the only thing it is capable of — it shakes its primitive primary particles under pressure.** And from this simplest action, after billions of years of self-organization, the entire diversity of the world emerges.
 
-A DVD disc stores films, music, and text using a single element — an indentation burned by a laser. Zero or one. Nothing more. From this primitive binary — any complexity
+A DVD disc stores films, music, and text using a single element — an indentation burned by a laser. Zero or one. Nothing more. From this primitive binary — any complexity.
 
 An aol is the “indentation” of nature. One element. From it — everything.
 
