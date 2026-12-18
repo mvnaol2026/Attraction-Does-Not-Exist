@@ -17,17 +17,17 @@ Inside our Milky Way galaxy or inside the Solar System, this expansion is imperc
 
 **The Invisible Ocean of Dark Energy** 
 
-To explain this cosmic triumph of anti-gravitation, scientists were forced to supplement the standard cosmological model (which received the designation LambdaCDM). Einstein’s equations of General Relativity witnessed the return of the cosmological constant (Lambda), which now personifies the enigmatic dark energy.
+To explain this cosmic triumph of anti-gravitation, scientists were forced to supplement the standard cosmological model (which received the designation ΛCDM). Einstein’s equations of General Relativity witnessed the return of the cosmological constant (Λ), which now personifies the enigmatic dark energy.
 
 The primary peculiarity of dark energy lies within its density. When an ordinary gas or substance expands, its density drops. Conversely, the density of dark energy remains strictly constant. Every single new cubic centimeter of space born in the process of the Universe's expansion already contains precisely the same quantity of dark energy as it did billions of years ago. 
 
 It possesses negative pressure, literally pushing the cosmos apart from within. Strange actions have been ascribed to dark energy, while completely failing to explain its structure and mechanism of action — with what and how does it stretch spacetime, and how is it born inside new volumes of space? Everything appears utterly absurd.
 
-**The Crisis of Official Cosmology: The Three Epicycles of the (LambdaCDM) Model**
+**The Crisis of Official Cosmology: The Three Epicycles of the (ΛCDM) Model**
 
 Confronted by the fact that the Universe behaves contrary to calculations, academic physics trod the path of ancient astronomers. When Ptolemy’s geocentric system ceased to coincide with reality, the scientists of the old world did not alter the core concept of the Earth residing at the center of the world. Instead, they began to invent "epicycles" — artificial mathematical superstructures justifying the errors of the theory.
 
-In the 21st century, official science executed exactly the same, introducing two hypothetical, invisible entities into the equations: dark matter and dark energy. Thus emerged the standard cosmological model, (Lambda-Cold Dark Matter), the composition of which today appears frighteningly alien to human common sense:
+In the 21st century, official science executed exactly the same, introducing two hypothetical, invisible entities into the equations: dark matter and dark energy. Thus emerged the standard cosmological model, (Λ-Cold Dark Matter), the composition of which today appears frighteningly alien to human common sense:
 
 **•	68.3% — Dark Energy.** The invisible engine of accelerated recession.  
 **•	26.8% — Dark Matter.** The invisible mass holding galaxies back from disintegrating.  
@@ -45,7 +45,7 @@ To grasp the scale of this blunder, visualize a number with a one followed by 12
 
 **Epicycle Two: The Hubble Tension**
 
-The second blow to the (LambdaCDM) model was dealt by the Hubble tension. Different methods of measuring the velocity of cosmic expansion (the Hubble constant) yield stubbornly discrepant results. Calculations based upon the "echo" of the Big Bang (the cosmic microwave background) demonstrate one velocity, whereas direct observations of modern supernovae reveal an entirely different, noticeably higher velocity.
+The second blow to the (ΛCDM) model was dealt by the Hubble tension. Different methods of measuring the velocity of cosmic expansion (the Hubble constant) yield stubbornly discrepant results. Calculations based upon the "echo" of the Big Bang (the cosmic microwave background) demonstrate one velocity, whereas direct observations of modern supernovae reveal an entirely different, noticeably higher velocity.
 
 Official science has ground to a halt in bewilderment. An error in measurements is excluded — the instruments are far too precise. Physicists are trying feverishly to "tweak" parameters and introduce new assumptions, yet this merely entangles the model further, proving that the basic foundation of the theory is fundamentally wrong.
 
@@ -70,7 +70,7 @@ Cosmological structures formed in the central regions are inevitably forced out 
 
 The moment a cosmological structure commences its motion, the second, supporting factor activates — the effect of aol wedges. Advancing forward, the galactic system literally crashes into the aol space. The medium flows around it and, under the impact of its own colossal pressure, rushes into the zone residing behind the moving bodies. Powerful aol "wedges" are formed, which push the cosmic bodies from behind.
 
-Here, a key dependency enters into force: the higher the velocity of motion, the greater the quantity of aol wedges that manage to close behind the object per unit of time. Correspondingly, the trailing force of pressure concurrently increments. The velocity commences to grow — not merely due to the primary impulse from the center, but concurrently by virtue of the increasing efficiency of the aol-dynamic pushing. Accelerated motion is invariably the consequence of an incrementing force. Specifically — an incrementing force, not a constant one.
+Here, a key dependency enters into force: the higher the velocity of motion, the greater the quantity of aol wedges that manage to close behind the object per unit of time. Correspondingly, the trailing force of pressure concurrently increments. The velocity commences to grow — not merely due to the primary impulse from the center, but concurrently by virtue of the increasing efficiency of the aolodynamic pushing. Accelerated motion is invariably the consequence of an incrementing force. Specifically — an incrementing force, not a constant one.
 
 **This mechanism easily resolves the problem of the Hubble tension.**  
 The velocity of the recession of cosmological structures fundamentally cannot be an immutable constant. It is non-linear, given that it strictly depends upon the coordinates of the object inside the Small Universe and upon its current velocity.
