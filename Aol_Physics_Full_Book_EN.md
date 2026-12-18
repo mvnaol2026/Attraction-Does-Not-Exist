@@ -5685,9 +5685,9 @@ Here are the main facts concerning this invisible force:
 
 What could it be in the opinion of physicists?  
 •	**A Property of Space:**  
-Einstein termed this the "cosmological constant" — the void itself possesses energy.
+Einstein termed this the "cosmological constant" — the void itself possesses energy.    
 •	**A New Field:**  
-A hypothetical dynamic field ("quintessence") that permeates the cosmos and alters over time.
+A hypothetical dynamic field ("quintessence") that permeates the cosmos and alters over time.    
 •	**Einstein's Error:**  
 It is possible that our theory of gravitation simply fails to operate across immense distances.
 
@@ -5799,7 +5799,6 @@ And the principal Mover — or, if one digs deeply down to the ultimate cause of
 It is more accurate to speak not of energy, but of movers. After all, it is within motion that the entire essence of the Universe's life resides — the entire essence of the processes transpiring within it. And for something to move, what is required is not some characteristic such as "energy," but a real mover of matter.
 
 **The Aol model has for the first time pointed out the source and cause of all motions.** Everything is driven not by a mysterious energy, but by movers — that is, by moving matter. The primary source of motion—the principal Primary Mover of the Universe — is the vibrating and pressing aol space.
-
 
 
 
