@@ -71,7 +71,7 @@ According to molecular-kinetic theory (MKT), gases are not a continuous medium. 
 
 •	Molecules flying sideways strike the lateral walls of the chamber. Given that the chamber is cylindrical, these radial impacts mirror-compensate for one another.  
 •	Molecules flying forward strike the front blind wall (the injector head/dome) of the combustion chamber with force, exerting colossal pressure upon it (up to 250 atmospheres). This forward-directed pressure of the molecules is precisely what pushes the rocket.  
-•	Molecules flying backward rush toward the throat of the nozzle (into the "hole"), where a opposing wall of the combustion chamber is absent. Pressure in this sector of space is nonexistent.  
+•	Molecules flying backward rush toward the throat of the nozzle (into the "hole"), where an opposing wall of the combustion chamber is absent. Pressure in this sector of space is nonexistent.  
 An uncompensated difference of forces arises: from the front, a monstrous hurricane of molecules presses upon the metal, whereas from behind there is zero — there is a "hole". This pressure differential is precisely what moves the rocket.
 
 **3. The Role of the Combustion Chamber and the Escaping Jet**
