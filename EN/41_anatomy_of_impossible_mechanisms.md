@@ -4,7 +4,7 @@
 
 The main tragedy of modern theoretical physics is that it has completely ceased to be physics. Since the turn of the 20th century, when the equations of Maxwell, Einstein, and Born by a willful decision declared mathematics primary to matter, science has turned into a factory of abstract illusions, driving physics into a profound dead end.
 
-If an ordinary person or a practical engineer demands a professor to explain exactly how a particular process works physically, the official school instantly hides behind a screen of formulas. You are eloquently told: "Here is a working equation, it predicts the result, and searching for a visual mechanical drive is a primitive backwardness and everyday logic.
+If an ordinary person or a practical engineer demands a professor to explain exactly how a particular process works physically, the official school instantly hides behind a screen of formulas. You are eloquently told: "Here is a working equation, it predicts the result, and searching for a visual mechanical drive is a primitive backwardness and everyday logic".
 
 But the engineering truth is unyielding: if a system performs work, it must have a tangible, contact-based, calculable drive.
 
@@ -48,7 +48,7 @@ It is physically impossible to bend or deform an empty space — there is absolu
 
 One can only bend conventional coordinate lines on paper, which is precisely what Einstein did, substituting real mechanics of bodies with geometric tricks in his equations. Theoretical physicists forced humanity to believe that a mathematical grid of graphs is capable of mechanically pushing tangible trillions of tons of matter. The Drive of all this absurdity is never specified.
 
-The only alternative solution to this paradox is the Master Law of Motion in CTM (Close-packing Theory of Matter): motion is possible only under forced external contact pressure.
+The only alternative solution to this paradox is the Master Law of Motion in QTA (Quantum Theory of Aolodynamics): motion is possible only under forced external contact pressure.
 
 Two bodies move closer together not because an invisible mystical tow truck has engaged between them, or because space has bent. They move closer because the aol space in which they are submerged physically pushes them from the outside, driving passive objects along the vector of prevailing contact pressure.
 
@@ -347,7 +347,7 @@ The aol mechanism completely cleanses electrodynamics of these mathematical inca
 There are no electric charges in nature, and there never have been. All aols are absolutely identical.
 
 All electromagnetic effects are pure geometry and kinematics of the contact interaction of environmental elements.
-In the CTM concept, the fictional "plus" and "minus" are replaced by the different directions of rotation of the locally swirled aol medium.
+In the QTA concept, the fictional "plus" and "minus" are replaced by the different directions of rotation of the locally swirled aol medium.
 
 When regions with a coordinated direction of rotation (what science calls opposite charges) move closer, the aol flows in the contact zone move in the same direction. This eliminates head-on collisions, and the pressure between the bodies drops. As a result, the prevailing external pressure of the medium presses these bodies together.
 
@@ -408,7 +408,7 @@ The aol mechanism completely demystifies the concept of a field, translating it 
 
 There are no non-material, substanceless fields in nature, just as there is no wind without air. A field is always a local, ordered (structured) motion of prime matter itself — the stationary Ocean of aols, driven by the general pressure of the medium.
 
-Furthermore, a material macro-object (for example, a permanent magnet) is by no means the source or creator of this motion — it lacks its own little motor. The macro-object acts exclusively as a mechanical converter. Imagine an disconnected fan placed in a powerful flow of an elastic fluid. The fan does not create the fluid; rather, by its geometry and the shape of its blades, it vortexes, shields, or redirects the pre-existing pressure.
+Furthermore, a material macro-object (for example, a permanent magnet) is by no means the source or creator of this motion — it lacks its own little motor. The macro-object acts exclusively as a mechanical converter. Imagine a disconnected fan placed in a powerful flow of an elastic fluid. The fan does not create the fluid; rather, by its geometry and the shape of its blades, it vortexes, shields, or redirects the pre-existing pressure.
 
 In the exact same way, a magnet, through the specific structure of its atoms, redistributes the permanent vibrational pressure of the Universe in which it is submerged. It transforms the chaotic collisions of environment aols into strictly directed, local flows of mechanical impulses.
 
@@ -469,7 +469,7 @@ No atoms and no fields possess even a gram of their own mystical activity. The m
 
 Imagine a heavy assembly workbench that stubbornly and continuously vibrates in an empty, locked workshop. If you cannot see the floor and walls, you might lose your mind and attribute an "innate wave-particle duality of oscillations" to the workbench. But if you expand your view, it turns out that behind the workshop wall, a colossal hydraulic forging press is operating, transmitting micro-seismic impacts throughout the entire building via the elastic concrete foundation.
 
-An atom in CTM is exactly such a workbench. Its vibration at a frequency of (10<sup>13</sup>) Hz even at absolute zero is not its personal credit; it is a direct consequence and a precise mechanical indicator of the fact that it is tightly pressed into the super-dense, permanently vibrating Ocean of aols.
+An atom in QTA is exactly such a workbench. Its vibration at a frequency of (10<sup>13</sup>) Hz even at absolute zero is not its personal credit; it is a direct consequence and a precise mechanical indicator of the fact that it is tightly pressed into the super-dense, permanently vibrating Ocean of aols.
 
 The eternal and only material Drive of the Universe is the aol space itself, which, due to the chaotic packing of rigid spheres, finds itself in a state of constant elastic compression and self-oscillations, continuously shaking all atomic LEGO-structures submerged within it.
 
@@ -485,7 +485,7 @@ It is impossible to alter the spatial coordinates of a material body without exe
 
 The aol mechanism completely destroys this myth of quantum teleportation.
 
-No spatial teleportation of particles inside the atom exists, because there are no electrons flying in orbits in nature to begin with. An atom according to CTM is a rigid, static, tightly compressed LEGO-structure assembled from lunols interlocked by their dimples and intermediate spherical environment aols. In CTM, there is no need to introduce the necessity of electron leaps. Everything operates perfectly without leaps and without electrons.
+No spatial teleportation of particles inside the atom exists, because there are no electrons flying in orbits in nature to begin with. An atom according to QTA is a rigid, static, tightly compressed LEGO-structure assembled from lunols interlocked by their dimples and intermediate spherical environment aols. In QTA, there is no need to introduce the necessity of electron leaps. Everything operates perfectly without leaps and without electrons.
 
 ### 18. Virtual Particles
 
@@ -516,7 +516,7 @@ If an object has no mass, no fixed volume, and no physical body — its mechanic
 The aol mechanism completely destroys this phantom camouflage.
 No virtual ghost particles exist in nature, and they never have. Physicists invented them only because they refused to admit the existence of a real, dense, continuous material medium of space, yet they somehow have to explain real action.
 
-In CTM, the transmission of absolutely all forces and interactions is a pure aol-dynamic process within the aol space. When two atoms move closer or repel each other, they do not fling invisible virtual quantum "dwarfs" at each other. They either transmit the action through direct contact collision or through the contact pressure of the medium's aols.
+In QTA, the transmission of absolutely all forces and interactions is a pure aol-dynamic process within the aol space. When two atoms move closer or repel each other, they do not fling invisible virtual quantum "dwarfs" at each other. They either transmit the action through direct contact collision or through the contact pressure of the medium's aols.
 
 
 ### 19. Constructive and Kinematic Impossibility of the Big Bang (The Collapse of the Inflationary Model)
