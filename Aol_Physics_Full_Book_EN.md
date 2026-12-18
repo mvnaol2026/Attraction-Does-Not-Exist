@@ -9047,21 +9047,47 @@ And what was the reaction of the laymen? Absolute mass hypnosis. Einstein's name
 
 **And here are our times – the XX and XXI centuries.**
 
-Physicists exploded a point and spawned the Universe out of it. This requires a remarkable mind. Only the smartest people — physicists — are capable of this. Just as the smartest minds of the XVIII and XIX centuries invented action-at-a-distance or caloric. An ordinary person cannot pull this off.
+Physicists exploded a point and spawned the Universe out of it. This requires a remarkable mind. Only the smartest people — physicists — are capable of this. Just as the smartest minds of the 18th and 19th centuries invented action-at-a-distance or caloric. An ordinary person cannot pull this off.
 
-And both physicists and laymen believed in this absurdity — the explosion of a point. Laymen always believe their contemporary physicists. Today, this blind trust has reached its peak and turned into a true quasi-religious cult. Science has taken the place of the church. The white lab coat replaced the cassock, Schrödinger's equations became the new dogmas, and the title of academician became the equivalent of holy orders.  
+And both physicists and laymen believed in this absurdity — the explosion of a point. Laymen always believe their contemporary physicists. Today, this blind trust has reached its peak and turned into a true quasi-religious cult. Science has taken the place of the church. The white lab coat replaced the cassock, Schrödinger's equations became the new dogmas, and the title of academician became the equivalent of holy orders.
 
-The layman no longer demands mechanical logic. He is told from the TV screen: *"Space bends, and the electron teleports,"* and he obediently nods, awed by the "mystery of the quantum world," which his earthbound brain is supposedly just incapable of comprehending.
+The layman no longer demands mechanical logic. He is told from the TV screen: "Space bends, and the electron teleports," and he obediently nods, awed by the "mystery of the quantum world," which his earthbound brain is supposedly just incapable of comprehending.
 
 True, physicists are wrong almost 100% of the time, but laymen do not live long enough to find out: they die earlier, full of reverent respect for the "achievements" of their smart contemporary physicists.
 
-What else did our clever physicists build?
+**What else did our clever physicists build?**    
+They still have not understood what energy is, what moves bodies, and what drives processes. They rejected "vis viva" and caloric, but could come up with nothing to replace them. They simply said that all energy (without understanding what it actually is) resides inside atoms. That this energy is inexhaustible, even though it is never replenished.
 
-They still have not understood what energy is, what moves bodies, and what drives processes. They rejected "vis viva" and caloric, but could come up with nothing to replace them. They simply said that all energy (without understanding what it actually is) resides inside atoms. That this energy is inexhaustible, even though it is never replenished. 
-
-And this error is far more dangerous than the naive "vis viva." "Vis viva," after all, was an attempt to detect some kind of material substance that, in the physicists' view, moved objects. That was logical. That premise was correct. What was needed was to understand what "vis viva" actually represents. It was necessary to look for it not inside bodies, but *outside* of them.
+And this error is far more dangerous than the naive "vis viva." "Vis viva," after all, was an attempt to detect some kind of material substance that, in the physicists' view, moved objects. That was logical. That premise was correct. What was needed was to understand what "vis viva" actually represents. It was necessary to look for it not inside bodies, but outside of them.
 
 Our physicists kept attraction as the primary baseline interaction. And to explain it, they fantasized the ability of particles to emit other particles. This is a monstrous mistake.
+
+That is, electrons "can" emit photons, phonons, gravitons, and other particles. Quarks "can" emit gluons, bosons, mesons. This process is completely unknown to physicists, and they cannot explain it. And once again, they cannot explain it for a simple reason — it cannot be explained. It is impossible to explain the mechanics of a process in which an object hurls a particle forward from itself, yet for some reason another object is pulled backward by this.
+
+**So, how should we regard modern physicists?**    
+I respect their intellect; I marvel at their ability to fantasize the incredible — to fantasize things beyond common sense, with no reliance on logic. Yet there are no achievements. Physicists have failed to explain a single phenomenon.
+
+I mentioned that they can explain the action of levers. Well, yes, they can explain the distribution of forces on the arms of a lever. Yet what exactly they are turning with those levers is already inexplicable. To turn something with levers requires something heavy — that is what levers are for — yet physicists do not know what "heaviness" actually is. What they are overcoming with their levers remains unknown. So, in truth, physicists have explained nothing so far. Nothing at all. Should we stand in awe of them?
+
+Or should we understand that time will pass and, just as with all previous physicists, their "achievements" will be recognized as erroneous?    
+That is precisely what must be understood. Because when they speak of fictitious forces capable of moving bodies — that is a disaster. When they say that a particle emits a particle — that is a disaster. When they say that a particle is simultaneously a wave — that is a disaster.
+
+When they say that bodies attract one another — that is a disaster.    
+When space and time "bend" — that is a disaster.    
+When they say that the laws of the microcosm and macrocosm are different — that is a catastrophic disaster.    
+Nature is unified. If formulas break down when transitioning from an apple to an electron, it means the formulas themselves are broken, not the structure of the Universe.    
+And there are plenty of such "disasters."
+
+Yet modern physicists are smart. No doubt about it. Just as Aristotle was smart. Or Newton. Or Einstein. Yet intellect is no guarantee against error. And errors have been committed. In vast numbers.
+
+**I express my boundless respect for experimental physicists.** Experiments accumulate a database of knowledge. Even if not everything is explained correctly (very little is explained correctly), they accumulate experience and a foundation of knowledge that drives technology forward. Engineers and experimentalists advance progress despite the fantasies of theorists, simply by feeling out the working algorithms of the medium through trial and error.
+
+The essence of physics is explaining the motion of matter. Because the world is moving matter. Because all processes are the motion of matter. Therefore, we must search for what moves matter and how.
+
+My hypothesis has provided the master law of physics — the law of motion. The aol model names the Mover of all processes (in other words, the inexhaustible source of hitherto mysterious "energy" has been found), and names the fundamental and sole action in nature — contact pressure.
+
+And the hypothesis has also accomplished a great deed — it has reunited the physical world into a single whole, abolishing separate laws for the microcosm and the macrocosm. Matter lives by common laws regardless of scale.
+
 
 
 
