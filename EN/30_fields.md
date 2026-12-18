@@ -43,7 +43,7 @@ An even greater logical nightmare commences when academic science attempts to re
 Quantum fields existed even before the Big Bang in a state of the so-called "false vacuum". Space did not yet exist, substance was absent, meters and seconds did not signify anything, yet an abstract inflaton field was already hanging somewhere. Then, a mathematical glitch (a quantum fluctuation) occurred within this primordial code, which spun the flywheel of the Big Bang, birthing the physical world. Fields here are the non-material parents of the material Universe.
 
 **•	Version B (The Fracture of the Super-field):**  
-Fields turned on simultaneously with spacetime during the so-called Planck epoch **(10<sup>-43</sup> seconds)**. Into an infinitely small point of singularity that possesses zero volume, science managed to "cram" the so-called Super-unification — a single, Solitary, Unified Super-field.  
+Fields turned on simultaneously with spacetime during the so-called Planck epoch **(10⁻⁴³ seconds)**. Into an infinitely small point of singularity that possesses zero volume, science managed to "cram" the so-called Super-unification — a single, Solitary, Unified Super-field.  
 As the void born from that point expanded and cooled, this Super-field began to "crack" and delaminate, resembling a cooling frost pattern on winter glass. First, gravitation split off, followed by the strong nuclear field, and at the very end, the Higgs field activated, which began to mechanically brake the flying quanta, thereby endowing them with mass.
 
 **A Trap for the Academicians**
@@ -110,7 +110,7 @@ When the Earth orbits the Sun, it flies not because it is pulled by a material f
 **•	The Paradox of Time Curvature:**  
 Time is irrevocably woven into this four-dimensional curved mattress. GR asserts that gravity (heavy mass) curves not only lengths but concurrently slows the very passage of time. A logical question arises: what is the mechanical tool of this curvature?
 
-What is the mechanical tool of this curvature? Time is a measure of the duration of processes; it is not a substance. Space in official physics is geometry, an extension in which there is no matter (since fields consist of nothing). It turns out that a heavy body (the Sun), by its very presence, curves geometric emptiness and mathematical duration.
+Time is a measure of the duration of processes; it is not a substance. Space in official physics is geometry, an extension in which there is no matter (since fields consist of nothing). It turns out that a heavy body (the Sun), by its very presence, curves geometric emptiness and mathematical duration.
 
 Official science cannot demonstrate a single gear, a single thread, or a single vector of real pressure that could physically bend the coordinate of time. We are slipped a beautiful mathematical metaphor of the "warping of a fabric," while it is concealed from us that this fabric does not possess a single material fiber. If space is nothingness, then it possesses no internal rigidity. And if it lacks rigidity, it is fundamentally impossible to "bend" or "straighten" it — for bending requires the resistance of a medium. Einstein forced the world to believe in the elasticity of a void.
 
