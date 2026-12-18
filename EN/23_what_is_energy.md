@@ -192,9 +192,9 @@ Here are the main facts concerning this invisible force:
 
 What could it be in the opinion of physicists?  
 •	**A Property of Space:**  
-Einstein termed this the "cosmological constant" — the void itself possesses energy.
+Einstein termed this the "cosmological constant" — the void itself possesses energy.    
 •	**A New Field:**  
-A hypothetical dynamic field ("quintessence") that permeates the cosmos and alters over time.
+A hypothetical dynamic field ("quintessence") that permeates the cosmos and alters over time.    
 •	**Einstein's Error:**  
 It is possible that our theory of gravitation simply fails to operate across immense distances.
 
