@@ -147,7 +147,7 @@ All these fantasies represent attempts to salvage an incorrect picture of the wo
 
 An empty, rigid atom cannot exist. Electrons flying within a void cannot resist pressure while possessing zero support. It is fundamentally impossible to brace oneself against a void.  
 The atom, in reality, is structured otherwise. It is rigid. It is not empty. It does not consist of an almost absolute void. Concurrently, the clearances between atoms are not empty; they are filled with the aols of space. It is precisely for this reason that the world is perceived as dense, rigid, stable, and real, rather than as a mirage composed of flying points and disembodied rigid fields.  
-Substance within the Earth is not the size of a fist or a finger, as science asserts. Substance within the Earth is vast — the entire Earth.
+Matter within the Earth is not the size of a fist or a finger, as science asserts. Matter within the Earth is vast — the entire Earth.
 
 **16. A Big Bang of a Point Is Fundamentally Impossible**
 
@@ -161,7 +161,7 @@ Within the Aol model, everything is simpler: passive matter possesses only a sol
 
 **The Great Trio of Aol Physics**
 
-If states exceedingly briefly, the essence of Aol physics lies within the Great Trio:  
+If stated exceedingly briefly, the essence of Aol physics lies within the Great Trio:  
 1.	In place of a mysterious "energy," the hypothesis yielded **the Mover for all processes — the vibrating and pressing aol space.** That is to say, moving matter that moves everything.  
 2.	The hypothesis indicated the solitary type of action within the physical world — **contact pressure.**  
 3.	The hypothesis explained motion for the first time and yielded **the fundamental law of physics: motion is possible exclusively under unbalanced, contact, continuous pressure.**
