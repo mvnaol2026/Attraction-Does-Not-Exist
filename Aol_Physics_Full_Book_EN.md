@@ -5512,8 +5512,8 @@ In 1807, Thomas Young first proposed replacing the Latin term vis viva with the 
 **•	The Fatal Methodological Error:**  
 It was precisely during this period that physicists began to commit a gross conceptual fraud. Instead of comprehending energy as a numerical measure of the intensity of matter's mechanical motion, they began to reify it. From being a characteristic of motion, it was transformed into an independent "invisible fluid" that allegedly could flow from one form into another (from chemical to thermal, from thermal to electrical).
 
-**The 20th Century: Einstein and the Absolute Triumph of Energy Mysticism. The Idealization of Matter via E = mc<sup>2</sup>**  
-With the advent of the formula **E = mc<sup>2</sup>**, official science completely broke away from its material foundation. The formula was interpreted as the "conversion of matter into energy" and vice versa — energy into matter. Energy was declared to be the primary substance from which "substance can be born".
+**The 20th Century: Einstein and the Absolute Triumph of Energy Mysticism. The Idealization of Matter via E = mc²**  
+With the advent of the formula **E = mc²**, official science completely broke away from its material foundation. The formula was interpreted as the "conversion of matter into energy" and vice versa — energy into matter. Energy was declared to be the primary substance from which "substance can be born".
 
 Physicists began to assert that mass (that is, real, tangible substance, a piece of matter) could dissolve without a trace, vanish, and turn into "pure energy". But if, as Feynman admitted, energy is merely an abstract number, a mathematical measure of motion, an absurdity arises. We are being told that a solid substance can transform into a non-material digit.
 
@@ -5525,7 +5525,7 @@ To comprehend the scale of the mystification that official science has construct
 
 If we were to mentally freeze time and take an instantaneous snapshot of the Universe, we would behold a grand, yet dead and frozen tableau. We would see Matter — the bedrock of everything in existence: the colossal spheres of stars, the solid rocks of planets, oceans of water, forests and fields, structures, and frozen living beings. Matter is the body of the Universe, its building material, its static framework. Yet, in this frozen flash of time, there is no life, no events, no history. Nothing transpires within it.
 
-For the world to come alive, this matter requires Motion: a alteration of position in space, collision, compression, expansion, decay, and synthesis. Motion is the flesh of absolutely any process; a process is matter in motion. And as the primary, alternative-free condition for this motion to exist, official science has proclaimed Energy. Humans perceive this as an unalterable truth.
+For the world to come alive, this matter requires Motion: an alteration of position in space, collision, compression, expansion, decay, and synthesis. Motion is the flesh of absolutely any process; a process is matter in motion. And as the primary, alternative-free condition for this motion to exist, official science has proclaimed Energy. Humans perceive this as an unalterable truth.
 
 In the modern scientific worldview, energy is the grand architect and engine of all that exists. Without it, the Universe would not merely plunge into darkness — it would transform into an eternal, stagnant monument. The dogma of science dictates that without energy, absolutely nothing is possible. If matter answers the question "what exists?", then energy answers the question "why does it move and change?". Energy is the foundation of everything that transpires.
 
@@ -5736,7 +5736,7 @@ What should be done with energy? It must be retained exclusively as a mathematic
 
 Yet now, the cause behind all motions has become understandable. And when a flying stone destroys something, you will already comprehend that it is not the stone that strikes the obstacle — the stone is intrinsically neutral; it is passive and differs in absolutely no way from a motionless stone. Absolutely in no way. It is not the "kinetic energy stored by the stone" that strikes. That energy is merely an entry in a notebook.
 
-It is not the stone that strikes, but the aol wedges forced by the aol space behind the stone. It is the aol space that strikes — the sole operating Primary Mover of everything in the Univers.
+It is not the stone that strikes, but the aol wedges forced by the aol space behind the stone. It is the aol space that strikes — the sole operating Primary Mover of everything in the Universe.
 
 And when you read in textbooks about atoms trembling with a monstrous frequency, even at absolute zero —  the so-called quantum zero-point oscillations allegedly occurring due to Heisenberg’s uncertainty principle — you will know that the cause is exceedingly simple: it is the aol space that shakes the atoms. Thus, the principle is very certain: "motion births motion." 
 
