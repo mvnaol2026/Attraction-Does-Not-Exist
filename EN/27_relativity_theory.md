@@ -31,7 +31,7 @@ Now let us look at the same situation from the perspective of the aol model — 
 
 In the aol model, the speed of light is the speed of transmission of vibrations through the aol medium. It is determined by one thing: the stiffness and packing density of aols. This is a property of the medium itself — constant, identical everywhere and in every direction. That is why the speed of light is constant — not because it is some mysterious law of nature, but because the medium is homogeneous.
 
-Why is the velocity of the source not added to the speed of light? Because the source does not “throw” any object and does not emit photons. It simply strikes neighboring aols, creating a vibration in the medium. This vibration then propagates at a speed determined by the properties of the medium — just as a удар on a rail produces sound whose speed depends on the properties of the metal, not on the strength of the hit.
+Why is the velocity of the source not added to the speed of light? Because the source does not “throw” any object and does not emit photons. It simply strikes neighboring aols, creating a vibration in the medium. This vibration then propagates at a speed determined by the properties of the medium — just as a strike on a rail produces sound whose speed depends on the properties of the metal, not on the strength of the hit.
 
 No matter how fast the source moves, the speed of the wave in the medium remains unchanged. Light arises at the moment of the first impact of an atom on an aol of space, and the velocity of the atom does not affect the process of light formation. One can strike more strongly or more weakly, but this does not affect how the impacts are transmitted from aol to aol.
 
@@ -94,7 +94,7 @@ First, there is the inertia of perception and memory. In reality, the Universe i
 
 The human brain is structured such that signals run through neurons at a finite, slow speed. The brain does not have time to instantly erase the previous state of the receptors. An overlap occurs — a memory of the previous configuration of matter. This is the cinema effect: there are only motionless, static frames on the film, but due to the inertia of the eye, they merge for the viewer into the illusion of a continuous flow of time.
 
-Second, there is the local irreversibility of processes, which is often called the arrow of time. Under the influence of the permanent high-frequency shaking of the medium at a frequency of approximately 10 to the 13th power Hertz, all complex macro-structures in the Universe gradually wear out, rearrange, and collapse. A broken cup will not reassemble itself, and the human body ages. A human named this purely deterministic mechanical process of material wear and tear an independent force — the passage of time.
+Second, there is the local irreversibility of processes, which is often called the arrow of time. Under the influence of the permanent high-frequency shaking of the medium at a frequency of approximately 10¹³ Hertz, all complex macro-structures in the Universe gradually wear out, rearrange, and collapse. A broken cup will not reassemble itself, and the human body ages. A human named this purely deterministic mechanical process of material wear and tear an independent force — the passage of time.
 
 Psychological time is merely an internal interface of the human brain, created for the convenience of orientation in an ever-changing three-dimensional world. It does not exist in nature itself.
 
