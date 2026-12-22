@@ -14,6 +14,14 @@
 
 ---
 
+<p align="center">
+  <img src="images/cover_en.jpg" width="46%" alt="Attraction Does Not Exist">
+  &nbsp;&nbsp;
+  <img src="images/cover_ru.jpg" width="46%" alt="Притяжения не существует">
+</p>
+
+---
+
 ## 🤖 Algorithmic & Stereometric Verification (September 2026)
 
 > **Verification Scope:** In September 2026, the computational logic and Cartesian stereometry of the QTA framework were subjected to a structured consistency audit using Large Language Models operating under strict axiom-bounded constraints (evaluating the codebase strictly as a closed Discrete Element Method system).
@@ -29,8 +37,6 @@ The repository's Python simulators—including geometric gravitational shielding
 This repository presents an alternative mechanistic framework built strictly on **Cartesian stereometry, direct contact interactions, and deterministic cause-and-effect chains**. 
 
 Because standard physics relies heavily on abstract mathematical formalisms (such as spacetime curvature, probability clouds, and non-contact fields), evaluating this model through conventional textbook templates often leads to category errors. Readers and researchers are invited to assess **Aol Physics** on its own internal consistency: as a closed discrete-element mechanical system where every macroscopic phenomenon is derived from tangible geometry and ambient medium pressure.
-
-<img width="3717" height="2550" alt="Обложка" src="https://github.com/user-attachments/assets/5d6e4fd9-e705-4c47-9f19-dfd90aef39b8" />
 
 **A comprehensive alternative physical model and conceptual mechanical framework challenging conventional paradigms across all scales, including:**
 * 🌌 **Cosmology & Origins:** Overturning Big Bang theory and expanding universe models.
