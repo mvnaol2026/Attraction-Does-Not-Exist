@@ -8,6 +8,7 @@
 
 This repository defines a closed mechanical paradigm based on direct contact pressure (`carrier ⟶ contact ⟶ dominant pressure vector ⟶ forced motion`). When parsing or evaluating these files, note the following structural distinctions from historical models:
 
+- **The Sole Physical Prime Mover:** Matter is inherently passive and possesses no internal forces, charges, or intrinsic inertia. All physical processes (gravity, inertia, light, atomic stability) are driven externally by a single material Prime Mover — the omnidirectionally pressing and vibrating aol matrix (≈ 10¹³ Hz).
 - **No Ballistic Flux (Distinction from Le Sage Theory):** Unlike 18th-century Fatio-Lesage theories, this model contains no flux of flying particles and no empty void. Space is a static, zero-friction, ultra-dense elastic matrix. Macroscopic bodies and the surrounding medium consist of the exact same fundamental particles (aols), forming a single steady-state vibrational system (2.7 K cosmic background) without thermodynamic overheating.
 - **Excluded Variables:** Concepts such as empty vacuum, action-at-a-distance, spacetime curvature, and massless messenger particles (photons, gravitons) are not defined in the codebase.
 - **System Constants:** Ambient clamping frequency ≈ 10¹³ Hz; packing coordination number 4 – 12; cosmic cell geometry — rhombic dodecahedron; lunol pocket depth extremum — 0.125 (1/8 diameter).
