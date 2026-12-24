@@ -1,4 +1,6 @@
-[![DOI](https://shields.io/badge/DOI-10.5281%2Fzenodo.24461768-blue.svg)](https://doi.org/10.5281/zenodo.24461768)     
+[![DOI](https://shields.io/badge/DOI-10.5281%2Fzenodo.24461768-blue.svg)](https://doi.org/10.5281/zenodo.24461768)  
+
+*Official repository of **Aolodynamics** (Quantum Theory of Aolodynamics, QTA) / Официальный репозиторий **Аолодинамики** (Квантовой теории аолодинамики, КТА).*    
 *Archived in **Zenodo** (CERN) via Concept DOI (always resolves to the latest citable release) / Архивная версия зарегистрирована в **Zenodo** (CERN) по единому Concept DOI (всегда ведёт на последний релиз)*
 
 * **Active Development (GitHub, `main`):** Continuously updated working repository with the latest edits and scripts.
