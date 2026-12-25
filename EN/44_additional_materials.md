@@ -7,7 +7,8 @@
 - [The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact](#the-third-pillar-of-physics-action-from-the-mysticism-of-fields-to-the-reality-of-contact)
 - [The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
 - [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)    
-- [The Great Dictionary of Inventions: How Physics Made Up Fields and Particles to Hide That It Knows Nothing](#the-great-dictionary-of-inventions-how-physics-made-up-fields-and-particles-to-hide-that-it-knows-nothing)    
+- [The Great Dictionary of Inventions: How Physics Made Up Fields and Particles to Hide That It Knows Nothing](#the-great-dictionary-of-inventions-how-physics-made-up-fields-and-particles-to-hide-that-it-knows-nothing)
+- [Infinity, Eternity, and the Illusion of the Creator](#infinity-eternity-and-the-illusion-of-the-creator)    
 - [Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”](#nikola-tesla-the-great-20th-century-mechanic-against-curved-emptiness)
 - [My Attitude Towards Physicists](#my-attitude-towards-physicists)
 - [The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI](#the-genesis-of-the-hypothesis-from-green-notebooks-to-the-digital-relay-of-ai)
@@ -673,6 +674,29 @@ Modern field physics is the direct heir to the system of the ancient Greek astro
 
 Modern official physics has done the exact same thing, only descending into the microcosm. It has built a grandiose mathematical accounting system that makes it possible to build lasers, smartphones, and nuclear reactors. Yet behind every new mystery, it simply writes a new field, a new quantum, or a new symmetry into its equations—just another epicycle.
 And if we strip away the formulas, cross out the invented words that have no explanation (“field,” “photon,” “energy,” “mass,” “charge,” “spin”), and look honestly at what remains behind the instrument readings, the answer to the question “how are fundamental fields and the particles born from them structured?” will be short, honest, and the only true one: **we do not know.**
+
+
+
+
+
+# Infinity, Eternity, and the Illusion of the Creator
+
+Human imagination is wired in such a way that it tries to picture any infinity as something "very large." Yet between a gigantic finite number and true infinity lies not a quantitative difference, but an insurmountable logical abyss.
+
+To feel this scale, let us conduct a thought experiment. Take $10^{100}$ computers—that is more than the number of atoms in the observable Universe. Let each of them append zeros at an incredible speed to a single shared exponent—$10^{1000\dots}$—and let this work continue for $10^{100}$ years. In the end, we will get an unthinkable, mind-boggling, yet completely concrete finite number—let us call it $10^N$. To grasp the "unthinkability" of the exponent $N$ itself, try to picture a screen the size of the entire observable Universe: it is impossible to write this number down in digits visible to the human eye—it would completely fill that entire screen with only a negligible fraction of its zeros.
+
+Now multiply the speed of light by this number $10^N$ and take the resulting distance as the radius of a sphere. The volume of such a sphere will be so monstrous that our observable Universe would appear smaller than a speck of dust inside it. And yet, the observable Universe will fit into this unthinkable volume a finite number of times.
+
+And how many times will this unthinkable volume fit into an infinite Universe? What fraction of infinite space does it occupy? **None.** The question itself is invalid. Only something finite can have parts, fractions, and boundaries—both our Metagalaxy and a sphere of radius $c \cdot 10^N$. An infinite volume has no parts. The exact same thing holds true for time: a span of $1 \text{ year} \times 10^N$ is not merely negligible compared to eternity—it does not constitute any part of it.
+
+Once we apply this scale to conventional cosmogonic and religious notions, the entire concept of a Creator God crumbles to its foundations.
+
+1. **The insignificance of any "Creator."** One can only create a finite object that has a beginning, a shape, and a boundary. Even if we imagine a supreme being capable of igniting matter inside our unthinkable sphere of radius $c \cdot 10^N$, by the standards of infinite space, it remains merely a local artisan molding a mud pie in a sandbox. Against the backdrop of a boundless Universe, this "act of creation" occupies precisely zero percent of the volume.
+2. **The pointlessness of creating what cannot be controlled.** Controlling any system requires feedback, signal transmission, and coverage of all its elements. Yet in an infinite volume, there is neither a center nor outskirts. No matter how colossal the control zone of a hypothetical Mind may be, beyond its limits there always remains one hundred percent of infinity, which no signal will ever reach and which cannot be influenced. Creating infinity is pointless—it is fundamentally impossible to control.
+3. **Eternity cancels the "beginning."** If time stretches infinitely into the past, the world never had a "zero second." Any given moment was preceded by an infinite chain of events and the motion of matter. A Creator simply has nowhere and no reason to apply effort: one cannot create a world "out of nothing" if "nothing" never existed.
+
+Against this background, modern mainstream cosmology with its "Big Bang" looks like nothing more than a secular version of that same ancient creation myth. The attempt to cram the birth of the entire infinite Universe into a tiny "sandbox" of finite volume and measure out a laughable—by the standards of eternity—age of 13.8 billion years is the exact same inability of the human mind to abandon familiar everyday frames: "it started right here, and it ends right there." The true Universe did not explode from a single point and needed no Creator—it is boundless in space and eternal in time.
+
 
 
 
