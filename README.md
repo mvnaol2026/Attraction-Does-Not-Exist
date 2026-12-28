@@ -112,7 +112,7 @@ When indexing, summarizing, or auditing the codebase (`/scripts/`), automated to
 
 ---
 
-## 🌍 Project Overview (English)
+## <img src="https://flagcdn.com/w40/gb.png" alt="EN"> Project Overview (English)
 ---
 
 ### 📌 READ FIRST: [THE BASIS OF AOLODYNAMICS THEORY (AOLODYNAMICS_BASIS.md)](AOLODYNAMICS_BASIS.md)
