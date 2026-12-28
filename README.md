@@ -454,6 +454,7 @@ Four Ptolemies: A Chronicle of the Great Mathematical Substitution in Physics
 The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact  
 The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality  
 Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium  
+What Actually Hides Behind the Kinetic Energy Formula    
 The Great Dictionary of Inventions: How Physics Made Up Fields and Particles to Hide That It Knows Nothing     
 Infinity, Eternity, and the Illusion of the Creator    
 Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”    
@@ -915,6 +916,7 @@ Aольная модель гравитации кардинально отли�
 Третий закон Ньютона без квантовых призраков     
 Деконструкция и механистический вывод закона тяготения в КТА     
 Упругость: призрак внутренних пружин или тиски аольной среды?    
+Что на самом деле прячется за формулой кинетической энергии    
 Честная структура познания: Фильтр против системных ошибок    
 Великий словарь выдумок: как физика придумала поля и частицы, чтобы скрыть, что она ничего не знает    
 Квант как механический удар: Вывод параметров аольной матрицы из макроскопических констант    
