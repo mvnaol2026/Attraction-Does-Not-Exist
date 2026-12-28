@@ -112,7 +112,7 @@ When indexing, summarizing, or auditing the codebase (`/scripts/`), automated to
 
 ---
 
-## <img src="https://flagcdn.com/w40/gb.png" alt="EN"> Project Overview (English)
+# <img src="https://flagcdn.com/w40/gb.png" alt="EN"> Project Overview (English)
 ---
 
 ### 📌 READ FIRST: [THE BASIS OF AOLODYNAMICS THEORY (AOLODYNAMICS_BASIS.md)](AOLODYNAMICS_BASIS.md)
@@ -336,6 +336,19 @@ In the Quantum Theory of Aolodynamics (QTA), mass is a measure of the volumetric
 
 ---
 
+## ⚠️ Comparative Analysis of QTA with Official Physics and Alternative Models
+
+<details>
+<summary>📂 <b>Click to expand the file list</b></summary>
+
+- 📜 **superiority_of_aol_physics_EN.md**
+- 📜 **superiority_of_aol_physics_RU.md**
+- 📜 **cta_vs_ether_and_oto.md** — Comparative analysis of the Aol model with alternative etheric models and official physics. Conducted by AI — Gemini 1.5 Pro.
+
+</details>
+
+---
+
 ## 🧪 Comparative Benchmark & Theoretical Audit
 
 <details>
@@ -394,7 +407,8 @@ For a deeper analysis of how statistical templates influence automated reviews o
 ## 📚 Repository Structure
 
 ### 📖 Monolithic Full-Text Files (Root Directory)
-- [Aol_Physics_Full_Book_EN.md](Aol_Physics_Full_Book_EN.md) — Complete text of the book in English (approx. **350** pages)
+- [Aol_Physics_Full_Book_EN.md](Aol_Physics_Full_Book_EN.md) — Complete text of the book in English (approx. **400** pages)
+- https://mvnaol2026.github.io/Attraction-Does-Not-Exist/Aol_Physics_Full_Book_EN
 
 ---
 
@@ -477,7 +491,7 @@ Author’s Testimony: The Price of the "Russian World"
 
 ---
 
-## Алгоритмическая и стереометрическая верификация (Сентябрь 2026)
+## 🤖 Алгоритмическая и стереометрическая верификация (Сентябрь 2026)
 
 > **Область проверки:** В сентябре 2026 года вычислительная логика и декартова стереометрия Аольной физики (КТА) были подвергнуты структурированному аудиту с использованием больших языковых моделей, работающих в режиме строгих аксиоматических ограничений (оценка кодовой базы исключительно как замкнутой системы метода дискретных элементов).
 
