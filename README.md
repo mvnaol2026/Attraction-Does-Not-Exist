@@ -341,9 +341,9 @@ In the Quantum Theory of Aolodynamics (QTA), mass is a measure of the volumetric
 <details>
 <summary>📂 <b>Click to expand the file list</b></summary>
 
-- 📜 **superiority_of_aol_physics_EN.md**
-- 📜 **superiority_of_aol_physics_RU.md**
-- 📜 **cta_vs_ether_and_oto.md** — Comparative analysis of the Aol model with alternative etheric models and official physics. Conducted by AI — Gemini 1.5 Pro.
+- 📜 **[superiority_of_aol_physics_EN.md](articles/superiority_of_aol_physics_EN.md)**
+- 📜 **[superiority_of_aol_physics_RU.md](articles/superiority_of_aol_physics_RU.md)**
+- 📜 **[cta_vs_ether_and_oto.md](articles/cta_vs_ether_and_oto.md)** — Comparative analysis of the Aol model with alternative etheric models and official physics. Conducted by AI — Gemini 1.5 Pro.
 
 </details>
 
