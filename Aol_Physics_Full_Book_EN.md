@@ -78,6 +78,7 @@ The text was completed in Kyiv on May 10, 2026.
 - [The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact](#the-third-pillar-of-physics-action-from-the-mysticism-of-fields-to-the-reality-of-contact)
 - [The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
 - [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)
+- [What Actually Hides Behind the Kinetic Energy Formula](#what-actually-hides-behind-the-kinetic-energy-formula)    
 - [The Great Dictionary of Inventions: How Physics Made Up Fields and Particles to Hide That It Knows Nothing](#the-great-dictionary-of-inventions-how-physics-made-up-fields-and-particles-to-hide-that-it-knows-nothing)
 - [Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”](#nikola-tesla-the-great-20th-century-mechanic-against-curved-emptiness)    
 - [My Attitude Towards Physicists](#my-attitude-towards-physicists)
@@ -8608,6 +8609,7 @@ Questions and conceptual challenges remain not only in the topics listed above, 
 - [The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact](#the-third-pillar-of-physics-action-from-the-mysticism-of-fields-to-the-reality-of-contact)
 - [The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
 - [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)        
+- [What Actually Hides Behind the Kinetic Energy Formula](#what-actually-hides-behind-the-kinetic-energy-formula)    
 - [The Great Dictionary of Inventions: How Physics Made Up Fields and Particles to Hide That It Knows Nothing](#the-great-dictionary-of-inventions-how-physics-made-up-fields-and-particles-to-hide-that-it-knows-nothing)    
 - [Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”](#nikola-tesla-the-great-20th-century-mechanic-against-curved-emptiness)    
 - [My Attitude Towards Physicists](#my-attitude-towards-physicists)    
@@ -8847,6 +8849,174 @@ This exact same mechanics, without a single abstraction, explains where elastici
 
 Elasticity is not an innate property of matter, but the external grip of aol space.
 A passive body merely provides a template through its volumetric geometry, while all the work of resistance, shape retention, and recovery is performed by the sole Prime Mover of the Universe. In a world where neither void nor mystical attraction exists, every spring compresses and expands exclusively within the vise of the surrounding matrix.
+
+
+
+
+
+# What Actually Hides Behind the Kinetic Energy Formula
+
+Official physics loves to turn convenient calculation formulas into independent mystical entities. One of the most striking examples of this substitution is the concept of "kinetic energy" and its famous formula:
+
+$$E_k = \frac{mv^2}{2}$$
+
+From childhood, textbooks instill in us the idea that a flying stone or bullet carries within itself an invisible "store of energy" proportional to the square of its velocity. Yet if you ask—*where exactly inside the stone's atoms is this substance hidden, and why does its quantity suddenly depend on the square of velocity?*—official science immediately hides behind mathematical integrals and the principle of relativity.
+
+To uncover the physical essence of this formula, it helps to return to its origins—to the great debate that split the scientific world for an entire century.
+
+---
+
+### 1. The Historical Debate: Descartes vs. Leibniz and the Birth of "Vis Viva"
+
+From the late 17th to the mid-18th century, Europe's greatest minds fiercely debated what should be considered the true "measure of motion" of a body: the product of mass and velocity ($mv$) or the product of mass and velocity squared ($mv^2$).
+
+* **The Cartesian Position ($mv$):** In 1644, René Descartes (followed later by Isaac Newton) argued that the quantity of motion in the world is constant and measured as $mv$. If a sphere is twice as heavy or moves twice as fast, its motion is twice as great.
+* **Leibniz's Blow ($mv^2$):** In 1686, Gottfried Wilhelm Leibniz published an article presenting a simple yet devastating counterexample for the Cartesians. Take two weights: one with a mass of $1\text{ kg}$, the other $4\text{ kg}$. Lifting $1\text{ kg}$ to a height of $4\text{ meters}$ requires the exact same effort (work) as lifting $4\text{ kg}$ to a height of $1\text{ meter}$. However, when falling from a height of $4\text{ meters}$, the light sphere reaches a speed of about **$8.86\text{ m/s}$**—exactly **twice as fast** as the heavy sphere falling from $1\text{ meter}$ (about **$4.43\text{ m/s}$**).
+  * According to Descartes ($mv$), this led to an absurdity: the heavy sphere has a quantity of motion of $4 \cdot 4.43 \approx 17.72\text{ kg}\cdot\text{m/s}$, while the light one has only $1 \cdot 8.86 = 8.86\text{ kg}\cdot\text{m/s}$. Where did half the motion vanish despite identical lifting work?
+  * According to Leibniz ($mv^2$), everything matched to the hundredth: for the heavy sphere $4 \cdot 4.43^2 \approx 78.5$, and for the light sphere $1 \cdot 8.86^2 \approx 78.5$. Leibniz named this quantity **"living force" (*vis viva*)**—treating it as an internal active essence hidden inside a moving body.
+* **The QTA Solution: Time vs. Path.** There was no mysterious "disappearance" of half the motion in Descartes' view—Leibniz and Descartes were simply measuring the exact same process of contact interaction with the medium on two different scales: **time** and **spatial path**.
+  * When lifting weights, you overcome the constant gravitational press of the aol medium over a given **distance** ($F \cdot h$): pressing $4\text{ kg}$ over $1\text{ meter}$ and $1\text{ kg}$ over $4\text{ meters}$ requires the same total displacement against the medium's pressure gradient ($4F \cdot 1\text{ m} = 1F \cdot 4\text{ m}$).
+  * During a fall, however, the aol wedge behind the body accumulates momentum proportionally to the **time** the pressure differential acts ($p = F \cdot t$). The heavy sphere ($4\text{ kg}$) falls $1\text{ meter}$ in **$0.45\text{ seconds}$**, and the pressing force $4F$ imparts a momentum of $4F \cdot 0.45\text{ s} \approx 17.72\text{ kg}\cdot\text{m/s}$. The light sphere ($1\text{ kg}$) falls $4\text{ meters}$ over **twice the time** ($0.90\text{ seconds}$), while the medium's pressing force on it is **4 times smaller** ($1F$); consequently, over the duration of the fall, it naturally acquires half the momentum: $1F \cdot 0.90\text{ s} \approx 8.86\text{ kg}\cdot\text{m/s}$ (the other half of the momentum is distributed in the "Earth–aol medium" system over the doubled screening time).
+* **Clay Experiments and Mathematical Compromise:** In the 1720s–1740s, Dutch physicist Willem 's Gravesande and Marquise Émilie du Châtelet visually confirmed Leibniz's formula: a brass sphere dropped from $4$ times the height (reaching velocity $2v$) left an indentation in soft clay **4 times deeper** than a sphere moving at velocity $v$.
+* **How Science "Closed" the Debate:** In 1743, Jean d'Alembert declared the dispute a "war of words," showing that $mv$ arises when integrating force over **time** ($\int F\,dt$), whereas $\frac{mv^2}{2}$ arises when integrating the same force over **path** ($\int F\,ds$). In the 19th century, this formula was named **"kinetic energy."**
+
+**The Main Mistake of Both Camps:** Both Descartes' followers and Leibniz's followers searched for the measure of motion **inside the moving body itself**. Yet passive matter possesses no internal "living force."
+
+---
+
+### 2. The Mechanics of Motion in QTA: Tight Compression and Striking Aol Wedges
+
+From the perspective of the Quantum Theory of Aolodynamics (QTA), energy does not exist as an independent substance. There is only **mass** (passive, absolutely rigid atomic structures) and **aol space**, which exists in a state of maximally dense packing and continuous vibrational pressure.
+
+It is crucial to understand how matter moves through this medium—without primitive hydrodynamic illusions:
+
+* **No "Lagging" of the Medium and No Void:** Aol space does not lag behind a moving body or leave a "vacuum rarefaction" in its wake. It is impossible to create a void exceeding the geometric gaps between tightly packed spheres. Moreover, every atom exists as an atom, and a physical body maintains its integrity **solely due to continuous omnidirectional compression by the medium's vibrational pressure**. If the medium lagged behind the rear of a flying object even for an instant, the object would immediately begin to disintegrate into atoms.
+* **The Body Does Not Strike—The Medium's Aol Wedges Do:** Official physics reverses cause and effect, claiming that "energy" and "momentum" are hidden inside the flying body itself. In reality, **the sole active agent is always aol space itself—the medium's aol wedges** formed behind the moving object. The body itself (its mass) acts merely as a passive geometric object: the number of bound aols-lunols forming its atoms and their density determine the **quantitative characteristic of the wedges**—how many medium aols align into wedges in the body's wake and with what force this compressed zone pushes forward. When a flying sphere or projectile hits an obstacle, **it is not the piece of matter that delivers the blow—the target is struck by a compressed cluster of aol wedges**, which continues to discharge its excess pressure into the contact zone at the moment the body stops.
+* **Motion Is Possible Only Under Predominant Pressure:**
+  * **Rest ($v = 0$):** Omnidirectional compression by the medium's vibrational pressure is completely symmetrical—pressure at the rear and at the front is identical.
+  * **Accelerated Motion ($a > 0$):** Arises when an external action forms a **growing predominant pressure** on the rear side of the body. The difference between rear and front pressure increases, and the medium begins pushing the passive lattice through its dense packing faster and faster.
+  * **Uniform Inertial Motion ($v = \text{const}$):** When the external accelerating effort ceases, the medium retains the established **stable and equal differential (a constant predominant rear pressure over front pressure)**. Omnidirectional compression of the body remains one hundred percent intact, while the stable predominance of rear pressure continuously pushes mass $m$ forward at constant velocity $v$.
+
+---
+
+### 3. Dissecting the Formula $\frac{mv^2}{2}$ in QTA Logic
+
+If we strip away the mysticism of "energy" and leave only tight compression and striking aol wedges of the medium, the formula $\frac{mv^2}{2}$ breaks down into simple, transparent path geometry:
+
+1. **Where Does Division by $2$ (the Denominator) Come From?**
+   A body does not jump from velocity $0$ to velocity $v$ instantaneously. Under the growing predominant pressure of the medium (set by an external propulsor), it accelerates gradually at acceleration $a$ over time $t$. Across this acceleration segment, the body's **average velocity** equals exactly half of its final velocity:
+   $$v_{\text{avg}} = \frac{0 + v}{2} = \frac{v}{2}$$
+   The mysterious two in the denominator is not a fundamental constant of the universe, but simply the **average velocity** during uniform acceleration or deceleration.
+2. **Where Does Velocity Squared ($v^2$) Come From?**
+   To accelerate a body to velocity $v$, the medium must push it over a path $S = v_{\text{avg}} \cdot t = \frac{v}{2} \cdot t$.
+   If we want to double the final velocity ($2v$) at the same acceleration $a$, the body must be pushed for **twice as long** ($2t$), while its average velocity across the segment also **doubles** ($\frac{2v}{2}$). Multiplying doubled time by doubled average velocity yields a **fourfold path of contact with the medium ($4S$)**.
+3. **Two Operating Modes of Aol Wedges: Elastic Rebound ($mv$) and Indentation Path ($\frac{mv^2}{2}$):**
+   Both momentum ($mv$) and kinetic energy ($\frac{mv^2}{2}$) involve **the exact same physical agent—aol wedges**. The difference between the two formulas lies exclusively in the **discharge mode of these wedges**, depending on whether the impact includes a path of destruction (indentation) or not:
+   * **Elastic Impact (no macro-crumpling path—only reversible micro-deflection of lattices, $s \to 0$) — Momentum ($mv$) Operates:** When two elastic bodies collide without permanent deformation, there is no macroscopic indentation—only a microscopic reversible deflection of atomic lattices ($s \to 0$). The pressure of the aol wedges is transmitted through the body into the contact zone with the other body, causing an instantaneous spike in vibrational pressure in the immediate contact region of both bodies and producing a symmetrical elastic rebound reaction or impulse transfer. In a real impact, contact time $t$ may last microseconds (steel on steel) or fractions of a second (hitting elastic rubber) and is unknown in advance. Yet we do not need to know it: because the total wedge impulse $F \cdot t$ equals the initial store of wedges brought by the body, the entire transfer of motion is calculated directly from the pre-impact state via the product $m \cdot v$.
+   * **Inelastic Impact and Any Work Along Path $s$ (Acceleration or Indentation) — Kinetic Energy ($\frac{mv^2}{2}$) Operates:** This formula describes not only impact deceleration, but acceleration itself: for a propulsor to form a packet of aol wedges behind a body and accelerate mass $m$ at acceleration $a$ to velocity $v$, it must push the body across an acceleration distance $s = \frac{v^2}{2a}$. Likewise, during an inelastic impact—when a bullet enters a plank, a hammer flattens metal, or a sphere indents clay—the body traverses a reverse **path of indentation and deceleration $s$**, along which the aol wedges discharge while performing work to rearrange the material. In both cases (on the acceleration path and on the indentation path), pure kinematics of uniformly accelerated motion applies: multiplying the applied force $F = ma$ by the path distance $s = \frac{v^2}{2a}$ yields the formula **$\frac{mv^2}{2}$**.
+
+This is why the sphere in 's Gravesande's experiments indented clay $4$ times deeper at velocity $2v$: not because mysterious "squared energy" accumulated inside the brass, but because **the stopping indentation path required to fully discharge the aol wedges is directly proportional to the square of the initial velocity**.
+
+---
+
+### 4. Analyzing Leibniz's Experiment and Striking at "Relativity"
+
+In QTA logic, Leibniz's experiment with dropping weights of different masses from different heights strips all meaning not only from "kinetic energy," but also from "potential energy":
+
+* **Height $h$ Is Not an "Energy Warehouse," but an Acceleration Runway.** Around the massive Earth exists a vibrational pressure gradient of the aol medium that presses bodies toward the surface (attraction does not exist). To lift a sphere to height $h$, its mass must be pushed against this downward predominant pressure. When we release the sphere, we simply open a **free corridor of length $h$**, along which the external pressure differential of the medium accelerates the body.
+* **Why $1\text{ kg}$ from $4\text{ m}$ Equals $4\text{ kg}$ from $1\text{ m}$:** The light sphere travels a path $4$ times longer, so the downward predominant pressure acts on it for **twice the time** ($0.90\text{ s}$ vs. $0.45\text{ s}$) and accelerates it to double the speed ($8.86\text{ m/s}$ vs. $4.43\text{ m/s}$). Upon hitting an obstacle, its smaller mass is completely compensated by a four-times-longer stopping path for wedge discharge ($1 \cdot 8.86^2 \approx 4 \cdot 4.43^2 \approx 78.5$).
+
+Finally, the formula $\frac{mv^2}{2}$ puts an end to the illusion of the "equivalence of all reference frames," most vividly proven by the behavior of a **rocket in open space** (the so-called Oberth effect):
+
+* **The Paradox in Numbers:** Imagine a rocket in empty space whose engine burns the exact same portion of fuel in $1\text{ second}$ and produces the exact same velocity increment $\Delta v = 10\text{ m/s}$.
+  * If the rocket starts **from rest** (accelerating from $0$ to $10\text{ m/s}$), its calculated $\frac{mv^2}{2}$ increases proportionally to the difference of squares: $10^2 - 0^2 = \mathbf{100}$ units.
+  * If the exact same rocket is already traveling at **$10,000\text{ m/s}$** ($10\text{ km/s}$—twice as fast as the exhaust gases exiting its nozzle!) and burns the exact same portion of fuel (accelerating from $10,000$ to $10,010\text{ m/s}$), the formula $\frac{mv^2}{2}$ suddenly claims that the gain in "energy" is $10,010^2 - 10,000^2 = \mathbf{200,100}$ units—**2,000 times greater!**
+  * *A Question for Official Physics:* Where did this two-thousand-fold "energy" come from when the exact same amount of fuel burned and there is no "road" in empty space against which to measure the rocket's speed?
+* **The QTA Solution:** No new energy was born out of nothing. The exhaust jet pushes against nothing outside—everything happens inside the combustion chamber, where superheated gas molecules (pushed by their own micro-wedges) strike its forward blind wall with the exact same force $F$. At a speed of $10\text{ km/s}$, however, **the aol medium itself** enters the equation: in one second, the rocket flies **$10,005\text{ meters}$** through the matrix of space instead of the initial $5\text{ meters}$ ($2,000$ times farther!), and across this distance it is sustained by **dramatically more frequent impacts of aol wedges from behind**. The formula $\frac{mv^2}{2}$ simply records the cumulative result of this passage through the medium along path $S$ ($F \cdot S$). It is precisely the presence of the on-average stationary aol medium that makes velocity $v$ and path $S$ physically real rather than "relative."
+
+---
+
+### 5. The Mechanics of Impact: Elastic, Inelastic, and the Nature of Heating
+
+Official physics describes collisions as a mystical transfer of invisible substances: the first sphere allegedly "gave" the second its momentum $mv$ and its kinetic energy $\frac{mv^2}{2}$, or "converted" it into thermal energy. Yet behind these familiar words hides a complete lack of understanding of the physical mechanism of impact:
+
+* **Bookkeeping Instead of Physics:** Official science acts merely as an accountant reconciling numbers "before" and "after" a collision. It notes that the sum of $mv$ and $\frac{mv^2}{2}$ balances out, yet fails to answer the central question: **what exactly, by what concrete method, and through what carrier passed from the first body to the second during a fraction of a millisecond of contact?**
+* **The Mysticism of "Transferring Numbers":** Neither momentum $mv$ nor energy $\frac{mv^2}{2}$ is a material object—both are merely numbers calculated by humans on paper. A number cannot detach itself from one steel sphere, leap across a gap, and soak into another sphere. Even more absurd is speaking of "converting" the number $\frac{mv^2}{2}$ into heat: nature has no mechanism that takes an abstract mathematical quantity and melts it down into temperature.
+* **No Explanation for Instantaneous Stopping and Starting:** Textbooks fail to explain what real physical force suddenly "switches off" the motion of the first sphere at the moment of contact, forcing it to stop dead in its tracks, and what force simultaneously launches the stationary second sphere if the bodies themselves are passive matter without internal engines.
+
+In QTA mechanics, this mysticism vanishes completely: nothing "flows" or "transforms" anywhere—only the **direct contact differential of vibrational pressure of the aol medium and aol wedges** operates in the contact zone between the two bodies.
+
+#### Case A. Impact Against Equal Mass ($m_1 = m_2$) — Elastic Mode Without Indentation Path
+
+1. **Initial State Before Contact:**
+   * **First Sphere ($m_1$):** Moves through dense aol space at velocity $v$ under a one-sided predominant rear pressure (an aol wedge).
+   * **Second Sphere ($m_2$):** At rest—its omnidirectional compression by the medium's background vibrational pressure is completely symmetrical, with no pressure differential around it.
+2. **Moment of Contact — Elastic Micro-Indentation and Vibrational Surge:**
+   * Absolutely rigid bodies do not exist—**micro-indentation always occurs**. When the structure of the first sphere presses against the structure of the second, a reversible microscopic deflection of both bodies' atomic lattices occurs in the contact zone (without breaking bonds or causing permanent deformation).
+   * This local change in atomic geometry instantaneously compresses the interatomic gaps and the medium aols trapped inside them, generating **at the very first instant a sharp elastic surge of elevated vibrational pressure** that acts equally in both directions: backward (on the first sphere) and forward (on the second).
+3. **Why the First Sphere Stops Dead ($v_1 = 0$):**
+   * At this instant, two opposing pressure differentials act on the first sphere: from the rear, its predominant wedge still supports it (pushing forward), while from the front—at the contact point—an **opposing zone of elevated vibration from the second sphere** has arisen.
+   * For equal masses, this opposing vibrational increase in the contact zone **completely compensates and cancels out the predominant pressure of the rear wedge**. The pressure balance around the first sphere instantaneously equalizes: it returns to a state of symmetrical compression, stops, and its aol wedges completely disappear.
+4. **Why the Second Sphere Flies Off at the Same Velocity ($v_2 = v$):**
+   * What transfers to the second sphere is not the first body's "packet of wedges," but the **predominant pressure** from the elevated vibrational pressure generated in the contact zone (equal in force to the action of the original wedge).
+   * Because there is no opposing compensating differential on the opposite (front) side of the second sphere—only the ordinary background compression of the medium—this local vibrational surge becomes a **pure one-sided predominant pressure from the rear**.
+   * It launches the second sphere from rest, displaces it through the medium, and thereby forms **its own aol wedges** behind it, which continue pushing it forward at the exact same velocity $v$.
+
+#### Case B. Impact Against a Larger Mass ($m_2 > m_1$) — Why Rebound Occurs
+
+If a light first sphere strikes a heavy stationary sphere or a massive wall, the smaller body cannot generate a "larger" pressure surge out of nowhere. Rebound occurs strictly in two sequential beats:
+
+* **First Beat — Stopping and Disappearance of the Wedge:** The small sphere strikes the wall and causes a local rise in vibrational pressure in the contact zone—both in the wall's lattice and in its own. This opposing differential brings the sphere to a full stop and balances out its rear aol wedge: motion ceases, and **the wedge disappears**.
+* **Second Beat — Elastic Discharge of the Immovable Wall:** If a light movable body had stood in place of the wall, this zone of elevated vibration would have immediately displaced it and gone into accelerating it—no rebound would have occurred. However, the massive wall practically does not move, so the accumulated elastic compression and elevated vibrational pressure in the wall's contact zone **discharge backward toward the light sphere**.
+* **Formation of a Reverse Wedge:** Because the small sphere's old rear wedge already vanished on the first beat and nothing supports it from behind, the elastic push from the wall becomes a **pure predominant pressure in the reverse direction**. It pushes the sphere backward, causing new aol wedges to form on its opposite side—resulting in rebound. *(If instead of an immovable wall there is simply a heavier movable sphere, part of the vibration still pushes it forward at a low speed, while the remaining elastic discharge throws the light sphere backward.)*
+
+#### Case C. Inelastic Impact and the Physics of Heating: Where Wedge Pressure Goes During Indentation
+
+Whereas in an elastic collision the vibrational pressure surge at the contact point acts **as a single unified front** (with no macro-crumpling path)—instantaneously pushing the bodies apart as wholes—in an inelastic impact (such as a bullet entering a plank, a lead sphere striking clay, or car bodies crumpling), aol wedges perform work along a real **indentation path $s$**, causing heating and radiation:
+
+1. **Macro-Shift (Structural Yielding) Instead of Elastic Rebound:**
+   * The difference between inelastic and elastic impact lies in the scale of displacement. An elastic impact involves only a microscopic reversible lattice deflection that produces a sharp elastic vibrational surge at the very first instant. In an inelastic impact, the pressure of the wedges is so great that **atoms and molecules fail to hold their lattice shape, shifting substantially and spreading apart**.
+   * Because the material does not resist as a unified elastic front at the first instant of contact, instead parting along a macro-crumpling path $s$, no sharp repelling vibrational jump arises in the contact zone—the body plunges deep into the obstacle.
+2. **Material Compaction and Rise of Local Medium Vibrations:**
+   * As atomic layers shift and compact along the indentation distance $s$ and motion begins to decelerate, **local increases in the vibrations of aol space** build up inside the deformed, maximally compressed interatomic gaps.
+3. **Increased Frequency of Atomic Vibrations Is Heat:**
+   * Situated inside this "agitated," compacted aol medium with heightened vibrational density, the crystal lattice atoms themselves are forced into a **higher frequency and amplitude of natural oscillation**.
+   * In the macroscopic world, we perceive this amplification of atomic vibrations as **heating (a rise in temperature)**. The higher the initial velocity $v$, the longer the indentation path $s$ and the larger the volume of lattice deformed and agitated—which is why heating is strictly proportional to velocity squared ($\frac{mv^2}{2}$).
+4. **Emission of Infrared Waves (Releasing Vibrations into the External Medium):**
+   * Atoms agitated to high frequencies do not remain isolated—through their oscillations, they shake the adjacent aol matrix.
+   * From the impact zone, waves of elevated medium oscillation frequency—**infrared (thermal) radiation**—spread into the surrounding space; these are readily captured by thermal imagers during any inelastic impact or deformation, gradually returning the material's geometry and vibrational background to equilibrium.
+
+---
+
+### 6. Summary Comparison: Official Physics vs. QTA
+
+| **Phenomenon or Question** | **Official Physics (Textbooks)** | **Quantum Theory of Aolodynamics (QTA)** |
+| :--- | :--- | :--- |
+| **What $\frac{mv^2}{2}$ Is** | **Kinetic energy**—a scalar substance and store of work inside a moving body ($A = \int F\,ds$). | **A measure of the force action of aol wedges**, determined by body mass, velocity, and acceleration or indentation path ($F \cdot S$). There is no energy inside the body. |
+| **Active Agent of Impact** | The flying body itself, allegedly "carrying" and "transferring" momentum and energy like an invisible fluid. | **The medium's aol wedges**, formed behind a passive geometric object (mass $m$). |
+| **Difference Between $mv$ and $\frac{mv^2}{2}$** | Two distinct physical quantities: vector momentum and scalar energy. | Two ways to measure the work of the exact same wedges: **elastic push** without macro-crumpling ($mv$) and **acceleration or indentation path $s$** ($\frac{mv^2}{2}$). |
+| **Leibniz's Experiment ($1\text{ kg}$ from $4\text{ m}$ vs. $4\text{ kg}$ from $1\text{ m}$)** | "Potential energy" ($mgh$) converts into "living force" ($mv^2$). | Comparison of different scales: lifting and indentation measure **path** ($F \cdot s$), while falling accumulates momentum over **time** ($F \cdot t$). |
+| **Elastic Rebound from a Wall** | "Conservation of momentum" with a sign flip in velocity, without describing the turnaround mechanism. | **Two beats:** stopping extinguishes the old wedge (it disappears), while the elastic discharge of the immovable wall creates reverse pressure and a new wedge. |
+| **Inelastic Impact and Heating** | Mystical "conversion of kinetic energy into thermal energy." | Macro-crumpling alters interatomic gaps $\to$ vibration frequency of aols and atoms rises (**heat**) $\to$ oscillation release as **IR waves**. |
+| **Rocket in Space (Oberth Effect)** | Relativity of energy across different reference frames. | At high speed, the rocket traverses a path $S$ thousands of times longer per second through the **aol medium**, receiving more frequent wedge impacts from behind. |
+
+---
+
+### Conclusion: Restoring Real Physics Instead of Mathematical Ghosts
+
+Dissecting the formula $\frac{mv^2}{2}$ exposes the core malady of modern theoretical physics: **substituting convenient calculation labels for nature's real force mechanisms**.
+
+Over three centuries, science grew accustomed to treating mathematical quantities as if they were material objects. Seeing the product $mv$ in equations, it named it "momentum" and decided that bodies pour it into one another during a collision. Seeing the path integral $\frac{mv^2}{2}$, it christened it "kinetic energy" and declared it a special substance capable of hiding inside a piece of metal, vanishing, and "transforming" into heat. Yet a formula is not a physical agent. No number can detach itself from one atom, jump across a gap, and soak into another.
+
+In the **Quantum Theory of Aolodynamics (QTA)**, this fog clears completely because a **real Mover of processes** is placed at the foundation—super-dense vibrating aol space:
+
+1. **Matter Is Passive:** Atoms and bodies contain neither "living force" nor a "store of energy" within themselves. Through its mass (the number of bound aols-lunols), a body merely sets the geometric scale of medium perturbation—the power of the **aol wedges** aligning in its wake.
+2. **The Medium Always Strikes:** The sole active factor of any motion, collision, and destruction remains **the aol wedges and vibrational pressure differentials of aol space**.
+3. **Unified Nature of $mv$ and $\frac{mv^2}{2}$:** Behind both formulas stands not a pair of distinct entities, but two discharge modes of the exact same force packet of wedges. When elastic contact involves no macroscopic indentation path ($s \to 0$), an instantaneous surge of vibrational pressure in the contact zone operates—and the process is described by linear momentum $mv$. When wedges perform work over a real acceleration or macro-crumpling distance $s$, simple path geometry ($s = \frac{v^2}{2a}$) takes effect, inevitably producing velocity squared in the formula $\frac{mv^2}{2}$.
+4. **Heating Without Mysticism:** During inelastic deformation, the directed thrust of the wedges does not "transform into thermal energy"—it shifts atoms, compresses interatomic gaps, and amplifies the local vibrational frequency of the medium and lattice, which is then released outward as observable infrared waves.
+
+Thus, the formula $E_k = \frac{mv^2}{2}$ is by no means a "measure of mysterious energy inside a body." It is a **measure of the force action of wedges** along path $S$—a quantity determined by the body's mass, its velocity, and the distance of acceleration or deceleration ($F \cdot S$), rather than a mystical "store of energy" inside matter.
+
 
 
 
