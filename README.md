@@ -467,6 +467,7 @@ Four Ptolemies: A Chronicle of the Great Mathematical Substitution in Physics
 The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact  
 The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality  
 Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium  
+Newton's Third Law Without Quantum Ghosts    
 What Actually Hides Behind the Kinetic Energy Formula    
 The Great Dictionary of Inventions: How Physics Made Up Fields and Particles to Hide That It Knows Nothing     
 Infinity, Eternity, and the Illusion of the Creator    
