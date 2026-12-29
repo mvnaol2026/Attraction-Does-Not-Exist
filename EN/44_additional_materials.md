@@ -7,7 +7,7 @@
 - [The Third Pillar of Physics: ACTION. From the Mysticism of Fields to the Reality of Contact](#the-third-pillar-of-physics-action-from-the-mysticism-of-fields-to-the-reality-of-contact)
 - [The Epicycles of the Quantum World: The Triumph of the Calculator Over Reality](#the-epicycles-of-the-quantum-world-the-triumph-of-the-calculator-over-reality)
 - [Elasticity: The Phantom of Internal Springs or the Grip of the Aol Medium?](#elasticity-the-phantom-of-internal-springs-or-the-grip-of-the-aol-medium)    
-- [Newton's Third Law Without Quantum Ghosts](#newtons-third-law-without-quantum-ghosts)    
+- [Newton's Third Law Without Quantum Ghosts](#newtons-third-law-without-quantum-ghosts)    
 - [What Actually Hides Behind the Kinetic Energy Formula](#what-actually-hides-behind-the-kinetic-energy-formula)   
 - [The Great Dictionary of Inventions: How Physics Made Up Fields and Particles to Hide That It Knows Nothing](#the-great-dictionary-of-inventions-how-physics-made-up-fields-and-particles-to-hide-that-it-knows-nothing)
 - [Infinity, Eternity, and the Illusion of the Creator](#infinity-eternity-and-the-illusion-of-the-creator)    
