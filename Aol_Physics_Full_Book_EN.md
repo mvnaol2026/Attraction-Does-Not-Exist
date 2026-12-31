@@ -85,7 +85,7 @@ The text was completed in Kyiv on May 10, 2026.
 - [My Attitude Towards Physicists](#my-attitude-towards-physicists)
 - [The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI](#the-genesis-of-the-hypothesis-from-green-notebooks-to-the-digital-relay-of-ai)
 - [Author’s Testimony: The Price of the "Russian World"](#authors-testimony-the-price-of-the-russian-world)    
-- - [Your Independent Final Assessment of Aol Physics](#your-independent-final-assessment-of-aol-physics)
+- [Your Independent Final Assessment of Aol Physics](#your-independent-final-assessment-of-aol-physics)
 
 ---
 
