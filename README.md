@@ -474,7 +474,8 @@ Infinity, Eternity, and the Illusion of the Creator
 Nikola Tesla: The Great 20th-Century Mechanic Against “Curved Emptiness”    
 My Attitude Towards Physicists  
 The Genesis of the Hypothesis: From Green Notebooks to the Digital Relay of AI  
-Author’s Testimony: The Price of the "Russian World"
+Author’s Testimony: The Price of the "Russian World"    
+Your Independent Final Assessment of Aol Physics
 
 </details>
 
@@ -939,7 +940,7 @@ Aольная модель гравитации кардинально отли�
 Никола Тесла. Великий механик XX века против «искривлённой пустоты»    
 Моё отношение к физикам    
 История написания гипотезы: от зеленых тетрадей до цифровой эстафеты ИИ    
-Свидетельство автора: цена «русского мира»
+Свидетельство автора: цена «русского мира»    
 Ваша самостоятельная итоговая оценка Аольной физики            
 
 </details>
